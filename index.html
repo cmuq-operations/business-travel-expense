@@ -363,7 +363,7 @@
 
   <!-- Version footer -->
   <div style="text-align:center;padding:16px 0;font-size:0.75rem;color:var(--cmu-gray);border-top:1px solid var(--border);margin-top:10px;">
-    v1.6 | FY2026 Rates (seasonal) | Domestic: 296 locations | International: 1,034 locations (228 countries) |
+    v1.7 | Updated Jun 28, 2026 | FY2026 Rates (seasonal) | Domestic: 296 locations | International: 1,034 locations (228 countries) |
     <a href="https://github.com/cmuq-operations/business-travel-expense" target="_blank" style="color:var(--cmu-gray);">GitHub</a>
   </div>
 
@@ -802,6 +802,11 @@ function generateGrid() {
       const isLastDay = (segIdx === sorted.length - 1 && i === segDays - 1);
       const isFirstOrLast = (isFirstDay || isLastDay) && !isTransition;
 
+      // Lodging is per-NIGHT, not per-day. There is no night on the trip's final
+      // (checkout) day, and on a transition day the night is spent in the ARRIVING
+      // city, so it belongs to the incoming row, not the departing (outgoing) row.
+      const getsLodgingNight = !isLastDay && !isTransitOutgoing;
+
       let factor = 1;
       if (isExtended) factor = 0.60;
       if (isFirstOrLast) factor = isExtended ? 0.60 * 0.75 : 0.75;
@@ -825,7 +830,8 @@ function generateGrid() {
         lodging: dayLodging,
         factor,
         adjustedMIE: round(dayMIE * factor),
-        adjustedLodging: dayLodging,
+        lodgingNight: getsLodgingNight,
+        adjustedLodging: getsLodgingNight ? dayLodging : 0,
         breakfast: round(breakdown.breakfast * factor),
         lunch: round(breakdown.lunch * factor),
         dinner: round(breakdown.dinner * factor),
@@ -923,7 +929,9 @@ function renderGrid() {
       <td class="meal-cell" id="dCell_${idx}"><input type="checkbox" ${dChk} onchange="toggleMeal(${idx},'dinner',this.checked)"><span>$${day.dinner.toFixed(2)}</span></td>
       <td class="amount">${day.isTransitIncoming ? '<span style="color:#999" title="Incidentals counted on departing city row">—</span>' : '$'+day.incidentals.toFixed(2)}</td>`;
     if (showLodging) {
-      html += `<td class="amount">$${day.adjustedLodging.toFixed(2)}</td>`;
+      html += day.lodgingNight
+        ? `<td class="amount">$${day.adjustedLodging.toFixed(2)}</td>`
+        : `<td class="amount"><span style="color:#999" title="No lodging — checkout/departure day (lodging is charged per night)">&mdash;</span></td>`;
     }
     html += `<td class="amount" id="reimb_${idx}" style="font-weight:600">$0.00</td>`;
 
