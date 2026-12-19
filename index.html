@@ -363,7 +363,7 @@
 
   <!-- Version footer -->
   <div style="text-align:center;padding:16px 0;font-size:0.75rem;color:var(--cmu-gray);border-top:1px solid var(--border);margin-top:10px;">
-    v1.8 | Updated Dec 19, 2026 | FY2026 Rates (seasonal) | Domestic: 296 locations | International: 1,034 locations (228 countries)
+    v1.9 | App updated Dec 19, 2026<span id="rateFooter"></span>
   </div>
 
 </div>
@@ -450,6 +450,15 @@ document.addEventListener('DOMContentLoaded', async () => {
     (intlData.mieBreakdown || []).forEach(t => {
       oconusMieBreakdown[t.total] = {breakfast: t.breakfast, lunch: t.lunch, dinner: t.dinner, incidentals: t.incidentals};
     });
+
+    // Footer: state which rate sets are loaded, read from the data files themselves
+    const fmtDate = iso => new Date(iso + 'T00:00:00').toLocaleDateString('en-US', {year: 'numeric', month: 'long', day: 'numeric'});
+    const domLocations = new Set(domesticRates.map(r => `${r.s}|${r.c}`)).size;
+    const intlLocations = new Set(internationalRates.map(r => `${r.c}|${r.p}`)).size;
+    const intlCountries = new Set(internationalRates.map(r => r.c)).size;
+    document.getElementById('rateFooter').textContent =
+      ` | Domestic rates: GSA ${domData.metadata.fiscalYear}, effective ${fmtDate(domData.metadata.effectiveDate)} (${domLocations.toLocaleString('en-US')} locations)` +
+      ` | International rates: U.S. Department of State, effective ${fmtDate(intlData.metadata.effectiveDate)} (${intlLocations.toLocaleString('en-US')} locations, ${intlCountries} countries)`;
 
   } catch (e) {
     console.error('Error loading rate data:', e);

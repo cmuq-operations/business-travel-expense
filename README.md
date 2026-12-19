@@ -11,6 +11,7 @@ The calculator is published on a **Google Site**. This repository is the source:
 | `index.html` | The calculator (source). |
 | `data/domestic-rates.json` | GSA domestic (CONUS) rates, the standard rate, and the M&IE meal breakdown tiers. |
 | `data/international-rates.json` | State Department foreign (OCONUS) rates and the GSA OCONUS meal breakdown table ($1 to $265). |
+| `scripts/update_domestic_rates.py` | Converts GSA's yearly rates spreadsheet into `data/domestic-rates.json`. |
 | `scripts/build_google_site.py` | Bundles `index.html` and both rate files into one file for Google Sites. |
 | `google-site/per-diem-calculator.html` | **The file to paste into Google Sites.** Built by the script; do not edit it by hand. |
 
@@ -38,12 +39,17 @@ The Google Site keeps its own copy of the pasted code. **Changes in this reposit
 
 ## Updating rates
 
-Update the JSON files once per year (domestic) and as needed (international), keeping the same fields, then follow "Updating the Google Site" above. Also update the version and rate details in the footer of `index.html`.
+Update domestic rates once per year and international rates as needed, then follow "Updating the Google Site" above. The footer reads the rate set and effective dates from the data files, so it updates itself; change the version and "App updated" date in `index.html` only when the code changes.
 
 ### Domestic (CONUS) rates: `data/domestic-rates.json`
-- **Source:** [GSA Per Diem Files](https://www.gsa.gov/travel/plan-book/per-diem-rates/per-diem-files) (the fiscal year "Master Rates File").
+- **Source:** [GSA Per Diem Files](https://www.gsa.gov/travel/plan-book/per-diem-rates/per-diem-files) (the fiscal year rates spreadsheet, for example `FY2027_PerDiemRates_Validated090126.xlsx`).
 - **When:** Published mid-August, effective October 1.
-- **What to update:** `rates`, `metadata` (fiscal year, dates, `standardRate`), and `mieBreakdown` if GSA changes the M&IE tiers.
+- **How:**
+  1. Download the new year's spreadsheet from the GSA page.
+  2. Run (once: `pip install openpyxl`):
+     `python3 scripts/update_domestic_rates.py <downloaded file>.xlsx --url <the file's GSA link>`
+  3. The script rewrites `data/domestic-rates.json` and checks that every city's seasons cover the year and that every M&IE rate has a meal breakdown tier. It stops with a message if anything does not fit.
+- **Meal breakdown tiers:** kept from the current file. If GSA changes them (see [M&IE breakdowns](https://www.gsa.gov/travel/per-diem-rates/mie-breakdowns)), update `mieBreakdown` in the JSON before running the script.
 
 ### International (OCONUS) rates: `data/international-rates.json`
 - **Source:** [State Department Office of Allowances](https://allowances.state.gov/web920/per_diem.asp).
