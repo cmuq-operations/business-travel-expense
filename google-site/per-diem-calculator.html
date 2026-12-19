@@ -363,7 +363,7 @@
 
   <!-- Version footer -->
   <div style="text-align:center;padding:16px 0;font-size:0.75rem;color:var(--cmu-gray);border-top:1px solid var(--border);margin-top:10px;">
-    v1.9 | App updated Dec 19, 2026<span id="rateFooter"></span>
+    v1.10 | App updated Dec 19, 2026<span id="rateFooter"></span>
   </div>
 
 </div>
@@ -383,7 +383,7 @@ let days = [];
 let segmentCounter = 0;
 
 // Loaded from JSON files on init
-let STANDARD_RATE = {m: 68, l: 110};
+let STANDARD_RATE = null;         // {m, l}: standard CONUS rate for locations not listed
 let mieBreakdownTable = {};       // CONUS: 5 tiers (keyed by M&IE total)
 let oconusMieBreakdown = {};      // OCONUS: 265 tiers (keyed by M&IE total, $1-$265)
 let domesticRates = [];
@@ -402,6 +402,10 @@ const US_STATES = [
   ['VA','Virginia'],['WA','Washington'],['WV','West Virginia'],['WI','Wisconsin'],['WY','Wyoming'],
   ['DC','District of Columbia']
 ];
+
+// GSA's CONUS rates (including the standard rate) cover only the continental U.S.
+// Alaska and Hawaii rates are set by the Defense Travel Management Office instead.
+const NON_CONUS_STATES = ['AK', 'HI'];
 
 // ============================================================
 // Initialization — load rates from JSON files
@@ -431,7 +435,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
 
     // Load domestic rates (with seasonal data)
-    STANDARD_RATE = domData.metadata.standardRate || {m: 68, l: 110};
+    // The JSON stores the standard rate as {mie, lodging}; the app uses {m, l}
+    const std = domData.metadata.standardRate;
+    if (!std || !std.mie || !std.lodging) throw new Error('Standard rate missing from domestic-rates.json');
+    STANDARD_RATE = {m: std.mie, l: std.lodging};
     domesticRates = domData.rates.map(r => ({
       s: r.state, c: r.city, m: r.mie, l: r.lodging,
       sb: r.seasonBegin || '', se: r.seasonEnd || ''
@@ -616,9 +623,21 @@ function onStateChange(id) {
   seg.lodging = 0;
   seg.breakdown = null;
   document.getElementById(`seg_${id}_rateInfo`).classList.remove('visible');
+  showStatus(`seg_${id}_status`, '', '');
 
   if (!state) {
     citySel.innerHTML = '<option value="">Select state first...</option>';
+    return;
+  }
+
+  const stateName = US_STATES.find(s => s[0] === state)?.[1] || state;
+  if (NON_CONUS_STATES.includes(state)) {
+    citySel.innerHTML = '<option value="">Not covered by this tool</option>';
+    seg.cityCache = null;
+    showStatus(`seg_${id}_status`,
+      `${stateName} is outside the continental U.S., so GSA per diem rates do not apply. ` +
+      `Its rates are set by the Defense Travel Management Office (travel.dod.mil) and are not included in this tool.`,
+      'warning');
     return;
   }
 
@@ -628,10 +647,12 @@ function onStateChange(id) {
   const uniqueCities = [...new Map(stateCities.map(r => [r.c, r])).values()].sort((a, b) => a.c.localeCompare(b.c));
 
   citySel.innerHTML = '<option value="">Select city...</option>';
-  const stdOpt = document.createElement('option');
-  stdOpt.value = '__STANDARD__';
-  stdOpt.textContent = `All other ${US_STATES.find(s=>s[0]===state)?.[1]||state} locations ($${STANDARD_RATE.m} M&IE)`;
-  citySel.appendChild(stdOpt);
+  if (STANDARD_RATE) {
+    const stdOpt = document.createElement('option');
+    stdOpt.value = '__STANDARD__';
+    stdOpt.textContent = `All other ${stateName} locations ($${STANDARD_RATE.m} M&IE)`;
+    citySel.appendChild(stdOpt);
+  }
 
   uniqueCities.forEach(r => {
     const opt = document.createElement('option');
