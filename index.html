@@ -227,7 +227,7 @@
       <h1>Per Diem Meal & Incidentals Calculator</h1>
       <div class="subtitle">Carnegie Mellon University — Business Travel Expense</div>
     </div>
-    <button class="btn-print no-print" onclick="window.print()">Print / Save PDF</button>
+    <button class="btn-print no-print" onclick="printReport()">Print / Save PDF</button>
   </div>
 </header>
 
@@ -363,12 +363,12 @@
 
   <!-- Version footer -->
   <div style="text-align:center;padding:16px 0;font-size:0.75rem;color:var(--cmu-gray);border-top:1px solid var(--border);margin-top:10px;">
-    v1.7 | Updated Jun 28, 2026 | FY2026 Rates (seasonal) | Domestic: 296 locations | International: 1,034 locations (228 countries) |
-    <a href="https://github.com/cmuq-operations/business-travel-expense" target="_blank" style="color:var(--cmu-gray);">GitHub</a>
+    v1.8 | Updated Dec 19, 2026 | FY2026 Rates (seasonal) | Domestic: 296 locations | International: 1,034 locations (228 countries)
   </div>
 
 </div>
 
+<!-- PER_DIEM_DATA -->
 <script>
 // ============================================================
 // Constants & State
@@ -408,16 +408,23 @@ document.addEventListener('DOMContentLoaded', async () => {
   });
 
   try {
-    const cacheBust = `?v=1.4`;
-    const [domResp, intlResp] = await Promise.all([
-      fetch('data/domestic-rates.json' + cacheBust),
-      fetch('data/international-rates.json' + cacheBust)
-    ]);
-
-    if (!domResp.ok || !intlResp.ok) throw new Error('Failed to load rate files');
-
-    const domData = await domResp.json();
-    const intlData = await intlResp.json();
+    let domData, intlData;
+    if (window.PER_DIEM_DATA) {
+      // Single-file build for Google Sites: the rates are bundled into the page
+      // by scripts/build_google_site.py, so nothing needs to be fetched.
+      domData = window.PER_DIEM_DATA.domestic;
+      intlData = window.PER_DIEM_DATA.international;
+    } else {
+      // Source version: read the rates from the data/ folder. 'no-cache' makes the
+      // browser check for updated files instead of reusing an old copy.
+      const [domResp, intlResp] = await Promise.all([
+        fetch('data/domestic-rates.json', {cache: 'no-cache'}),
+        fetch('data/international-rates.json', {cache: 'no-cache'})
+      ]);
+      if (!domResp.ok || !intlResp.ok) throw new Error('Failed to load rate files');
+      domData = await domResp.json();
+      intlData = await intlResp.json();
+    }
 
     // Load domestic rates (with seasonal data)
     STANDARD_RATE = domData.metadata.standardRate || {m: 68, l: 110};
@@ -1264,6 +1271,50 @@ function copyJustification() {
   }
   // Drop the selection so the textarea doesn't stay highlighted
   if (window.getSelection) window.getSelection().removeAllRanges();
+}
+
+// ============================================================
+// Printing
+// ============================================================
+// On Google Sites the calculator runs inside a sandboxed frame, where browsers
+// can silently ignore window.print(). When embedded, open a print-ready copy of
+// the current page in a new tab and print from there instead.
+function printReport() {
+  let embedded;
+  try { embedded = window.self !== window.top; } catch (e) { embedded = true; }
+  if (!embedded) { window.print(); return; }
+
+  const w = window.open('', '_blank');
+  if (!w) { window.print(); return; } // new tab blocked: fall back to printing in place
+  w.document.open();
+  w.document.write(buildPrintCopy());
+  w.document.close();
+}
+
+function buildPrintCopy() {
+  // Write what the traveller typed and ticked into the HTML itself, so the copy shows it
+  document.querySelectorAll('input').forEach(el => {
+    if (el.type === 'checkbox') el.toggleAttribute('checked', el.checked);
+    else el.setAttribute('value', el.value);
+  });
+  document.querySelectorAll('select option').forEach(o => o.toggleAttribute('selected', o.selected));
+  document.querySelectorAll('textarea').forEach(t => { t.textContent = t.value; });
+
+  const copy = document.documentElement.cloneNode(true);
+  copy.querySelectorAll('script').forEach(s => s.remove()); // the copy is a static snapshot
+
+  const body = copy.querySelector('body');
+  const note = document.createElement('div');
+  note.className = 'no-print';
+  note.style.cssText = 'background:#e3f2fd;color:#1565c0;padding:10px 16px;font-size:0.9rem;text-align:center;';
+  note.textContent = 'This is a print copy of your calculation. If the print dialog does not open, press Ctrl+P (Windows) or Cmd+P (Mac). Close this tab to return to the calculator.';
+  body.insertBefore(note, body.firstChild);
+
+  const autoPrint = document.createElement('script');
+  autoPrint.textContent = 'window.addEventListener("load", function () { setTimeout(function () { window.print(); }, 300); });';
+  body.appendChild(autoPrint);
+
+  return '<!DOCTYPE html>\n' + copy.outerHTML;
 }
 </script>
 
