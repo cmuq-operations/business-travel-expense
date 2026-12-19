@@ -104,7 +104,7 @@
   .btn-sm { padding: 4px 12px; font-size: 0.8rem; }
   .btn-danger { background: #dc3545; color: white; }
 
-  .status { padding: 8px 12px; border-radius: 4px; font-size: 0.85rem; margin-top: 8px; display: none; }
+  .status { padding: 8px 12px; border-radius: 4px; font-size: 0.85rem; margin-top: 8px; display: none; white-space: pre-line; }
   .status.info { display: block; background: #e3f2fd; color: #1565c0; }
   .status.success { display: block; background: var(--success); color: #155724; }
   .status.error { display: block; background: #f8d7da; color: #721c24; }
@@ -347,7 +347,7 @@
       <p><strong>Legend:</strong>
         <span style="background:var(--highlight);padding:2px 6px;border-radius:3px;">Yellow</span> = First/last travel day (75% rate) &nbsp;
         <span style="background:#e3f2fd;padding:2px 6px;border-radius:3px;">Blue</span> = Transition day between cities (use checkboxes to deduct meals not available) &nbsp;
-        <span style="background:#e8f5e9;padding:2px 6px;border-radius:3px;">Green</span> = Extended stay (60% rate)
+        <span style="background:#e8f5e9;padding:2px 6px;border-radius:3px;">Green</span> = Extended stay: more than 30 consecutive days in one location (60% rate)
       </p>
       <p style="margin-top:6px;">Incidentals are always reimbursed in full. Use the "Deduct" checkboxes to remove meals that were provided (conference, group meals) or not available due to travel timing.</p>
       <p style="margin-top:6px;"><strong>Transition days:</strong> When two segments share the same date (e.g., depart City A and arrive City B on April 25), <strong>both rows appear</strong> — one labeled "departing" and one "arriving" — each using its own city's rates. Assign meals to the city where they were consumed. Incidentals are counted <strong>once</strong> (on the departing city row). To trigger this, set Segment 1's end date and Segment 2's start date to the same day.</p>
@@ -357,13 +357,13 @@
   <div class="policy-ref" style="display:none;">
     Per CMU Policy on Business Travel Expenses (cmu.edu/policies/financial-management/business-travel-expense.html).
     Per diem rates from U.S. GSA (gsa.gov) for domestic travel and U.S. Dept. of State for international travel.
-    First/last travel day reimbursed at 75%. Extended stays (&gt;30 days) reimbursed at 60%.
+    First/last travel day reimbursed at 75%. Stays of more than 30 consecutive days in one location reimbursed at 60%.
     Generated on <span id="printDate"></span>.
   </div>
 
   <!-- Version footer -->
   <div style="text-align:center;padding:16px 0;font-size:0.75rem;color:var(--cmu-gray);border-top:1px solid var(--border);margin-top:10px;">
-    v1.10 | App updated Dec 19, 2026<span id="rateFooter"></span>
+    v1.11 | App updated Dec 19, 2026<span id="rateFooter"></span>
   </div>
 
 </div>
@@ -384,6 +384,7 @@ let mieBreakdownTable = {};       // CONUS: 5 tiers (keyed by M&IE total)
 let oconusMieBreakdown = {};      // OCONUS: 265 tiers (keyed by M&IE total, $1-$265)
 let domesticRates = [];
 let internationalRates = [];
+let RATE_PERIODS = null;          // dates the loaded rate sets cover, for out-of-period warnings
 
 const US_STATES = [
   ['AL','Alabama'],['AK','Alaska'],['AZ','Arizona'],['AR','Arkansas'],['CA','California'],
@@ -458,14 +459,23 @@ document.addEventListener('DOMContentLoaded', async () => {
       oconusMieBreakdown[t.total] = {breakfast: t.breakfast, lunch: t.lunch, dinner: t.dinner, incidentals: t.incidentals};
     });
 
+    // Domestic rates cover one federal fiscal year (October 1 to September 30).
+    // International rates have no end date; they apply from their effective date.
+    const domEnd = new Date(domData.metadata.effectiveDate + 'T00:00:00');
+    domEnd.setFullYear(domEnd.getFullYear() + 1);
+    domEnd.setDate(domEnd.getDate() - 1);
+    RATE_PERIODS = {
+      domestic: {label: domData.metadata.fiscalYear, start: domData.metadata.effectiveDate, end: toISODate(domEnd)},
+      international: {start: intlData.metadata.effectiveDate}
+    };
+
     // Footer: state which rate sets are loaded, read from the data files themselves
-    const fmtDate = iso => new Date(iso + 'T00:00:00').toLocaleDateString('en-US', {year: 'numeric', month: 'long', day: 'numeric'});
     const domLocations = new Set(domesticRates.map(r => `${r.s}|${r.c}`)).size;
     const intlLocations = new Set(internationalRates.map(r => `${r.c}|${r.p}`)).size;
     const intlCountries = new Set(internationalRates.map(r => r.c)).size;
     document.getElementById('rateFooter').textContent =
-      ` | Domestic rates: GSA ${domData.metadata.fiscalYear}, effective ${fmtDate(domData.metadata.effectiveDate)} (${domLocations.toLocaleString('en-US')} locations)` +
-      ` | International rates: U.S. Department of State, effective ${fmtDate(intlData.metadata.effectiveDate)} (${intlLocations.toLocaleString('en-US')} locations, ${intlCountries} countries)`;
+      ` | Domestic rates: GSA ${domData.metadata.fiscalYear}, effective ${fmtLongDate(domData.metadata.effectiveDate)} (${domLocations.toLocaleString('en-US')} locations)` +
+      ` | International rates: U.S. Department of State, effective ${fmtLongDate(intlData.metadata.effectiveDate)} (${intlLocations.toLocaleString('en-US')} locations, ${intlCountries} countries)`;
 
   } catch (e) {
     console.error('Error loading rate data:', e);
@@ -496,6 +506,8 @@ function setLodging(mode) {
     note.className = 'status info';
     note.style.display = 'block';
   }
+  // Show or hide the lodging rate on each segment's rate line
+  segments.forEach(s => { if (s.destination) showSegRate(s.id, s); });
   // Re-render if grid already generated
   if (days.length > 0) {
     renderGrid();
@@ -517,6 +529,11 @@ function removeSegment(id) {
   if (segments.length <= 1) return;
   segments = segments.filter(s => s.id !== id);
   document.getElementById(`seg_${id}`).remove();
+  // Renumber the remaining segments so the headings stay 1, 2, 3...
+  segments.forEach((s, i) => {
+    const h = document.querySelector(`#seg_${s.id} .segment-header h3`);
+    if (h) h.textContent = `Segment ${i + 1}`;
+  });
 }
 
 function renderSegment(seg) {
@@ -738,8 +755,13 @@ function onIntlPostChange(id) {
 function showSegRate(id, seg) {
   const info = document.getElementById(`seg_${id}_rateInfo`);
   let text = `${seg.destination} — M&IE: $${seg.mie}/day`;
-  if (lodgingMode === 'perdiem' && seg.lodging) {
-    text += ` | Lodging: $${seg.lodging}/night`;
+  if (lodgingMode === 'perdiem') {
+    // Seasonal locations have several lodging rates; show the range
+    const nightly = (seg.seasonalRates || []).map(r => r.l).filter(Boolean);
+    if (nightly.length) {
+      const lo = Math.min(...nightly), hi = Math.max(...nightly);
+      text += lo === hi ? ` | Lodging: $${lo}/night` : ` | Lodging: $${lo} to $${hi}/night, depending on season`;
+    }
   }
   info.textContent = text;
   info.classList.add('visible');
@@ -778,6 +800,43 @@ function generateGrid() {
   // Sort segments by start date
   const sorted = [...segments].sort((a, b) => a.startDate.localeCompare(b.startDate));
 
+  // Segments may share one date (a transition day: one ends the day the next begins),
+  // but must not overlap beyond that, or the same days would be paid twice.
+  // Gaps between segments are allowed but flagged, because those days are not paid.
+  const warnings = [];
+  for (let i = 1; i < sorted.length; i++) {
+    const prev = sorted[i - 1], cur = sorted[i];
+    if (cur.startDate < prev.endDate) {
+      showStatus('globalStatus',
+        `"${prev.destination}" (${fmtLongDate(prev.startDate)} to ${fmtLongDate(prev.endDate)}) and ` +
+        `"${cur.destination}" (${fmtLongDate(cur.startDate)} to ${fmtLongDate(cur.endDate)}) overlap. ` +
+        `Segments can share only one date: the day you leave one destination and arrive at the next. Please adjust the dates.`,
+        'error');
+      return;
+    }
+    const gapDays = daysBetween(prev.endDate, cur.startDate) - 1;
+    if (gapDays > 0) {
+      warnings.push(`No destination covers the ${plural(gapDays, 'day', 'days')} between ${fmtLongDate(prev.endDate)} ` +
+        `and ${fmtLongDate(cur.startDate)}, so ${gapDays === 1 ? 'it is' : 'they are'} not included. ` +
+        `If you were travelling then, please add a segment for ${gapDays === 1 ? 'that day' : 'those days'}.`);
+    }
+  }
+
+  // Extended stay (CMU policy): more than 30 consecutive days in ONE location are paid
+  // at 60%, starting from the first day there. Back-to-back segments at the same
+  // destination count as one stay.
+  const extendedSegs = new Set();
+  let stay = [sorted[0]];
+  const closeStay = () => {
+    if (daysBetween(stay[0].startDate, stay[stay.length - 1].endDate) + 1 > 30) stay.forEach(s => extendedSegs.add(s));
+  };
+  for (let i = 1; i < sorted.length; i++) {
+    const prev = stay[stay.length - 1], cur = sorted[i];
+    if (cur.destination === prev.destination && daysBetween(prev.endDate, cur.startDate) <= 1) stay.push(cur);
+    else { closeStay(); stay = [cur]; }
+  }
+  closeStay();
+
   // Build a set of transition dates: when seg[i-1].endDate === seg[i].startDate,
   // that date is a transition day owned by the NEW segment (seg[i]).
   // We skip that date from the previous segment to avoid duplication.
@@ -788,24 +847,18 @@ function generateGrid() {
     }
   }
 
-  // Compute total trip length (first start to last end)
-  const tripStart = new Date(sorted[0].startDate + 'T00:00:00');
-  const tripEnd = new Date(sorted[sorted.length - 1].endDate + 'T00:00:00');
-  const totalTripDays = Math.round((tripEnd - tripStart) / 86400000) + 1;
-  const isExtended = totalTripDays > 30;
-
   days = [];
   let globalDayNum = 0;
 
   sorted.forEach((seg, segIdx) => {
     const startD = new Date(seg.startDate + 'T00:00:00');
-    const endD = new Date(seg.endDate + 'T00:00:00');
-    const segDays = Math.round((endD - startD) / 86400000) + 1;
+    const segDays = daysBetween(seg.startDate, seg.endDate) + 1;
+    const isExtended = extendedSegs.has(seg);
 
     for (let i = 0; i < segDays; i++) {
       const d = new Date(startD);
       d.setDate(d.getDate() + i);
-      const dateStr = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+      const dateStr = toISODate(d);
 
       // Resolve seasonal rate for this specific day
       const seasonalEntry = getSeasonalRate(seg.seasonalRates, d);
@@ -880,6 +933,26 @@ function generateGrid() {
       });
     }
   });
+
+  // Warn when travel falls outside the period the loaded rates cover
+  if (RATE_PERIODS) {
+    const countDates = test => new Set(days.filter(test).map(d => d.dateStr)).size;
+    const dom = RATE_PERIODS.domestic;
+    const domOutside = countDates(d => d.segmentType === 'domestic' && (d.dateStr < dom.start || d.dateStr > dom.end));
+    if (domOutside) {
+      warnings.push(`The domestic rates loaded are GSA ${dom.label}, which apply from ${fmtLongDate(dom.start)} ` +
+        `to ${fmtLongDate(dom.end)}. ${plural(domOutside, 'day', 'days')} of this trip ${domOutside === 1 ? 'falls' : 'fall'} ` +
+        `outside that period, so the domestic rates shown for ${domOutside === 1 ? 'it' : 'them'} may not be correct.`);
+    }
+    const intl = RATE_PERIODS.international;
+    const intlBefore = countDates(d => d.segmentType === 'international' && d.dateStr < intl.start);
+    if (intlBefore) {
+      warnings.push(`The international rates loaded took effect on ${fmtLongDate(intl.start)}. ` +
+        `${plural(intlBefore, 'day', 'days')} of this trip ${intlBefore === 1 ? 'is' : 'are'} before that date, ` +
+        `so the international rates shown for ${intlBefore === 1 ? 'it' : 'them'} may not be correct.`);
+    }
+  }
+  if (warnings.length) showStatus('globalStatus', warnings.join('\n'), 'warning');
 
   renderGrid();
   document.getElementById('bulkSelectCard').classList.remove('hidden');
@@ -958,7 +1031,7 @@ function renderGrid() {
     const allChk = (day.providedBreakfast && day.providedLunch && day.providedDinner) ? 'checked' : '';
 
     let html = `
-      <td><input type="checkbox" ${allChk} onchange="toggleDay(${idx}, this.checked)" title="Deduct all meals for this day" style="margin-right:6px;">${dateStr}</td>
+      <td><input type="checkbox" id="allChk_${idx}" ${allChk} onchange="toggleDay(${idx}, this.checked)" title="Deduct all meals for this day" style="margin-right:6px;">${dateStr}</td>
       <td style="text-align:center">${day.dayNum}</td>
       <td class="amount">$${day.adjustedMIE.toFixed(2)}${rateNote}</td>
       <td class="meal-cell" id="bCell_${idx}"><input type="checkbox" ${bChk} onchange="toggleMeal(${idx},'breakfast',this.checked)"><span>$${day.breakfast.toFixed(2)}</span></td>
@@ -1018,6 +1091,9 @@ function recalculate() {
     updateMealCell(`bCell_${idx}`, day.breakfast, day.providedBreakfast);
     updateMealCell(`lCell_${idx}`, day.lunch, day.providedLunch);
     updateMealCell(`dCell_${idx}`, day.dinner, day.providedDinner);
+    // Keep the row's "deduct all" box in step with the three meal boxes
+    const allBox = document.getElementById(`allChk_${idx}`);
+    if (allBox) allBox.checked = day.providedBreakfast && day.providedLunch && day.providedDinner;
 
     document.getElementById(`reimb_${idx}`).textContent = `$${dayTotal.toFixed(2)}`;
 
@@ -1116,6 +1192,18 @@ function clearAllMeals() {
 // ============================================================
 function round(n) { return Math.round(n * 100) / 100; }
 
+// Local-date helpers; dates are handled as "YYYY-MM-DD" strings at local midnight
+function toISODate(d) {
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+function daysBetween(isoA, isoB) {
+  return Math.round((new Date(isoB + 'T00:00:00') - new Date(isoA + 'T00:00:00')) / 86400000);
+}
+function fmtLongDate(iso) {
+  return new Date(iso + 'T00:00:00').toLocaleDateString('en-US', {year: 'numeric', month: 'long', day: 'numeric'});
+}
+function plural(n, one, many) { return `${n} ${n === 1 ? one : many}`; }
+
 // Resolve the correct M&IE and lodging for a date based on seasonal entries
 // Season dates are like "01/01"-"06/30" (MM/DD without year)
 function getSeasonalRate(seasonalRates, date) {
@@ -1123,7 +1211,8 @@ function getSeasonalRate(seasonalRates, date) {
     return seasonalRates?.[0] || null;
   }
   const month = date.getMonth() + 1;
-  const day = date.getDate();
+  // 29 February belongs to whichever season contains 28 February (seasons end "02/28")
+  const day = (month === 2 && date.getDate() === 29) ? 28 : date.getDate();
   const mmdd = month * 100 + day; // e.g., March 15 = 315, Dec 1 = 1201
 
   for (const entry of seasonalRates) {
@@ -1233,16 +1322,20 @@ function generateJustification() {
     clauses.push(`${lastMeals} at ${fmtPct(last)} for last day, ${fmtDate(last)}`);
   }
 
-  // Middle: emit one range per distinct factor, plus exceptions for days with deductions
+  // Middle: one date range per run of consecutive days at the same rate, plus exceptions
+  // for days with deductions. A change of rate or a gap in the dates starts a new range,
+  // so a range never includes days paid at a different rate.
   if (middle.length > 0) {
-    const factorBuckets = new Map();
+    const runs = [];
     for (const d of middle) {
       const pct = fmtPct(d);
-      if (!factorBuckets.has(pct)) factorBuckets.set(pct, []);
-      factorBuckets.get(pct).push(d);
+      const last = runs[runs.length - 1];
+      const prevDay = last && last.group[last.group.length - 1];
+      if (last && last.pct === pct && daysBetween(prevDay.dateStr, d.dateStr) === 1) last.group.push(d);
+      else runs.push({pct, group: [d]});
     }
 
-    for (const [pct, group] of factorBuckets) {
+    for (const {pct, group} of runs) {
       const start = group[0];
       const end = group[group.length - 1];
       const exceptions = group.filter(d => describeMeals(d) !== 'meals and incidentals');

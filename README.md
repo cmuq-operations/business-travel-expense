@@ -14,6 +14,7 @@ The calculator is published on a **Google Site**. This repository is the source:
 | `scripts/update_domestic_rates.py` | Converts GSA's yearly rates spreadsheet into `data/domestic-rates.json`. |
 | `scripts/build_google_site.py` | Bundles `index.html` and both rate files into one file for Google Sites. |
 | `google-site/per-diem-calculator.html` | **The file to paste into Google Sites.** Built by the script; do not edit it by hand. |
+| `tests/check_calculator.js` | Automated checks of the calculator against known answers. |
 
 ## Why a build step
 
@@ -61,11 +62,18 @@ Update domestic rates once per year and international rates as needed, then foll
 | Rule | Detail |
 |------|--------|
 | First/last travel day | 75% of daily M&IE rate |
-| Extended stay (>30 days) | 60% of daily M&IE rate |
+| Extended stay | More than 30 consecutive days in one location: 60% of daily M&IE rate, from the first day there. Each location is counted separately. |
 | Transition day (city change) | Both cities appear for the shared date; assign meals to the city where they were eaten; incidentals counted once |
 | Provided meals | Meal component deducted; incidentals always included |
 | Lodging (per diem option) | Charged per night, so not on the final checkout day |
 | Non-employees | Must use actual receipts (this tool is for per diem employees only) |
+
+The calculator also:
+- **Blocks overlapping segments.** Two segments may share only one date (the day of travel between them).
+- **Flags gaps** between segments, because days not covered by a segment are not paid.
+- **Flags travel outside the loaded rates' period:** domestic days outside the loaded GSA fiscal year, and international days before the loaded rates took effect.
+
+**Not covered:** Alaska, Hawaii, and U.S. territories (Puerto Rico, Guam, and others). Their rates are set by the Defense Travel Management Office, not GSA or the State Department.
 
 ## Printing on Google Sites
 
@@ -75,3 +83,14 @@ Google Sites runs embedded code inside a restricted frame, where browsers can ig
 
 - **Built file:** open `google-site/per-diem-calculator.html` directly in a browser. It works offline.
 - **Source version:** run `python3 -m http.server` in the repository root and open <http://localhost:8000>. A server is needed because browsers block a page opened from disk from reading the `data/` files.
+
+## Automated checks
+
+`tests/check_calculator.js` opens the built file in a headless browser and checks results against known answers (standard rate, seasonal lodging, overlaps and gaps, the 60% rule, the justification text, and more). Run it after any change, before pasting into Google Sites:
+
+```
+npm install playwright && npx playwright install chromium   # once
+python3 scripts/build_google_site.py && node tests/check_calculator.js
+```
+
+It prints PASS or FAIL for each check. Some expected amounts assume the FY2027 domestic rates, so they need updating when the rates change each year.
