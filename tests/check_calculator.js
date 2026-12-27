@@ -1,10 +1,10 @@
 // Automated checks for the per diem calculator.
 //
-// Runs the built single-file version (google-site/per-diem-calculator.html) in a
+// Runs the built page (apps-script/index.html), using the manual form only, in a
 // headless browser and compares its results with known answers.
 //
 // Setup (once):   npm install playwright && npx playwright install chromium
-// Run:            python3 scripts/build_google_site.py && node tests/check_calculator.js
+// Run:            python3 scripts/build_apps_script.py && node tests/check_calculator.js
 //
 // The expected amounts assume the FY2027 GSA domestic rates. When the rates are
 // updated each year, some expected amounts here will need updating too.
@@ -12,7 +12,7 @@
 const path = require('path');
 const { chromium } = require('playwright');
 
-const FILE = 'file://' + path.resolve(__dirname, '..', 'google-site', 'per-diem-calculator.html');
+const FILE = 'file://' + path.resolve(__dirname, '..', 'apps-script', 'index.html');
 let failures = 0;
 
 function check(name, actual, expected) {
@@ -43,7 +43,7 @@ async function setSegment(page, n, dest, start, end) {
   await page.fill(`[id="seg_${n}_end"]`, end);
 }
 
-const generate = page => page.click('text=Generate Daily Grid');
+const generate = page => page.getByRole('button', {name: 'Generate Daily Grid'}).click();
 const status = page => page.locator('#globalStatus').innerText();
 const summaryValue = (page, label) => page.evaluate(label => {
   const box = [...document.querySelectorAll('#summaryGrid .summary-box')]
@@ -136,11 +136,12 @@ const summaryValue = (page, label) => page.evaluate(label => {
   await setSegment(p, 2, ['MA', 'Boston / Cambridge'], '2027-02-10', '2027-02-14');
   await generate(p);
   const just = await p.inputValue('#justificationText');
-  check('Justification: first 100% range stops before the 60% stay', just, t => t.includes('100% of meals and incidentals from 01/02/27 to 01/05/27'));
-  check('Justification: 60% range', just, t => t.includes('60% of meals and incidentals from 01/06/27 to 02/09/27'));
-  check('Justification: second 100% range', just, t => t.includes('100% of meals and incidentals from 02/10/27 to 02/13/27'));
+  check('Justification: names the long-stay rate and where it applies', just, t => t.includes('60% rate in Pennsylvania; first and last days at 75%'));
+  check('Justification: dates and number of days', just, t => t.includes('Jan. 1-Feb. 14, 2027 (45 days;'));
+  check('Justification: 240 characters or fewer', just.length, n => n <= 240);
+  check('Justification: says what is missing', await p.locator('#justNote').innerText(), t => t.includes('travel request number, traveler name, and trip purpose'));
   // Segment headings renumber after a removal
-  await p.click('#seg_1 .btn-danger');
+  await p.click('#seg_1 .btn-remove');
   check('Segments renumber after removing one',
     await p.$$eval('.segment-header h3', hs => hs.map(h => h.textContent)), v => JSON.stringify(v) === '["Segment 1","Segment 2"]');
   await p.close();

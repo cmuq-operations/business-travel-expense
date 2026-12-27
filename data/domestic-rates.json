@@ -3,7 +3,7 @@
     "source": "U.S. General Services Administration (GSA)",
     "fiscalYear": "FY2027",
     "effectiveDate": "2026-10-01",
-    "lastUpdated": "2026-12-19",
+    "lastUpdated": "2026-12-27",
     "downloadUrl": "https://www.gsa.gov/system/files/FY2027_PerDiemRates_Validated090126.xlsx",
     "standardRate": {
       "mie": 68,
@@ -52,6 +52,7 @@
     {
       "state": "AL",
       "city": "Birmingham",
+      "area": "Jefferson",
       "mie": 80,
       "lodging": 135,
       "seasonBegin": "",
@@ -60,6 +61,7 @@
     {
       "state": "AL",
       "city": "Gulf Shores",
+      "area": "Baldwin",
       "mie": 74,
       "lodging": 144,
       "seasonBegin": "10/01",
@@ -68,6 +70,7 @@
     {
       "state": "AL",
       "city": "Gulf Shores",
+      "area": "Baldwin",
       "mie": 74,
       "lodging": 177,
       "seasonBegin": "03/01",
@@ -76,6 +79,7 @@
     {
       "state": "AL",
       "city": "Gulf Shores",
+      "area": "Baldwin",
       "mie": 74,
       "lodging": 221,
       "seasonBegin": "06/01",
@@ -84,6 +88,7 @@
     {
       "state": "AL",
       "city": "Gulf Shores",
+      "area": "Baldwin",
       "mie": 74,
       "lodging": 144,
       "seasonBegin": "08/01",
@@ -92,6 +97,7 @@
     {
       "state": "AL",
       "city": "Huntsville",
+      "area": "Madison",
       "mie": 74,
       "lodging": 146,
       "seasonBegin": "",
@@ -100,6 +106,7 @@
     {
       "state": "AL",
       "city": "Mobile",
+      "area": "Mobile",
       "mie": 74,
       "lodging": 126,
       "seasonBegin": "",
@@ -108,6 +115,7 @@
     {
       "state": "AR",
       "city": "Hot Springs",
+      "area": "Garland",
       "mie": 68,
       "lodging": 115,
       "seasonBegin": "",
@@ -116,6 +124,7 @@
     {
       "state": "AZ",
       "city": "Grand Canyon / Flagstaff",
+      "area": "Coconino / Yavapai less the city of Sedona",
       "mie": 80,
       "lodging": 152,
       "seasonBegin": "10/01",
@@ -124,6 +133,7 @@
     {
       "state": "AZ",
       "city": "Grand Canyon / Flagstaff",
+      "area": "Coconino / Yavapai less the city of Sedona",
       "mie": 80,
       "lodging": 113,
       "seasonBegin": "11/01",
@@ -132,6 +142,7 @@
     {
       "state": "AZ",
       "city": "Grand Canyon / Flagstaff",
+      "area": "Coconino / Yavapai less the city of Sedona",
       "mie": 80,
       "lodging": 152,
       "seasonBegin": "03/01",
@@ -140,6 +151,7 @@
     {
       "state": "AZ",
       "city": "Kayenta",
+      "area": "Navajo",
       "mie": 74,
       "lodging": 147,
       "seasonBegin": "",
@@ -148,6 +160,7 @@
     {
       "state": "AZ",
       "city": "Phoenix / Scottsdale",
+      "area": "Maricopa",
       "mie": 86,
       "lodging": 165,
       "seasonBegin": "10/01",
@@ -156,6 +169,7 @@
     {
       "state": "AZ",
       "city": "Phoenix / Scottsdale",
+      "area": "Maricopa",
       "mie": 86,
       "lodging": 232,
       "seasonBegin": "02/01",
@@ -164,6 +178,7 @@
     {
       "state": "AZ",
       "city": "Phoenix / Scottsdale",
+      "area": "Maricopa",
       "mie": 86,
       "lodging": 171,
       "seasonBegin": "04/01",
@@ -172,6 +187,7 @@
     {
       "state": "AZ",
       "city": "Phoenix / Scottsdale",
+      "area": "Maricopa",
       "mie": 86,
       "lodging": 122,
       "seasonBegin": "06/01",
@@ -180,6 +196,7 @@
     {
       "state": "AZ",
       "city": "Phoenix / Scottsdale",
+      "area": "Maricopa",
       "mie": 86,
       "lodging": 165,
       "seasonBegin": "09/01",
@@ -188,6 +205,7 @@
     {
       "state": "AZ",
       "city": "Sedona",
+      "area": "City Limits of Sedona",
       "mie": 92,
       "lodging": 220,
       "seasonBegin": "10/01",
@@ -196,6 +214,7 @@
     {
       "state": "AZ",
       "city": "Sedona",
+      "area": "City Limits of Sedona",
       "mie": 92,
       "lodging": 172,
       "seasonBegin": "01/01",
@@ -204,6 +223,7 @@
     {
       "state": "AZ",
       "city": "Sedona",
+      "area": "City Limits of Sedona",
       "mie": 92,
       "lodging": 282,
       "seasonBegin": "03/01",
@@ -212,6 +232,7 @@
     {
       "state": "AZ",
       "city": "Sedona",
+      "area": "City Limits of Sedona",
       "mie": 92,
       "lodging": 189,
       "seasonBegin": "05/01",
@@ -220,6 +241,7 @@
     {
       "state": "AZ",
       "city": "Sedona",
+      "area": "City Limits of Sedona",
       "mie": 92,
       "lodging": 220,
       "seasonBegin": "09/01",
@@ -228,6 +250,7 @@
     {
       "state": "AZ",
       "city": "Tucson",
+      "area": "Pima",
       "mie": 80,
       "lodging": 154,
       "seasonBegin": "10/01",
@@ -236,6 +259,7 @@
     {
       "state": "AZ",
       "city": "Tucson",
+      "area": "Pima",
       "mie": 80,
       "lodging": 208,
       "seasonBegin": "01/01",
@@ -244,6 +268,7 @@
     {
       "state": "AZ",
       "city": "Tucson",
+      "area": "Pima",
       "mie": 80,
       "lodging": 154,
       "seasonBegin": "04/01",
@@ -252,6 +277,7 @@
     {
       "state": "CA",
       "city": "Antioch / Brentwood / Concord",
+      "area": "Contra Costa",
       "mie": 86,
       "lodging": 147,
       "seasonBegin": "",
@@ -260,6 +286,7 @@
     {
       "state": "CA",
       "city": "Bakersfield / Ridgecrest",
+      "area": "Kern",
       "mie": 74,
       "lodging": 164,
       "seasonBegin": "",
@@ -268,6 +295,7 @@
     {
       "state": "CA",
       "city": "Barstow / Ontario / Victorville",
+      "area": "San Bernardino",
       "mie": 86,
       "lodging": 129,
       "seasonBegin": "",
@@ -276,6 +304,7 @@
     {
       "state": "CA",
       "city": "Death Valley",
+      "area": "Inyo / NAWS China Lake",
       "mie": 80,
       "lodging": 154,
       "seasonBegin": "",
@@ -284,6 +313,7 @@
     {
       "state": "CA",
       "city": "Eureka / Arcata / McKinleyville",
+      "area": "Humboldt",
       "mie": 86,
       "lodging": 130,
       "seasonBegin": "10/01",
@@ -292,6 +322,7 @@
     {
       "state": "CA",
       "city": "Eureka / Arcata / McKinleyville",
+      "area": "Humboldt",
       "mie": 86,
       "lodging": 181,
       "seasonBegin": "06/01",
@@ -300,6 +331,7 @@
     {
       "state": "CA",
       "city": "Eureka / Arcata / McKinleyville",
+      "area": "Humboldt",
       "mie": 86,
       "lodging": 130,
       "seasonBegin": "09/01",
@@ -308,6 +340,7 @@
     {
       "state": "CA",
       "city": "Fresno",
+      "area": "Fresno",
       "mie": 86,
       "lodging": 136,
       "seasonBegin": "",
@@ -316,6 +349,7 @@
     {
       "state": "CA",
       "city": "Los Angeles",
+      "area": "Los Angeles / Orange / Ventura / Edwards AFB less the city of Santa Monica",
       "mie": 86,
       "lodging": 199,
       "seasonBegin": "",
@@ -324,6 +358,7 @@
     {
       "state": "CA",
       "city": "Mammoth Lakes",
+      "area": "Mono",
       "mie": 86,
       "lodging": 146,
       "seasonBegin": "10/01",
@@ -332,6 +367,7 @@
     {
       "state": "CA",
       "city": "Mammoth Lakes",
+      "area": "Mono",
       "mie": 86,
       "lodging": 208,
       "seasonBegin": "12/01",
@@ -340,6 +376,7 @@
     {
       "state": "CA",
       "city": "Mammoth Lakes",
+      "area": "Mono",
       "mie": 86,
       "lodging": 146,
       "seasonBegin": "04/01",
@@ -348,6 +385,7 @@
     {
       "state": "CA",
       "city": "Mill Valley / San Rafael / Novato",
+      "area": "Marin",
       "mie": 92,
       "lodging": 169,
       "seasonBegin": "",
@@ -356,6 +394,7 @@
     {
       "state": "CA",
       "city": "Monterey",
+      "area": "Monterey",
       "mie": 92,
       "lodging": 196,
       "seasonBegin": "10/01",
@@ -364,6 +403,7 @@
     {
       "state": "CA",
       "city": "Monterey",
+      "area": "Monterey",
       "mie": 92,
       "lodging": 209,
       "seasonBegin": "02/01",
@@ -372,6 +412,7 @@
     {
       "state": "CA",
       "city": "Monterey",
+      "area": "Monterey",
       "mie": 92,
       "lodging": 293,
       "seasonBegin": "07/01",
@@ -380,6 +421,7 @@
     {
       "state": "CA",
       "city": "Monterey",
+      "area": "Monterey",
       "mie": 92,
       "lodging": 196,
       "seasonBegin": "09/01",
@@ -388,6 +430,7 @@
     {
       "state": "CA",
       "city": "Napa",
+      "area": "Napa",
       "mie": 92,
       "lodging": 266,
       "seasonBegin": "10/01",
@@ -396,6 +439,7 @@
     {
       "state": "CA",
       "city": "Napa",
+      "area": "Napa",
       "mie": 92,
       "lodging": 194,
       "seasonBegin": "12/01",
@@ -404,6 +448,7 @@
     {
       "state": "CA",
       "city": "Napa",
+      "area": "Napa",
       "mie": 92,
       "lodging": 266,
       "seasonBegin": "04/01",
@@ -412,6 +457,7 @@
     {
       "state": "CA",
       "city": "Oakhurst",
+      "area": "Madera",
       "mie": 80,
       "lodging": 137,
       "seasonBegin": "",
@@ -420,6 +466,7 @@
     {
       "state": "CA",
       "city": "Oakland",
+      "area": "Alameda",
       "mie": 92,
       "lodging": 152,
       "seasonBegin": "",
@@ -428,6 +475,7 @@
     {
       "state": "CA",
       "city": "Palm Springs",
+      "area": "Riverside",
       "mie": 86,
       "lodging": 186,
       "seasonBegin": "10/01",
@@ -436,6 +484,7 @@
     {
       "state": "CA",
       "city": "Palm Springs",
+      "area": "Riverside",
       "mie": 86,
       "lodging": 192,
       "seasonBegin": "02/01",
@@ -444,6 +493,7 @@
     {
       "state": "CA",
       "city": "Palm Springs",
+      "area": "Riverside",
       "mie": 86,
       "lodging": 141,
       "seasonBegin": "05/01",
@@ -452,6 +502,7 @@
     {
       "state": "CA",
       "city": "Point Arena / Gualala",
+      "area": "Mendocino",
       "mie": 86,
       "lodging": 134,
       "seasonBegin": "",
@@ -460,6 +511,7 @@
     {
       "state": "CA",
       "city": "Sacramento",
+      "area": "Sacramento",
       "mie": 86,
       "lodging": 156,
       "seasonBegin": "",
@@ -468,6 +520,7 @@
     {
       "state": "CA",
       "city": "San Diego",
+      "area": "San Diego",
       "mie": 86,
       "lodging": 208,
       "seasonBegin": "10/01",
@@ -476,6 +529,7 @@
     {
       "state": "CA",
       "city": "San Diego",
+      "area": "San Diego",
       "mie": 86,
       "lodging": 249,
       "seasonBegin": "06/01",
@@ -484,6 +538,7 @@
     {
       "state": "CA",
       "city": "San Diego",
+      "area": "San Diego",
       "mie": 86,
       "lodging": 208,
       "seasonBegin": "08/01",
@@ -492,6 +547,7 @@
     {
       "state": "CA",
       "city": "San Francisco",
+      "area": "San Francisco",
       "mie": 92,
       "lodging": 279,
       "seasonBegin": "10/01",
@@ -500,6 +556,7 @@
     {
       "state": "CA",
       "city": "San Francisco",
+      "area": "San Francisco",
       "mie": 92,
       "lodging": 325,
       "seasonBegin": "01/01",
@@ -508,6 +565,7 @@
     {
       "state": "CA",
       "city": "San Francisco",
+      "area": "San Francisco",
       "mie": 92,
       "lodging": 232,
       "seasonBegin": "04/01",
@@ -516,6 +574,7 @@
     {
       "state": "CA",
       "city": "San Francisco",
+      "area": "San Francisco",
       "mie": 92,
       "lodging": 279,
       "seasonBegin": "09/01",
@@ -524,6 +583,7 @@
     {
       "state": "CA",
       "city": "San Luis Obispo",
+      "area": "San Luis Obispo",
       "mie": 86,
       "lodging": 170,
       "seasonBegin": "10/01",
@@ -532,6 +592,7 @@
     {
       "state": "CA",
       "city": "San Luis Obispo",
+      "area": "San Luis Obispo",
       "mie": 86,
       "lodging": 213,
       "seasonBegin": "06/01",
@@ -540,6 +601,7 @@
     {
       "state": "CA",
       "city": "San Luis Obispo",
+      "area": "San Luis Obispo",
       "mie": 86,
       "lodging": 170,
       "seasonBegin": "08/01",
@@ -548,6 +610,7 @@
     {
       "state": "CA",
       "city": "San Mateo / Foster City / Belmont",
+      "area": "San Mateo",
       "mie": 86,
       "lodging": 217,
       "seasonBegin": "10/01",
@@ -556,6 +619,7 @@
     {
       "state": "CA",
       "city": "San Mateo / Foster City / Belmont",
+      "area": "San Mateo",
       "mie": 86,
       "lodging": 194,
       "seasonBegin": "12/01",
@@ -564,6 +628,7 @@
     {
       "state": "CA",
       "city": "San Mateo / Foster City / Belmont",
+      "area": "San Mateo",
       "mie": 86,
       "lodging": 217,
       "seasonBegin": "09/01",
@@ -572,6 +637,7 @@
     {
       "state": "CA",
       "city": "Santa Barbara",
+      "area": "Santa Barbara",
       "mie": 92,
       "lodging": 214,
       "seasonBegin": "10/01",
@@ -580,6 +646,7 @@
     {
       "state": "CA",
       "city": "Santa Barbara",
+      "area": "Santa Barbara",
       "mie": 92,
       "lodging": 277,
       "seasonBegin": "07/01",
@@ -588,6 +655,7 @@
     {
       "state": "CA",
       "city": "Santa Barbara",
+      "area": "Santa Barbara",
       "mie": 92,
       "lodging": 214,
       "seasonBegin": "09/01",
@@ -596,6 +664,7 @@
     {
       "state": "CA",
       "city": "Santa Cruz",
+      "area": "Santa Cruz",
       "mie": 86,
       "lodging": 149,
       "seasonBegin": "10/01",
@@ -604,6 +673,7 @@
     {
       "state": "CA",
       "city": "Santa Cruz",
+      "area": "Santa Cruz",
       "mie": 86,
       "lodging": 181,
       "seasonBegin": "06/01",
@@ -612,6 +682,7 @@
     {
       "state": "CA",
       "city": "Santa Cruz",
+      "area": "Santa Cruz",
       "mie": 86,
       "lodging": 149,
       "seasonBegin": "09/01",
@@ -620,6 +691,7 @@
     {
       "state": "CA",
       "city": "Santa Monica",
+      "area": "City limits of Santa Monica",
       "mie": 92,
       "lodging": 283,
       "seasonBegin": "",
@@ -628,6 +700,7 @@
     {
       "state": "CA",
       "city": "Santa Rosa",
+      "area": "Sonoma",
       "mie": 86,
       "lodging": 163,
       "seasonBegin": "",
@@ -636,6 +709,7 @@
     {
       "state": "CA",
       "city": "South Lake Tahoe",
+      "area": "El Dorado",
       "mie": 86,
       "lodging": 198,
       "seasonBegin": "10/01",
@@ -644,6 +718,7 @@
     {
       "state": "CA",
       "city": "South Lake Tahoe",
+      "area": "El Dorado",
       "mie": 86,
       "lodging": 262,
       "seasonBegin": "12/01",
@@ -652,6 +727,7 @@
     {
       "state": "CA",
       "city": "South Lake Tahoe",
+      "area": "El Dorado",
       "mie": 86,
       "lodging": 168,
       "seasonBegin": "04/01",
@@ -660,6 +736,7 @@
     {
       "state": "CA",
       "city": "South Lake Tahoe",
+      "area": "El Dorado",
       "mie": 86,
       "lodging": 198,
       "seasonBegin": "06/01",
@@ -668,6 +745,7 @@
     {
       "state": "CA",
       "city": "Stockton",
+      "area": "San Joaquin",
       "mie": 74,
       "lodging": 137,
       "seasonBegin": "",
@@ -676,6 +754,7 @@
     {
       "state": "CA",
       "city": "Sunnyvale / Palo Alto / San Jose",
+      "area": "Santa Clara",
       "mie": 92,
       "lodging": 218,
       "seasonBegin": "",
@@ -684,6 +763,7 @@
     {
       "state": "CA",
       "city": "Tahoe City",
+      "area": "Placer",
       "mie": 86,
       "lodging": 132,
       "seasonBegin": "",
@@ -692,6 +772,7 @@
     {
       "state": "CA",
       "city": "Truckee",
+      "area": "Nevada",
       "mie": 86,
       "lodging": 148,
       "seasonBegin": "10/01",
@@ -700,6 +781,7 @@
     {
       "state": "CA",
       "city": "Truckee",
+      "area": "Nevada",
       "mie": 86,
       "lodging": 178,
       "seasonBegin": "12/01",
@@ -708,6 +790,7 @@
     {
       "state": "CA",
       "city": "Truckee",
+      "area": "Nevada",
       "mie": 86,
       "lodging": 151,
       "seasonBegin": "03/01",
@@ -716,6 +799,7 @@
     {
       "state": "CA",
       "city": "Truckee",
+      "area": "Nevada",
       "mie": 86,
       "lodging": 174,
       "seasonBegin": "06/01",
@@ -724,6 +808,7 @@
     {
       "state": "CA",
       "city": "Visalia",
+      "area": "Tulare",
       "mie": 80,
       "lodging": 136,
       "seasonBegin": "",
@@ -732,6 +817,7 @@
     {
       "state": "CA",
       "city": "West Sacramento / Davis",
+      "area": "Yolo",
       "mie": 80,
       "lodging": 148,
       "seasonBegin": "",
@@ -740,6 +826,7 @@
     {
       "state": "CA",
       "city": "Yosemite National Park",
+      "area": "Mariposa",
       "mie": 86,
       "lodging": 184,
       "seasonBegin": "10/01",
@@ -748,6 +835,7 @@
     {
       "state": "CA",
       "city": "Yosemite National Park",
+      "area": "Mariposa",
       "mie": 86,
       "lodging": 212,
       "seasonBegin": "12/01",
@@ -756,6 +844,7 @@
     {
       "state": "CA",
       "city": "Yosemite National Park",
+      "area": "Mariposa",
       "mie": 86,
       "lodging": 184,
       "seasonBegin": "05/01",
@@ -764,6 +853,7 @@
     {
       "state": "CO",
       "city": "Aspen",
+      "area": "Pitkin",
       "mie": 92,
       "lodging": 173,
       "seasonBegin": "10/01",
@@ -772,6 +862,7 @@
     {
       "state": "CO",
       "city": "Aspen",
+      "area": "Pitkin",
       "mie": 92,
       "lodging": 419,
       "seasonBegin": "12/01",
@@ -780,6 +871,7 @@
     {
       "state": "CO",
       "city": "Aspen",
+      "area": "Pitkin",
       "mie": 92,
       "lodging": 217,
       "seasonBegin": "04/01",
@@ -788,6 +880,7 @@
     {
       "state": "CO",
       "city": "Boulder / Broomfield",
+      "area": "Boulder / Broomfield",
       "mie": 80,
       "lodging": 173,
       "seasonBegin": "10/01",
@@ -796,6 +889,7 @@
     {
       "state": "CO",
       "city": "Boulder / Broomfield",
+      "area": "Boulder / Broomfield",
       "mie": 80,
       "lodging": 125,
       "seasonBegin": "11/01",
@@ -804,6 +898,7 @@
     {
       "state": "CO",
       "city": "Boulder / Broomfield",
+      "area": "Boulder / Broomfield",
       "mie": 80,
       "lodging": 173,
       "seasonBegin": "05/01",
@@ -812,6 +907,7 @@
     {
       "state": "CO",
       "city": "Colorado Springs",
+      "area": "El Paso",
       "mie": 86,
       "lodging": 128,
       "seasonBegin": "10/01",
@@ -820,6 +916,7 @@
     {
       "state": "CO",
       "city": "Colorado Springs",
+      "area": "El Paso",
       "mie": 86,
       "lodging": 176,
       "seasonBegin": "06/01",
@@ -828,6 +925,7 @@
     {
       "state": "CO",
       "city": "Colorado Springs",
+      "area": "El Paso",
       "mie": 86,
       "lodging": 128,
       "seasonBegin": "09/01",
@@ -836,6 +934,7 @@
     {
       "state": "CO",
       "city": "Cortez",
+      "area": "Montezuma",
       "mie": 74,
       "lodging": 140,
       "seasonBegin": "10/01",
@@ -844,6 +943,7 @@
     {
       "state": "CO",
       "city": "Cortez",
+      "area": "Montezuma",
       "mie": 74,
       "lodging": 113,
       "seasonBegin": "11/01",
@@ -852,6 +952,7 @@
     {
       "state": "CO",
       "city": "Cortez",
+      "area": "Montezuma",
       "mie": 74,
       "lodging": 140,
       "seasonBegin": "05/01",
@@ -860,6 +961,7 @@
     {
       "state": "CO",
       "city": "Crested Butte / Gunnison",
+      "area": "Gunnison",
       "mie": 86,
       "lodging": 179,
       "seasonBegin": "10/01",
@@ -868,6 +970,7 @@
     {
       "state": "CO",
       "city": "Crested Butte / Gunnison",
+      "area": "Gunnison",
       "mie": 86,
       "lodging": 150,
       "seasonBegin": "11/01",
@@ -876,6 +979,7 @@
     {
       "state": "CO",
       "city": "Crested Butte / Gunnison",
+      "area": "Gunnison",
       "mie": 86,
       "lodging": 140,
       "seasonBegin": "04/01",
@@ -884,6 +988,7 @@
     {
       "state": "CO",
       "city": "Crested Butte / Gunnison",
+      "area": "Gunnison",
       "mie": 86,
       "lodging": 179,
       "seasonBegin": "06/01",
@@ -892,6 +997,7 @@
     {
       "state": "CO",
       "city": "Denver / Aurora",
+      "area": "Denver / Adams / Arapahoe / Jefferson",
       "mie": 92,
       "lodging": 227,
       "seasonBegin": "10/01",
@@ -900,6 +1006,7 @@
     {
       "state": "CO",
       "city": "Denver / Aurora",
+      "area": "Denver / Adams / Arapahoe / Jefferson",
       "mie": 92,
       "lodging": 170,
       "seasonBegin": "11/01",
@@ -908,6 +1015,7 @@
     {
       "state": "CO",
       "city": "Denver / Aurora",
+      "area": "Denver / Adams / Arapahoe / Jefferson",
       "mie": 92,
       "lodging": 227,
       "seasonBegin": "04/01",
@@ -916,6 +1024,7 @@
     {
       "state": "CO",
       "city": "Douglas",
+      "area": "Douglas",
       "mie": 80,
       "lodging": 113,
       "seasonBegin": "10/01",
@@ -924,6 +1033,7 @@
     {
       "state": "CO",
       "city": "Douglas",
+      "area": "Douglas",
       "mie": 80,
       "lodging": 139,
       "seasonBegin": "06/01",
@@ -932,6 +1042,7 @@
     {
       "state": "CO",
       "city": "Douglas",
+      "area": "Douglas",
       "mie": 80,
       "lodging": 113,
       "seasonBegin": "09/01",
@@ -940,6 +1051,7 @@
     {
       "state": "CO",
       "city": "Durango",
+      "area": "La Plata",
       "mie": 80,
       "lodging": 122,
       "seasonBegin": "10/01",
@@ -948,6 +1060,7 @@
     {
       "state": "CO",
       "city": "Durango",
+      "area": "La Plata",
       "mie": 80,
       "lodging": 190,
       "seasonBegin": "06/01",
@@ -956,6 +1069,7 @@
     {
       "state": "CO",
       "city": "Fort Collins / Loveland",
+      "area": "Larimer",
       "mie": 80,
       "lodging": 120,
       "seasonBegin": "10/01",
@@ -964,6 +1078,7 @@
     {
       "state": "CO",
       "city": "Fort Collins / Loveland",
+      "area": "Larimer",
       "mie": 80,
       "lodging": 157,
       "seasonBegin": "06/01",
@@ -972,6 +1087,7 @@
     {
       "state": "CO",
       "city": "Fort Collins / Loveland",
+      "area": "Larimer",
       "mie": 80,
       "lodging": 120,
       "seasonBegin": "09/01",
@@ -980,6 +1096,7 @@
     {
       "state": "CO",
       "city": "Grand Lake",
+      "area": "Grand",
       "mie": 86,
       "lodging": 152,
       "seasonBegin": "10/01",
@@ -988,6 +1105,7 @@
     {
       "state": "CO",
       "city": "Grand Lake",
+      "area": "Grand",
       "mie": 86,
       "lodging": 182,
       "seasonBegin": "12/01",
@@ -996,6 +1114,7 @@
     {
       "state": "CO",
       "city": "Grand Lake",
+      "area": "Grand",
       "mie": 86,
       "lodging": 128,
       "seasonBegin": "04/01",
@@ -1004,6 +1123,7 @@
     {
       "state": "CO",
       "city": "Grand Lake",
+      "area": "Grand",
       "mie": 86,
       "lodging": 152,
       "seasonBegin": "06/01",
@@ -1012,6 +1132,7 @@
     {
       "state": "CO",
       "city": "Montrose",
+      "area": "Montrose",
       "mie": 74,
       "lodging": 194,
       "seasonBegin": "10/01",
@@ -1020,6 +1141,7 @@
     {
       "state": "CO",
       "city": "Montrose",
+      "area": "Montrose",
       "mie": 74,
       "lodging": 143,
       "seasonBegin": "11/01",
@@ -1028,6 +1150,7 @@
     {
       "state": "CO",
       "city": "Montrose",
+      "area": "Montrose",
       "mie": 74,
       "lodging": 194,
       "seasonBegin": "06/01",
@@ -1036,6 +1159,7 @@
     {
       "state": "CO",
       "city": "Silverthorne / Breckenridge",
+      "area": "Summit",
       "mie": 92,
       "lodging": 164,
       "seasonBegin": "10/01",
@@ -1044,6 +1168,7 @@
     {
       "state": "CO",
       "city": "Silverthorne / Breckenridge",
+      "area": "Summit",
       "mie": 92,
       "lodging": 296,
       "seasonBegin": "12/01",
@@ -1052,6 +1177,7 @@
     {
       "state": "CO",
       "city": "Silverthorne / Breckenridge",
+      "area": "Summit",
       "mie": 92,
       "lodging": 164,
       "seasonBegin": "04/01",
@@ -1060,6 +1186,7 @@
     {
       "state": "CO",
       "city": "Steamboat Springs",
+      "area": "Routt",
       "mie": 92,
       "lodging": 135,
       "seasonBegin": "10/01",
@@ -1068,6 +1195,7 @@
     {
       "state": "CO",
       "city": "Steamboat Springs",
+      "area": "Routt",
       "mie": 92,
       "lodging": 299,
       "seasonBegin": "12/01",
@@ -1076,6 +1204,7 @@
     {
       "state": "CO",
       "city": "Steamboat Springs",
+      "area": "Routt",
       "mie": 92,
       "lodging": 126,
       "seasonBegin": "04/01",
@@ -1084,6 +1213,7 @@
     {
       "state": "CO",
       "city": "Steamboat Springs",
+      "area": "Routt",
       "mie": 92,
       "lodging": 188,
       "seasonBegin": "06/01",
@@ -1092,6 +1222,7 @@
     {
       "state": "CO",
       "city": "Telluride",
+      "area": "San Miguel",
       "mie": 92,
       "lodging": 186,
       "seasonBegin": "10/01",
@@ -1100,6 +1231,7 @@
     {
       "state": "CO",
       "city": "Telluride",
+      "area": "San Miguel",
       "mie": 92,
       "lodging": 367,
       "seasonBegin": "12/01",
@@ -1108,6 +1240,7 @@
     {
       "state": "CO",
       "city": "Telluride",
+      "area": "San Miguel",
       "mie": 92,
       "lodging": 186,
       "seasonBegin": "04/01",
@@ -1116,6 +1249,7 @@
     {
       "state": "CO",
       "city": "Vail",
+      "area": "Eagle",
       "mie": 92,
       "lodging": 205,
       "seasonBegin": "10/01",
@@ -1124,6 +1258,7 @@
     {
       "state": "CO",
       "city": "Vail",
+      "area": "Eagle",
       "mie": 92,
       "lodging": 417,
       "seasonBegin": "12/01",
@@ -1132,6 +1267,7 @@
     {
       "state": "CO",
       "city": "Vail",
+      "area": "Eagle",
       "mie": 92,
       "lodging": 205,
       "seasonBegin": "04/01",
@@ -1140,6 +1276,7 @@
     {
       "state": "CT",
       "city": "Bridgeport / Danbury",
+      "area": "Fairfield",
       "mie": 86,
       "lodging": 156,
       "seasonBegin": "",
@@ -1148,6 +1285,7 @@
     {
       "state": "CT",
       "city": "Hartford",
+      "area": "Hartford",
       "mie": 80,
       "lodging": 146,
       "seasonBegin": "",
@@ -1156,6 +1294,7 @@
     {
       "state": "CT",
       "city": "New Haven",
+      "area": "New Haven",
       "mie": 80,
       "lodging": 132,
       "seasonBegin": "",
@@ -1164,6 +1303,7 @@
     {
       "state": "CT",
       "city": "New London / Groton",
+      "area": "New London",
       "mie": 86,
       "lodging": 149,
       "seasonBegin": "",
@@ -1172,6 +1312,7 @@
     {
       "state": "DC",
       "city": "District of Columbia",
+      "area": "Washington DC (also the cities of Alexandria, Falls Church and Fairfax, and the counties of Arlington and Fairfax, in Virginia; and the counties of Montgomery and Prince George's in Maryland)",
       "mie": 92,
       "lodging": 287,
       "seasonBegin": "10/01",
@@ -1180,6 +1321,7 @@
     {
       "state": "DC",
       "city": "District of Columbia",
+      "area": "Washington DC (also the cities of Alexandria, Falls Church and Fairfax, and the counties of Arlington and Fairfax, in Virginia; and the counties of Montgomery and Prince George's in Maryland)",
       "mie": 92,
       "lodging": 203,
       "seasonBegin": "11/01",
@@ -1188,6 +1330,7 @@
     {
       "state": "DC",
       "city": "District of Columbia",
+      "area": "Washington DC (also the cities of Alexandria, Falls Church and Fairfax, and the counties of Arlington and Fairfax, in Virginia; and the counties of Montgomery and Prince George's in Maryland)",
       "mie": 92,
       "lodging": 295,
       "seasonBegin": "03/01",
@@ -1196,6 +1339,7 @@
     {
       "state": "DC",
       "city": "District of Columbia",
+      "area": "Washington DC (also the cities of Alexandria, Falls Church and Fairfax, and the counties of Arlington and Fairfax, in Virginia; and the counties of Montgomery and Prince George's in Maryland)",
       "mie": 92,
       "lodging": 192,
       "seasonBegin": "07/01",
@@ -1204,6 +1348,7 @@
     {
       "state": "DC",
       "city": "District of Columbia",
+      "area": "Washington DC (also the cities of Alexandria, Falls Church and Fairfax, and the counties of Arlington and Fairfax, in Virginia; and the counties of Montgomery and Prince George's in Maryland)",
       "mie": 92,
       "lodging": 287,
       "seasonBegin": "09/01",
@@ -1212,6 +1357,7 @@
     {
       "state": "DE",
       "city": "Lewes",
+      "area": "Sussex",
       "mie": 74,
       "lodging": 126,
       "seasonBegin": "10/01",
@@ -1220,6 +1366,7 @@
     {
       "state": "DE",
       "city": "Lewes",
+      "area": "Sussex",
       "mie": 74,
       "lodging": 216,
       "seasonBegin": "06/01",
@@ -1228,6 +1375,7 @@
     {
       "state": "DE",
       "city": "Lewes",
+      "area": "Sussex",
       "mie": 74,
       "lodging": 126,
       "seasonBegin": "09/01",
@@ -1236,6 +1384,7 @@
     {
       "state": "DE",
       "city": "Wilmington",
+      "area": "New Castle",
       "mie": 74,
       "lodging": 127,
       "seasonBegin": "",
@@ -1244,6 +1393,7 @@
     {
       "state": "FL",
       "city": "Boca Raton / Delray Beach / Jupiter",
+      "area": "Palm Beach / Hendry",
       "mie": 86,
       "lodging": 186,
       "seasonBegin": "10/01",
@@ -1252,6 +1402,7 @@
     {
       "state": "FL",
       "city": "Boca Raton / Delray Beach / Jupiter",
+      "area": "Palm Beach / Hendry",
       "mie": 86,
       "lodging": 265,
       "seasonBegin": "01/01",
@@ -1260,6 +1411,7 @@
     {
       "state": "FL",
       "city": "Boca Raton / Delray Beach / Jupiter",
+      "area": "Palm Beach / Hendry",
       "mie": 86,
       "lodging": 157,
       "seasonBegin": "05/01",
@@ -1268,6 +1420,7 @@
     {
       "state": "FL",
       "city": "Bradenton",
+      "area": "Manatee",
       "mie": 80,
       "lodging": 157,
       "seasonBegin": "10/01",
@@ -1276,6 +1429,7 @@
     {
       "state": "FL",
       "city": "Bradenton",
+      "area": "Manatee",
       "mie": 80,
       "lodging": 237,
       "seasonBegin": "02/01",
@@ -1284,6 +1438,7 @@
     {
       "state": "FL",
       "city": "Bradenton",
+      "area": "Manatee",
       "mie": 80,
       "lodging": 151,
       "seasonBegin": "04/01",
@@ -1292,6 +1447,7 @@
     {
       "state": "FL",
       "city": "Cocoa Beach",
+      "area": "Brevard",
       "mie": 74,
       "lodging": 166,
       "seasonBegin": "10/01",
@@ -1300,6 +1456,7 @@
     {
       "state": "FL",
       "city": "Cocoa Beach",
+      "area": "Brevard",
       "mie": 74,
       "lodging": 212,
       "seasonBegin": "02/01",
@@ -1308,6 +1465,7 @@
     {
       "state": "FL",
       "city": "Cocoa Beach",
+      "area": "Brevard",
       "mie": 74,
       "lodging": 166,
       "seasonBegin": "04/01",
@@ -1316,6 +1474,7 @@
     {
       "state": "FL",
       "city": "Daytona Beach",
+      "area": "Volusia",
       "mie": 80,
       "lodging": 128,
       "seasonBegin": "10/01",
@@ -1324,6 +1483,7 @@
     {
       "state": "FL",
       "city": "Daytona Beach",
+      "area": "Volusia",
       "mie": 80,
       "lodging": 158,
       "seasonBegin": "01/01",
@@ -1332,6 +1492,7 @@
     {
       "state": "FL",
       "city": "Daytona Beach",
+      "area": "Volusia",
       "mie": 80,
       "lodging": 138,
       "seasonBegin": "05/01",
@@ -1340,6 +1501,7 @@
     {
       "state": "FL",
       "city": "Daytona Beach",
+      "area": "Volusia",
       "mie": 80,
       "lodging": 128,
       "seasonBegin": "08/01",
@@ -1348,6 +1510,7 @@
     {
       "state": "FL",
       "city": "Fort Lauderdale",
+      "area": "Broward",
       "mie": 86,
       "lodging": 180,
       "seasonBegin": "10/01",
@@ -1356,6 +1519,7 @@
     {
       "state": "FL",
       "city": "Fort Lauderdale",
+      "area": "Broward",
       "mie": 86,
       "lodging": 232,
       "seasonBegin": "01/01",
@@ -1364,6 +1528,7 @@
     {
       "state": "FL",
       "city": "Fort Lauderdale",
+      "area": "Broward",
       "mie": 86,
       "lodging": 150,
       "seasonBegin": "05/01",
@@ -1372,6 +1537,7 @@
     {
       "state": "FL",
       "city": "Fort Myers",
+      "area": "Lee",
       "mie": 80,
       "lodging": 141,
       "seasonBegin": "10/01",
@@ -1380,6 +1546,7 @@
     {
       "state": "FL",
       "city": "Fort Myers",
+      "area": "Lee",
       "mie": 80,
       "lodging": 213,
       "seasonBegin": "01/01",
@@ -1388,6 +1555,7 @@
     {
       "state": "FL",
       "city": "Fort Myers",
+      "area": "Lee",
       "mie": 80,
       "lodging": 141,
       "seasonBegin": "05/01",
@@ -1396,6 +1564,7 @@
     {
       "state": "FL",
       "city": "Fort Walton Beach / De Funiak Springs",
+      "area": "Okaloosa / Walton",
       "mie": 86,
       "lodging": 171,
       "seasonBegin": "10/01",
@@ -1404,6 +1573,7 @@
     {
       "state": "FL",
       "city": "Fort Walton Beach / De Funiak Springs",
+      "area": "Okaloosa / Walton",
       "mie": 86,
       "lodging": 113,
       "seasonBegin": "11/01",
@@ -1412,6 +1582,7 @@
     {
       "state": "FL",
       "city": "Fort Walton Beach / De Funiak Springs",
+      "area": "Okaloosa / Walton",
       "mie": 86,
       "lodging": 190,
       "seasonBegin": "03/01",
@@ -1420,6 +1591,7 @@
     {
       "state": "FL",
       "city": "Fort Walton Beach / De Funiak Springs",
+      "area": "Okaloosa / Walton",
       "mie": 86,
       "lodging": 274,
       "seasonBegin": "06/01",
@@ -1428,6 +1600,7 @@
     {
       "state": "FL",
       "city": "Fort Walton Beach / De Funiak Springs",
+      "area": "Okaloosa / Walton",
       "mie": 86,
       "lodging": 171,
       "seasonBegin": "08/01",
@@ -1436,6 +1609,7 @@
     {
       "state": "FL",
       "city": "Gulf Breeze",
+      "area": "Santa Rosa",
       "mie": 74,
       "lodging": 131,
       "seasonBegin": "10/01",
@@ -1444,6 +1618,7 @@
     {
       "state": "FL",
       "city": "Gulf Breeze",
+      "area": "Santa Rosa",
       "mie": 74,
       "lodging": 164,
       "seasonBegin": "03/01",
@@ -1452,6 +1627,7 @@
     {
       "state": "FL",
       "city": "Gulf Breeze",
+      "area": "Santa Rosa",
       "mie": 74,
       "lodging": 210,
       "seasonBegin": "06/01",
@@ -1460,6 +1636,7 @@
     {
       "state": "FL",
       "city": "Gulf Breeze",
+      "area": "Santa Rosa",
       "mie": 74,
       "lodging": 131,
       "seasonBegin": "08/01",
@@ -1468,6 +1645,7 @@
     {
       "state": "FL",
       "city": "Key West",
+      "area": "Monroe",
       "mie": 86,
       "lodging": 279,
       "seasonBegin": "10/01",
@@ -1476,6 +1654,7 @@
     {
       "state": "FL",
       "city": "Key West",
+      "area": "Monroe",
       "mie": 86,
       "lodging": 383,
       "seasonBegin": "12/01",
@@ -1484,6 +1663,7 @@
     {
       "state": "FL",
       "city": "Key West",
+      "area": "Monroe",
       "mie": 86,
       "lodging": 452,
       "seasonBegin": "02/01",
@@ -1492,6 +1672,7 @@
     {
       "state": "FL",
       "city": "Key West",
+      "area": "Monroe",
       "mie": 86,
       "lodging": 267,
       "seasonBegin": "05/01",
@@ -1500,6 +1681,7 @@
     {
       "state": "FL",
       "city": "Miami",
+      "area": "Miami-Dade",
       "mie": 92,
       "lodging": 151,
       "seasonBegin": "10/01",
@@ -1508,6 +1690,7 @@
     {
       "state": "FL",
       "city": "Miami",
+      "area": "Miami-Dade",
       "mie": 92,
       "lodging": 219,
       "seasonBegin": "12/01",
@@ -1516,6 +1699,7 @@
     {
       "state": "FL",
       "city": "Miami",
+      "area": "Miami-Dade",
       "mie": 92,
       "lodging": 244,
       "seasonBegin": "02/01",
@@ -1524,6 +1708,7 @@
     {
       "state": "FL",
       "city": "Miami",
+      "area": "Miami-Dade",
       "mie": 92,
       "lodging": 194,
       "seasonBegin": "04/01",
@@ -1532,6 +1717,7 @@
     {
       "state": "FL",
       "city": "Miami",
+      "area": "Miami-Dade",
       "mie": 92,
       "lodging": 151,
       "seasonBegin": "06/01",
@@ -1540,6 +1726,7 @@
     {
       "state": "FL",
       "city": "Naples",
+      "area": "Collier",
       "mie": 80,
       "lodging": 170,
       "seasonBegin": "10/01",
@@ -1548,6 +1735,7 @@
     {
       "state": "FL",
       "city": "Naples",
+      "area": "Collier",
       "mie": 80,
       "lodging": 267,
       "seasonBegin": "12/01",
@@ -1556,6 +1744,7 @@
     {
       "state": "FL",
       "city": "Naples",
+      "area": "Collier",
       "mie": 80,
       "lodging": 326,
       "seasonBegin": "02/01",
@@ -1564,6 +1753,7 @@
     {
       "state": "FL",
       "city": "Naples",
+      "area": "Collier",
       "mie": 80,
       "lodging": 170,
       "seasonBegin": "05/01",
@@ -1572,6 +1762,7 @@
     {
       "state": "FL",
       "city": "Orlando",
+      "area": "Orange",
       "mie": 80,
       "lodging": 145,
       "seasonBegin": "10/01",
@@ -1580,6 +1771,7 @@
     {
       "state": "FL",
       "city": "Orlando",
+      "area": "Orange",
       "mie": 80,
       "lodging": 178,
       "seasonBegin": "01/01",
@@ -1588,6 +1780,7 @@
     {
       "state": "FL",
       "city": "Orlando",
+      "area": "Orange",
       "mie": 80,
       "lodging": 145,
       "seasonBegin": "04/01",
@@ -1596,6 +1789,7 @@
     {
       "state": "FL",
       "city": "Panama City",
+      "area": "Bay",
       "mie": 80,
       "lodging": 115,
       "seasonBegin": "10/01",
@@ -1604,6 +1798,7 @@
     {
       "state": "FL",
       "city": "Panama City",
+      "area": "Bay",
       "mie": 80,
       "lodging": 149,
       "seasonBegin": "03/01",
@@ -1612,6 +1807,7 @@
     {
       "state": "FL",
       "city": "Panama City",
+      "area": "Bay",
       "mie": 80,
       "lodging": 195,
       "seasonBegin": "06/01",
@@ -1620,6 +1816,7 @@
     {
       "state": "FL",
       "city": "Panama City",
+      "area": "Bay",
       "mie": 80,
       "lodging": 115,
       "seasonBegin": "08/01",
@@ -1628,6 +1825,7 @@
     {
       "state": "FL",
       "city": "Pensacola",
+      "area": "Escambia",
       "mie": 74,
       "lodging": 127,
       "seasonBegin": "10/01",
@@ -1636,6 +1834,7 @@
     {
       "state": "FL",
       "city": "Pensacola",
+      "area": "Escambia",
       "mie": 74,
       "lodging": 154,
       "seasonBegin": "03/01",
@@ -1644,6 +1843,7 @@
     {
       "state": "FL",
       "city": "Pensacola",
+      "area": "Escambia",
       "mie": 74,
       "lodging": 188,
       "seasonBegin": "06/01",
@@ -1652,6 +1852,7 @@
     {
       "state": "FL",
       "city": "Pensacola",
+      "area": "Escambia",
       "mie": 74,
       "lodging": 127,
       "seasonBegin": "08/01",
@@ -1660,6 +1861,7 @@
     {
       "state": "FL",
       "city": "Punta Gorda",
+      "area": "Charlotte",
       "mie": 74,
       "lodging": 127,
       "seasonBegin": "10/01",
@@ -1668,6 +1870,7 @@
     {
       "state": "FL",
       "city": "Punta Gorda",
+      "area": "Charlotte",
       "mie": 74,
       "lodging": 202,
       "seasonBegin": "02/01",
@@ -1676,6 +1879,7 @@
     {
       "state": "FL",
       "city": "Punta Gorda",
+      "area": "Charlotte",
       "mie": 74,
       "lodging": 127,
       "seasonBegin": "04/01",
@@ -1684,6 +1888,7 @@
     {
       "state": "FL",
       "city": "Sarasota",
+      "area": "Sarasota",
       "mie": 86,
       "lodging": 146,
       "seasonBegin": "10/01",
@@ -1692,6 +1897,7 @@
     {
       "state": "FL",
       "city": "Sarasota",
+      "area": "Sarasota",
       "mie": 86,
       "lodging": 205,
       "seasonBegin": "02/01",
@@ -1700,6 +1906,7 @@
     {
       "state": "FL",
       "city": "Sarasota",
+      "area": "Sarasota",
       "mie": 86,
       "lodging": 131,
       "seasonBegin": "05/01",
@@ -1708,6 +1915,7 @@
     {
       "state": "FL",
       "city": "Sebring",
+      "area": "Highlands",
       "mie": 74,
       "lodging": 148,
       "seasonBegin": "10/01",
@@ -1716,6 +1924,7 @@
     {
       "state": "FL",
       "city": "Sebring",
+      "area": "Highlands",
       "mie": 74,
       "lodging": 236,
       "seasonBegin": "02/01",
@@ -1724,6 +1933,7 @@
     {
       "state": "FL",
       "city": "Sebring",
+      "area": "Highlands",
       "mie": 74,
       "lodging": 148,
       "seasonBegin": "04/01",
@@ -1732,6 +1942,7 @@
     {
       "state": "FL",
       "city": "St. Augustine",
+      "area": "St. Johns",
       "mie": 80,
       "lodging": 157,
       "seasonBegin": "10/01",
@@ -1740,6 +1951,7 @@
     {
       "state": "FL",
       "city": "St. Augustine",
+      "area": "St. Johns",
       "mie": 80,
       "lodging": 178,
       "seasonBegin": "12/01",
@@ -1748,6 +1960,7 @@
     {
       "state": "FL",
       "city": "St. Augustine",
+      "area": "St. Johns",
       "mie": 80,
       "lodging": 157,
       "seasonBegin": "04/01",
@@ -1756,6 +1969,7 @@
     {
       "state": "FL",
       "city": "Stuart",
+      "area": "Martin",
       "mie": 80,
       "lodging": 154,
       "seasonBegin": "10/01",
@@ -1764,6 +1978,7 @@
     {
       "state": "FL",
       "city": "Stuart",
+      "area": "Martin",
       "mie": 80,
       "lodging": 238,
       "seasonBegin": "02/01",
@@ -1772,6 +1987,7 @@
     {
       "state": "FL",
       "city": "Stuart",
+      "area": "Martin",
       "mie": 80,
       "lodging": 154,
       "seasonBegin": "04/01",
@@ -1780,6 +1996,7 @@
     {
       "state": "FL",
       "city": "Tallahassee",
+      "area": "Leon",
       "mie": 80,
       "lodging": 113,
       "seasonBegin": "10/01",
@@ -1788,6 +2005,7 @@
     {
       "state": "FL",
       "city": "Tallahassee",
+      "area": "Leon",
       "mie": 80,
       "lodging": 138,
       "seasonBegin": "01/01",
@@ -1796,6 +2014,7 @@
     {
       "state": "FL",
       "city": "Tallahassee",
+      "area": "Leon",
       "mie": 80,
       "lodging": 113,
       "seasonBegin": "05/01",
@@ -1804,6 +2023,7 @@
     {
       "state": "FL",
       "city": "Tampa / St. Petersburg",
+      "area": "Pinellas / Hillsborough",
       "mie": 80,
       "lodging": 155,
       "seasonBegin": "10/01",
@@ -1812,6 +2032,7 @@
     {
       "state": "FL",
       "city": "Tampa / St. Petersburg",
+      "area": "Pinellas / Hillsborough",
       "mie": 80,
       "lodging": 212,
       "seasonBegin": "02/01",
@@ -1820,6 +2041,7 @@
     {
       "state": "FL",
       "city": "Tampa / St. Petersburg",
+      "area": "Pinellas / Hillsborough",
       "mie": 80,
       "lodging": 155,
       "seasonBegin": "05/01",
@@ -1828,6 +2050,7 @@
     {
       "state": "FL",
       "city": "Vero Beach",
+      "area": "Indian River",
       "mie": 74,
       "lodging": 181,
       "seasonBegin": "10/01",
@@ -1836,6 +2059,7 @@
     {
       "state": "FL",
       "city": "Vero Beach",
+      "area": "Indian River",
       "mie": 74,
       "lodging": 259,
       "seasonBegin": "12/01",
@@ -1844,6 +2068,7 @@
     {
       "state": "FL",
       "city": "Vero Beach",
+      "area": "Indian River",
       "mie": 74,
       "lodging": 181,
       "seasonBegin": "05/01",
@@ -1852,6 +2077,7 @@
     {
       "state": "GA",
       "city": "Athens",
+      "area": "Clarke",
       "mie": 74,
       "lodging": 154,
       "seasonBegin": "",
@@ -1860,6 +2086,7 @@
     {
       "state": "GA",
       "city": "Atlanta",
+      "area": "Fulton / Dekalb",
       "mie": 86,
       "lodging": 188,
       "seasonBegin": "10/01",
@@ -1868,6 +2095,7 @@
     {
       "state": "GA",
       "city": "Atlanta",
+      "area": "Fulton / Dekalb",
       "mie": 86,
       "lodging": 207,
       "seasonBegin": "01/01",
@@ -1876,6 +2104,7 @@
     {
       "state": "GA",
       "city": "Atlanta",
+      "area": "Fulton / Dekalb",
       "mie": 86,
       "lodging": 188,
       "seasonBegin": "04/01",
@@ -1884,6 +2113,7 @@
     {
       "state": "GA",
       "city": "Augusta",
+      "area": "Richmond",
       "mie": 74,
       "lodging": 131,
       "seasonBegin": "10/01",
@@ -1892,6 +2122,7 @@
     {
       "state": "GA",
       "city": "Augusta",
+      "area": "Richmond",
       "mie": 74,
       "lodging": 113,
       "seasonBegin": "05/01",
@@ -1900,6 +2131,7 @@
     {
       "state": "GA",
       "city": "Augusta",
+      "area": "Richmond",
       "mie": 74,
       "lodging": 131,
       "seasonBegin": "07/01",
@@ -1908,6 +2140,7 @@
     {
       "state": "GA",
       "city": "Jekyll Island / Brunswick",
+      "area": "Glynn",
       "mie": 86,
       "lodging": 176,
       "seasonBegin": "10/01",
@@ -1916,6 +2149,7 @@
     {
       "state": "GA",
       "city": "Jekyll Island / Brunswick",
+      "area": "Glynn",
       "mie": 86,
       "lodging": 230,
       "seasonBegin": "03/01",
@@ -1924,6 +2158,7 @@
     {
       "state": "GA",
       "city": "Jekyll Island / Brunswick",
+      "area": "Glynn",
       "mie": 86,
       "lodging": 176,
       "seasonBegin": "08/01",
@@ -1932,6 +2167,7 @@
     {
       "state": "GA",
       "city": "Marietta",
+      "area": "Cobb",
       "mie": 74,
       "lodging": 131,
       "seasonBegin": "",
@@ -1940,6 +2176,7 @@
     {
       "state": "GA",
       "city": "Savannah",
+      "area": "Chatham",
       "mie": 80,
       "lodging": 153,
       "seasonBegin": "10/01",
@@ -1948,6 +2185,7 @@
     {
       "state": "GA",
       "city": "Savannah",
+      "area": "Chatham",
       "mie": 80,
       "lodging": 186,
       "seasonBegin": "03/01",
@@ -1956,6 +2194,7 @@
     {
       "state": "GA",
       "city": "Savannah",
+      "area": "Chatham",
       "mie": 80,
       "lodging": 153,
       "seasonBegin": "05/01",
@@ -1964,6 +2203,7 @@
     {
       "state": "IA",
       "city": "Dallas",
+      "area": "Dallas",
       "mie": 80,
       "lodging": 117,
       "seasonBegin": "",
@@ -1972,6 +2212,7 @@
     {
       "state": "IA",
       "city": "Des Moines",
+      "area": "Polk",
       "mie": 80,
       "lodging": 122,
       "seasonBegin": "",
@@ -1980,6 +2221,7 @@
     {
       "state": "ID",
       "city": "Boise",
+      "area": "Ada",
       "mie": 86,
       "lodging": 201,
       "seasonBegin": "10/01",
@@ -1988,6 +2230,7 @@
     {
       "state": "ID",
       "city": "Boise",
+      "area": "Ada",
       "mie": 86,
       "lodging": 176,
       "seasonBegin": "11/01",
@@ -1996,6 +2239,7 @@
     {
       "state": "ID",
       "city": "Boise",
+      "area": "Ada",
       "mie": 86,
       "lodging": 201,
       "seasonBegin": "06/01",
@@ -2004,6 +2248,7 @@
     {
       "state": "ID",
       "city": "Coeur d'Alene",
+      "area": "Kootenai",
       "mie": 74,
       "lodging": 148,
       "seasonBegin": "10/01",
@@ -2012,6 +2257,7 @@
     {
       "state": "ID",
       "city": "Coeur d'Alene",
+      "area": "Kootenai",
       "mie": 74,
       "lodging": 227,
       "seasonBegin": "06/01",
@@ -2020,6 +2266,7 @@
     {
       "state": "ID",
       "city": "Coeur d'Alene",
+      "area": "Kootenai",
       "mie": 74,
       "lodging": 148,
       "seasonBegin": "09/01",
@@ -2028,6 +2275,7 @@
     {
       "state": "ID",
       "city": "Sun Valley / Ketchum",
+      "area": "Blaine / Elmore",
       "mie": 80,
       "lodging": 184,
       "seasonBegin": "10/01",
@@ -2036,6 +2284,7 @@
     {
       "state": "ID",
       "city": "Sun Valley / Ketchum",
+      "area": "Blaine / Elmore",
       "mie": 80,
       "lodging": 316,
       "seasonBegin": "12/01",
@@ -2044,6 +2293,7 @@
     {
       "state": "ID",
       "city": "Sun Valley / Ketchum",
+      "area": "Blaine / Elmore",
       "mie": 80,
       "lodging": 183,
       "seasonBegin": "04/01",
@@ -2052,6 +2302,7 @@
     {
       "state": "ID",
       "city": "Sun Valley / Ketchum",
+      "area": "Blaine / Elmore",
       "mie": 80,
       "lodging": 293,
       "seasonBegin": "06/01",
@@ -2060,6 +2311,7 @@
     {
       "state": "IL",
       "city": "Bolingbrook / Romeoville / Lemont",
+      "area": "Will",
       "mie": 74,
       "lodging": 119,
       "seasonBegin": "",
@@ -2068,6 +2320,7 @@
     {
       "state": "IL",
       "city": "Chicago",
+      "area": "Cook / Lake",
       "mie": 92,
       "lodging": 232,
       "seasonBegin": "10/01",
@@ -2076,6 +2329,7 @@
     {
       "state": "IL",
       "city": "Chicago",
+      "area": "Cook / Lake",
       "mie": 92,
       "lodging": 148,
       "seasonBegin": "12/01",
@@ -2084,6 +2338,7 @@
     {
       "state": "IL",
       "city": "Chicago",
+      "area": "Cook / Lake",
       "mie": 92,
       "lodging": 238,
       "seasonBegin": "04/01",
@@ -2092,6 +2347,7 @@
     {
       "state": "IL",
       "city": "Chicago",
+      "area": "Cook / Lake",
       "mie": 92,
       "lodging": 213,
       "seasonBegin": "07/01",
@@ -2100,6 +2356,7 @@
     {
       "state": "IL",
       "city": "Chicago",
+      "area": "Cook / Lake",
       "mie": 92,
       "lodging": 232,
       "seasonBegin": "09/01",
@@ -2108,6 +2365,7 @@
     {
       "state": "IL",
       "city": "East St. Louis / O'Fallon / Fairview Heights",
+      "area": "St. Clair",
       "mie": 86,
       "lodging": 156,
       "seasonBegin": "",
@@ -2116,6 +2374,7 @@
     {
       "state": "IL",
       "city": "Oakbrook Terrace",
+      "area": "DuPage",
       "mie": 80,
       "lodging": 123,
       "seasonBegin": "",
@@ -2124,6 +2383,7 @@
     {
       "state": "IN",
       "city": "Bloomington",
+      "area": "Monroe",
       "mie": 74,
       "lodging": 121,
       "seasonBegin": "10/01",
@@ -2132,6 +2392,7 @@
     {
       "state": "IN",
       "city": "Bloomington",
+      "area": "Monroe",
       "mie": 74,
       "lodging": 154,
       "seasonBegin": "05/01",
@@ -2140,6 +2401,7 @@
     {
       "state": "IN",
       "city": "Bloomington",
+      "area": "Monroe",
       "mie": 74,
       "lodging": 121,
       "seasonBegin": "09/01",
@@ -2148,6 +2410,7 @@
     {
       "state": "IN",
       "city": "Indianapolis / Carmel",
+      "area": "Marion / Hamilton",
       "mie": 80,
       "lodging": 140,
       "seasonBegin": "",
@@ -2156,6 +2419,7 @@
     {
       "state": "IN",
       "city": "Lafayette / West Lafayette",
+      "area": "Tippecanoe",
       "mie": 74,
       "lodging": 132,
       "seasonBegin": "",
@@ -2164,6 +2428,7 @@
     {
       "state": "KS",
       "city": "Kansas City / Overland Park",
+      "area": "Wyandotte / Johnson / Leavenworth",
       "mie": 80,
       "lodging": 139,
       "seasonBegin": "",
@@ -2172,6 +2437,7 @@
     {
       "state": "KY",
       "city": "Boone",
+      "area": "Boone",
       "mie": 68,
       "lodging": 119,
       "seasonBegin": "",
@@ -2180,6 +2446,7 @@
     {
       "state": "KY",
       "city": "Kenton",
+      "area": "Kenton",
       "mie": 86,
       "lodging": 170,
       "seasonBegin": "",
@@ -2188,6 +2455,7 @@
     {
       "state": "KY",
       "city": "Lexington",
+      "area": "Fayette",
       "mie": 80,
       "lodging": 125,
       "seasonBegin": "",
@@ -2196,6 +2464,7 @@
     {
       "state": "KY",
       "city": "Louisville",
+      "area": "Jefferson",
       "mie": 80,
       "lodging": 180,
       "seasonBegin": "10/01",
@@ -2204,6 +2473,7 @@
     {
       "state": "KY",
       "city": "Louisville",
+      "area": "Jefferson",
       "mie": 80,
       "lodging": 132,
       "seasonBegin": "11/01",
@@ -2212,6 +2482,7 @@
     {
       "state": "KY",
       "city": "Louisville",
+      "area": "Jefferson",
       "mie": 80,
       "lodging": 185,
       "seasonBegin": "02/01",
@@ -2220,6 +2491,7 @@
     {
       "state": "KY",
       "city": "Louisville",
+      "area": "Jefferson",
       "mie": 80,
       "lodging": 158,
       "seasonBegin": "06/01",
@@ -2228,6 +2500,7 @@
     {
       "state": "KY",
       "city": "Louisville",
+      "area": "Jefferson",
       "mie": 80,
       "lodging": 180,
       "seasonBegin": "09/01",
@@ -2236,6 +2509,7 @@
     {
       "state": "LA",
       "city": "Alexandria / Leesville / Natchitoches",
+      "area": "Allen / Jefferson Davis / Natchitoches / Rapides / Vernon Parishes",
       "mie": 68,
       "lodging": 118,
       "seasonBegin": "",
@@ -2244,6 +2518,7 @@
     {
       "state": "LA",
       "city": "New Orleans",
+      "area": "Orleans / Jefferson Parishes",
       "mie": 80,
       "lodging": 162,
       "seasonBegin": "10/01",
@@ -2252,6 +2527,7 @@
     {
       "state": "LA",
       "city": "New Orleans",
+      "area": "Orleans / Jefferson Parishes",
       "mie": 80,
       "lodging": 188,
       "seasonBegin": "02/01",
@@ -2260,6 +2536,7 @@
     {
       "state": "LA",
       "city": "New Orleans",
+      "area": "Orleans / Jefferson Parishes",
       "mie": 80,
       "lodging": 138,
       "seasonBegin": "06/01",
@@ -2268,6 +2545,7 @@
     {
       "state": "LA",
       "city": "New Orleans",
+      "area": "Orleans / Jefferson Parishes",
       "mie": 80,
       "lodging": 162,
       "seasonBegin": "09/01",
@@ -2276,6 +2554,7 @@
     {
       "state": "MA",
       "city": "Andover",
+      "area": "Essex",
       "mie": 80,
       "lodging": 137,
       "seasonBegin": "",
@@ -2284,6 +2563,7 @@
     {
       "state": "MA",
       "city": "Boston / Cambridge",
+      "area": "Suffolk, city of Cambridge",
       "mie": 92,
       "lodging": 365,
       "seasonBegin": "10/01",
@@ -2292,6 +2572,7 @@
     {
       "state": "MA",
       "city": "Boston / Cambridge",
+      "area": "Suffolk, city of Cambridge",
       "mie": 92,
       "lodging": 213,
       "seasonBegin": "11/01",
@@ -2300,6 +2581,7 @@
     {
       "state": "MA",
       "city": "Boston / Cambridge",
+      "area": "Suffolk, city of Cambridge",
       "mie": 92,
       "lodging": 305,
       "seasonBegin": "03/01",
@@ -2308,6 +2590,7 @@
     {
       "state": "MA",
       "city": "Boston / Cambridge",
+      "area": "Suffolk, city of Cambridge",
       "mie": 92,
       "lodging": 365,
       "seasonBegin": "09/01",
@@ -2316,6 +2599,7 @@
     {
       "state": "MA",
       "city": "Burlington / Woburn",
+      "area": "Middlesex less the city of Cambridge",
       "mie": 86,
       "lodging": 187,
       "seasonBegin": "10/01",
@@ -2324,6 +2608,7 @@
     {
       "state": "MA",
       "city": "Burlington / Woburn",
+      "area": "Middlesex less the city of Cambridge",
       "mie": 86,
       "lodging": 152,
       "seasonBegin": "11/01",
@@ -2332,6 +2617,7 @@
     {
       "state": "MA",
       "city": "Burlington / Woburn",
+      "area": "Middlesex less the city of Cambridge",
       "mie": 86,
       "lodging": 187,
       "seasonBegin": "05/01",
@@ -2340,6 +2626,7 @@
     {
       "state": "MA",
       "city": "Falmouth",
+      "area": "City limits of Falmouth",
       "mie": 86,
       "lodging": 138,
       "seasonBegin": "10/01",
@@ -2348,6 +2635,7 @@
     {
       "state": "MA",
       "city": "Falmouth",
+      "area": "City limits of Falmouth",
       "mie": 86,
       "lodging": 247,
       "seasonBegin": "06/01",
@@ -2356,6 +2644,7 @@
     {
       "state": "MA",
       "city": "Falmouth",
+      "area": "City limits of Falmouth",
       "mie": 86,
       "lodging": 138,
       "seasonBegin": "09/01",
@@ -2364,6 +2653,7 @@
     {
       "state": "MA",
       "city": "Hyannis",
+      "area": "Barnstable less the city of Falmouth",
       "mie": 92,
       "lodging": 131,
       "seasonBegin": "10/01",
@@ -2372,6 +2662,7 @@
     {
       "state": "MA",
       "city": "Hyannis",
+      "area": "Barnstable less the city of Falmouth",
       "mie": 92,
       "lodging": 220,
       "seasonBegin": "07/01",
@@ -2380,6 +2671,7 @@
     {
       "state": "MA",
       "city": "Hyannis",
+      "area": "Barnstable less the city of Falmouth",
       "mie": 92,
       "lodging": 131,
       "seasonBegin": "09/01",
@@ -2388,6 +2680,7 @@
     {
       "state": "MA",
       "city": "Martha's Vineyard",
+      "area": "Dukes",
       "mie": 92,
       "lodging": 199,
       "seasonBegin": "10/01",
@@ -2396,6 +2689,7 @@
     {
       "state": "MA",
       "city": "Martha's Vineyard",
+      "area": "Dukes",
       "mie": 92,
       "lodging": 473,
       "seasonBegin": "06/01",
@@ -2404,6 +2698,7 @@
     {
       "state": "MA",
       "city": "Nantucket",
+      "area": "Nantucket",
       "mie": 92,
       "lodging": 171,
       "seasonBegin": "10/01",
@@ -2412,6 +2707,7 @@
     {
       "state": "MA",
       "city": "Nantucket",
+      "area": "Nantucket",
       "mie": 92,
       "lodging": 487,
       "seasonBegin": "06/01",
@@ -2420,6 +2716,7 @@
     {
       "state": "MA",
       "city": "Northampton",
+      "area": "Hampshire",
       "mie": 80,
       "lodging": 157,
       "seasonBegin": "",
@@ -2428,6 +2725,7 @@
     {
       "state": "MA",
       "city": "Pittsfield",
+      "area": "Berkshire",
       "mie": 86,
       "lodging": 142,
       "seasonBegin": "10/01",
@@ -2436,6 +2734,7 @@
     {
       "state": "MA",
       "city": "Pittsfield",
+      "area": "Berkshire",
       "mie": 86,
       "lodging": 188,
       "seasonBegin": "07/01",
@@ -2444,6 +2743,7 @@
     {
       "state": "MA",
       "city": "Pittsfield",
+      "area": "Berkshire",
       "mie": 86,
       "lodging": 142,
       "seasonBegin": "09/01",
@@ -2452,6 +2752,7 @@
     {
       "state": "MA",
       "city": "Plymouth / Taunton / New Bedford",
+      "area": "Plymouth / Bristol",
       "mie": 80,
       "lodging": 127,
       "seasonBegin": "",
@@ -2460,6 +2761,7 @@
     {
       "state": "MA",
       "city": "Quincy",
+      "area": "Norfolk",
       "mie": 80,
       "lodging": 190,
       "seasonBegin": "10/01",
@@ -2468,6 +2770,7 @@
     {
       "state": "MA",
       "city": "Quincy",
+      "area": "Norfolk",
       "mie": 80,
       "lodging": 146,
       "seasonBegin": "11/01",
@@ -2476,6 +2779,7 @@
     {
       "state": "MA",
       "city": "Quincy",
+      "area": "Norfolk",
       "mie": 80,
       "lodging": 190,
       "seasonBegin": "05/01",
@@ -2484,6 +2788,7 @@
     {
       "state": "MA",
       "city": "Springfield",
+      "area": "Hampden",
       "mie": 74,
       "lodging": 131,
       "seasonBegin": "",
@@ -2492,6 +2797,7 @@
     {
       "state": "MA",
       "city": "Worcester",
+      "area": "Worcester",
       "mie": 80,
       "lodging": 140,
       "seasonBegin": "",
@@ -2500,6 +2806,7 @@
     {
       "state": "MD",
       "city": "Aberdeen / Bel Air / Belcamp",
+      "area": "Harford",
       "mie": 74,
       "lodging": 117,
       "seasonBegin": "",
@@ -2508,6 +2815,7 @@
     {
       "state": "MD",
       "city": "Annapolis",
+      "area": "Anne Arundel",
       "mie": 80,
       "lodging": 169,
       "seasonBegin": "10/01",
@@ -2516,6 +2824,7 @@
     {
       "state": "MD",
       "city": "Annapolis",
+      "area": "Anne Arundel",
       "mie": 80,
       "lodging": 130,
       "seasonBegin": "11/01",
@@ -2524,6 +2833,7 @@
     {
       "state": "MD",
       "city": "Annapolis",
+      "area": "Anne Arundel",
       "mie": 80,
       "lodging": 169,
       "seasonBegin": "05/01",
@@ -2532,6 +2842,7 @@
     {
       "state": "MD",
       "city": "Baltimore City",
+      "area": "Baltimore City",
       "mie": 86,
       "lodging": 166,
       "seasonBegin": "",
@@ -2540,6 +2851,7 @@
     {
       "state": "MD",
       "city": "Cambridge / St. Michaels",
+      "area": "Dorchester / Talbot",
       "mie": 80,
       "lodging": 147,
       "seasonBegin": "10/01",
@@ -2548,6 +2860,7 @@
     {
       "state": "MD",
       "city": "Cambridge / St. Michaels",
+      "area": "Dorchester / Talbot",
       "mie": 80,
       "lodging": 195,
       "seasonBegin": "06/01",
@@ -2556,6 +2869,7 @@
     {
       "state": "MD",
       "city": "Cambridge / St. Michaels",
+      "area": "Dorchester / Talbot",
       "mie": 80,
       "lodging": 147,
       "seasonBegin": "09/01",
@@ -2564,6 +2878,7 @@
     {
       "state": "MD",
       "city": "Centreville",
+      "area": "Queen Anne",
       "mie": 74,
       "lodging": 164,
       "seasonBegin": "10/01",
@@ -2572,6 +2887,7 @@
     {
       "state": "MD",
       "city": "Centreville",
+      "area": "Queen Anne",
       "mie": 74,
       "lodging": 127,
       "seasonBegin": "11/01",
@@ -2580,6 +2896,7 @@
     {
       "state": "MD",
       "city": "Centreville",
+      "area": "Queen Anne",
       "mie": 74,
       "lodging": 164,
       "seasonBegin": "05/01",
@@ -2588,6 +2905,7 @@
     {
       "state": "MD",
       "city": "Columbia",
+      "area": "Howard",
       "mie": 86,
       "lodging": 116,
       "seasonBegin": "",
@@ -2596,6 +2914,7 @@
     {
       "state": "MD",
       "city": "Ocean City",
+      "area": "Worcester",
       "mie": 80,
       "lodging": 115,
       "seasonBegin": "10/01",
@@ -2604,6 +2923,7 @@
     {
       "state": "MD",
       "city": "Ocean City",
+      "area": "Worcester",
       "mie": 80,
       "lodging": 306,
       "seasonBegin": "06/01",
@@ -2612,6 +2932,7 @@
     {
       "state": "MD",
       "city": "Ocean City",
+      "area": "Worcester",
       "mie": 80,
       "lodging": 115,
       "seasonBegin": "09/01",
@@ -2620,6 +2941,7 @@
     {
       "state": "ME",
       "city": "Bar Harbor / Rockport",
+      "area": "Hancock / Knox",
       "mie": 92,
       "lodging": 276,
       "seasonBegin": "10/01",
@@ -2628,6 +2950,7 @@
     {
       "state": "ME",
       "city": "Bar Harbor / Rockport",
+      "area": "Hancock / Knox",
       "mie": 92,
       "lodging": 137,
       "seasonBegin": "11/01",
@@ -2636,6 +2959,7 @@
     {
       "state": "ME",
       "city": "Bar Harbor / Rockport",
+      "area": "Hancock / Knox",
       "mie": 92,
       "lodging": 212,
       "seasonBegin": "05/01",
@@ -2644,6 +2968,7 @@
     {
       "state": "ME",
       "city": "Bar Harbor / Rockport",
+      "area": "Hancock / Knox",
       "mie": 92,
       "lodging": 320,
       "seasonBegin": "07/01",
@@ -2652,6 +2977,7 @@
     {
       "state": "ME",
       "city": "Bar Harbor / Rockport",
+      "area": "Hancock / Knox",
       "mie": 92,
       "lodging": 276,
       "seasonBegin": "09/01",
@@ -2660,6 +2986,7 @@
     {
       "state": "ME",
       "city": "Kennebunk / Kittery / Sanford",
+      "area": "York",
       "mie": 86,
       "lodging": 184,
       "seasonBegin": "10/01",
@@ -2668,6 +2995,7 @@
     {
       "state": "ME",
       "city": "Kennebunk / Kittery / Sanford",
+      "area": "York",
       "mie": 86,
       "lodging": 130,
       "seasonBegin": "11/01",
@@ -2676,6 +3004,7 @@
     {
       "state": "ME",
       "city": "Kennebunk / Kittery / Sanford",
+      "area": "York",
       "mie": 86,
       "lodging": 229,
       "seasonBegin": "07/01",
@@ -2684,6 +3013,7 @@
     {
       "state": "ME",
       "city": "Kennebunk / Kittery / Sanford",
+      "area": "York",
       "mie": 86,
       "lodging": 184,
       "seasonBegin": "09/01",
@@ -2692,6 +3022,7 @@
     {
       "state": "ME",
       "city": "Portland",
+      "area": "Cumberland / Sagadahoc",
       "mie": 80,
       "lodging": 216,
       "seasonBegin": "10/01",
@@ -2700,6 +3031,7 @@
     {
       "state": "ME",
       "city": "Portland",
+      "area": "Cumberland / Sagadahoc",
       "mie": 80,
       "lodging": 119,
       "seasonBegin": "11/01",
@@ -2708,6 +3040,7 @@
     {
       "state": "ME",
       "city": "Portland",
+      "area": "Cumberland / Sagadahoc",
       "mie": 80,
       "lodging": 216,
       "seasonBegin": "06/01",
@@ -2716,6 +3049,7 @@
     {
       "state": "MI",
       "city": "Ann Arbor",
+      "area": "Washtenaw",
       "mie": 80,
       "lodging": 140,
       "seasonBegin": "",
@@ -2724,6 +3058,7 @@
     {
       "state": "MI",
       "city": "Detroit",
+      "area": "Wayne",
       "mie": 74,
       "lodging": 160,
       "seasonBegin": "",
@@ -2732,6 +3067,7 @@
     {
       "state": "MI",
       "city": "Grand Rapids",
+      "area": "Kent",
       "mie": 80,
       "lodging": 120,
       "seasonBegin": "",
@@ -2740,6 +3076,7 @@
     {
       "state": "MI",
       "city": "Holland",
+      "area": "Ottawa",
       "mie": 74,
       "lodging": 118,
       "seasonBegin": "10/01",
@@ -2748,6 +3085,7 @@
     {
       "state": "MI",
       "city": "Holland",
+      "area": "Ottawa",
       "mie": 74,
       "lodging": 158,
       "seasonBegin": "05/01",
@@ -2756,6 +3094,7 @@
     {
       "state": "MI",
       "city": "Holland",
+      "area": "Ottawa",
       "mie": 74,
       "lodging": 118,
       "seasonBegin": "09/01",
@@ -2764,6 +3103,7 @@
     {
       "state": "MI",
       "city": "Mackinac Island",
+      "area": "Mackinac",
       "mie": 86,
       "lodging": 142,
       "seasonBegin": "10/01",
@@ -2772,6 +3112,7 @@
     {
       "state": "MI",
       "city": "Mackinac Island",
+      "area": "Mackinac",
       "mie": 86,
       "lodging": 122,
       "seasonBegin": "11/01",
@@ -2780,6 +3121,7 @@
     {
       "state": "MI",
       "city": "Mackinac Island",
+      "area": "Mackinac",
       "mie": 86,
       "lodging": 197,
       "seasonBegin": "07/01",
@@ -2788,6 +3130,7 @@
     {
       "state": "MI",
       "city": "Mackinac Island",
+      "area": "Mackinac",
       "mie": 86,
       "lodging": 142,
       "seasonBegin": "09/01",
@@ -2796,6 +3139,7 @@
     {
       "state": "MI",
       "city": "Midland",
+      "area": "Midland",
       "mie": 74,
       "lodging": 138,
       "seasonBegin": "",
@@ -2804,6 +3148,7 @@
     {
       "state": "MI",
       "city": "Muskegon",
+      "area": "Muskegon",
       "mie": 68,
       "lodging": 113,
       "seasonBegin": "10/01",
@@ -2812,6 +3157,7 @@
     {
       "state": "MI",
       "city": "Muskegon",
+      "area": "Muskegon",
       "mie": 68,
       "lodging": 157,
       "seasonBegin": "06/01",
@@ -2820,6 +3166,7 @@
     {
       "state": "MI",
       "city": "Muskegon",
+      "area": "Muskegon",
       "mie": 68,
       "lodging": 113,
       "seasonBegin": "09/01",
@@ -2828,6 +3175,7 @@
     {
       "state": "MI",
       "city": "Petoskey",
+      "area": "Emmet",
       "mie": 86,
       "lodging": 179,
       "seasonBegin": "10/01",
@@ -2836,6 +3184,7 @@
     {
       "state": "MI",
       "city": "Petoskey",
+      "area": "Emmet",
       "mie": 86,
       "lodging": 123,
       "seasonBegin": "11/01",
@@ -2844,6 +3193,7 @@
     {
       "state": "MI",
       "city": "Petoskey",
+      "area": "Emmet",
       "mie": 86,
       "lodging": 230,
       "seasonBegin": "06/01",
@@ -2852,6 +3202,7 @@
     {
       "state": "MI",
       "city": "Petoskey",
+      "area": "Emmet",
       "mie": 86,
       "lodging": 179,
       "seasonBegin": "09/01",
@@ -2860,6 +3211,7 @@
     {
       "state": "MI",
       "city": "Pontiac / Auburn Hills",
+      "area": "Oakland",
       "mie": 80,
       "lodging": 120,
       "seasonBegin": "",
@@ -2868,6 +3220,7 @@
     {
       "state": "MI",
       "city": "South Haven",
+      "area": "Van Buren",
       "mie": 68,
       "lodging": 113,
       "seasonBegin": "10/01",
@@ -2876,6 +3229,7 @@
     {
       "state": "MI",
       "city": "South Haven",
+      "area": "Van Buren",
       "mie": 68,
       "lodging": 148,
       "seasonBegin": "06/01",
@@ -2884,6 +3238,7 @@
     {
       "state": "MI",
       "city": "South Haven",
+      "area": "Van Buren",
       "mie": 68,
       "lodging": 113,
       "seasonBegin": "09/01",
@@ -2892,6 +3247,7 @@
     {
       "state": "MI",
       "city": "Traverse City",
+      "area": "Grand Traverse",
       "mie": 80,
       "lodging": 158,
       "seasonBegin": "10/01",
@@ -2900,6 +3256,7 @@
     {
       "state": "MI",
       "city": "Traverse City",
+      "area": "Grand Traverse",
       "mie": 80,
       "lodging": 134,
       "seasonBegin": "11/01",
@@ -2908,6 +3265,7 @@
     {
       "state": "MI",
       "city": "Traverse City",
+      "area": "Grand Traverse",
       "mie": 80,
       "lodging": 235,
       "seasonBegin": "07/01",
@@ -2916,6 +3274,7 @@
     {
       "state": "MI",
       "city": "Traverse City",
+      "area": "Grand Traverse",
       "mie": 80,
       "lodging": 158,
       "seasonBegin": "09/01",
@@ -2924,6 +3283,7 @@
     {
       "state": "MN",
       "city": "Duluth",
+      "area": "St. Louis",
       "mie": 86,
       "lodging": 220,
       "seasonBegin": "10/01",
@@ -2932,6 +3292,7 @@
     {
       "state": "MN",
       "city": "Duluth",
+      "area": "St. Louis",
       "mie": 86,
       "lodging": 159,
       "seasonBegin": "11/01",
@@ -2940,6 +3301,7 @@
     {
       "state": "MN",
       "city": "Duluth",
+      "area": "St. Louis",
       "mie": 86,
       "lodging": 220,
       "seasonBegin": "06/01",
@@ -2948,6 +3310,7 @@
     {
       "state": "MN",
       "city": "Minneapolis / St. Paul",
+      "area": "Hennepin / Ramsey",
       "mie": 92,
       "lodging": 153,
       "seasonBegin": "",
@@ -2956,6 +3319,7 @@
     {
       "state": "MN",
       "city": "Rochester",
+      "area": "Olmsted",
       "mie": 80,
       "lodging": 139,
       "seasonBegin": "",
@@ -2964,6 +3328,7 @@
     {
       "state": "MO",
       "city": "Kansas City",
+      "area": "Jackson / Clay / Cass / Platte",
       "mie": 80,
       "lodging": 139,
       "seasonBegin": "",
@@ -2972,6 +3337,7 @@
     {
       "state": "MO",
       "city": "St. Louis",
+      "area": "St. Louis / St. Louis City / St. Charles",
       "mie": 86,
       "lodging": 156,
       "seasonBegin": "",
@@ -2980,6 +3346,7 @@
     {
       "state": "MS",
       "city": "Oxford",
+      "area": "Lafayette",
       "mie": 68,
       "lodging": 146,
       "seasonBegin": "",
@@ -2988,6 +3355,7 @@
     {
       "state": "MS",
       "city": "Southaven",
+      "area": "Desoto",
       "mie": 68,
       "lodging": 132,
       "seasonBegin": "",
@@ -2996,6 +3364,7 @@
     {
       "state": "MS",
       "city": "Starkville",
+      "area": "Oktibbeha",
       "mie": 68,
       "lodging": 133,
       "seasonBegin": "",
@@ -3004,6 +3373,7 @@
     {
       "state": "MT",
       "city": "Big Sky / West Yellowstone/Gardiner",
+      "area": "Gallatin/Park",
       "mie": 80,
       "lodging": 169,
       "seasonBegin": "10/01",
@@ -3012,6 +3382,7 @@
     {
       "state": "MT",
       "city": "Big Sky / West Yellowstone/Gardiner",
+      "area": "Gallatin/Park",
       "mie": 80,
       "lodging": 326,
       "seasonBegin": "06/01",
@@ -3020,6 +3391,7 @@
     {
       "state": "MT",
       "city": "Helena",
+      "area": "Lewis and Clark",
       "mie": 74,
       "lodging": 140,
       "seasonBegin": "",
@@ -3028,6 +3400,7 @@
     {
       "state": "MT",
       "city": "Kalispell/Whitefish",
+      "area": "Flathead",
       "mie": 80,
       "lodging": 126,
       "seasonBegin": "10/01",
@@ -3036,6 +3409,7 @@
     {
       "state": "MT",
       "city": "Kalispell/Whitefish",
+      "area": "Flathead",
       "mie": 80,
       "lodging": 244,
       "seasonBegin": "07/01",
@@ -3044,6 +3418,7 @@
     {
       "state": "MT",
       "city": "Missoula",
+      "area": "Missoula",
       "mie": 74,
       "lodging": 135,
       "seasonBegin": "10/01",
@@ -3052,6 +3427,7 @@
     {
       "state": "MT",
       "city": "Missoula",
+      "area": "Missoula",
       "mie": 74,
       "lodging": 199,
       "seasonBegin": "06/01",
@@ -3060,6 +3436,7 @@
     {
       "state": "NC",
       "city": "Asheville",
+      "area": "Buncombe",
       "mie": 80,
       "lodging": 145,
       "seasonBegin": "10/01",
@@ -3068,6 +3445,7 @@
     {
       "state": "NC",
       "city": "Asheville",
+      "area": "Buncombe",
       "mie": 80,
       "lodging": 125,
       "seasonBegin": "01/01",
@@ -3076,6 +3454,7 @@
     {
       "state": "NC",
       "city": "Atlantic Beach / Morehead City",
+      "area": "Carteret",
       "mie": 74,
       "lodging": 141,
       "seasonBegin": "10/01",
@@ -3084,6 +3463,7 @@
     {
       "state": "NC",
       "city": "Atlantic Beach / Morehead City",
+      "area": "Carteret",
       "mie": 74,
       "lodging": 123,
       "seasonBegin": "11/01",
@@ -3092,6 +3472,7 @@
     {
       "state": "NC",
       "city": "Atlantic Beach / Morehead City",
+      "area": "Carteret",
       "mie": 74,
       "lodging": 178,
       "seasonBegin": "05/01",
@@ -3100,6 +3481,7 @@
     {
       "state": "NC",
       "city": "Atlantic Beach / Morehead City",
+      "area": "Carteret",
       "mie": 74,
       "lodging": 141,
       "seasonBegin": "09/01",
@@ -3108,6 +3490,7 @@
     {
       "state": "NC",
       "city": "Chapel Hill",
+      "area": "Orange",
       "mie": 80,
       "lodging": 153,
       "seasonBegin": "",
@@ -3116,6 +3499,7 @@
     {
       "state": "NC",
       "city": "Charlotte",
+      "area": "Mecklenburg",
       "mie": 80,
       "lodging": 143,
       "seasonBegin": "",
@@ -3124,6 +3508,7 @@
     {
       "state": "NC",
       "city": "Durham",
+      "area": "Durham",
       "mie": 74,
       "lodging": 124,
       "seasonBegin": "",
@@ -3132,6 +3517,7 @@
     {
       "state": "NC",
       "city": "Fayetteville",
+      "area": "Cumberland",
       "mie": 68,
       "lodging": 129,
       "seasonBegin": "",
@@ -3140,6 +3526,7 @@
     {
       "state": "NC",
       "city": "Greensboro",
+      "area": "Guilford",
       "mie": 74,
       "lodging": 130,
       "seasonBegin": "10/01",
@@ -3148,6 +3535,7 @@
     {
       "state": "NC",
       "city": "Greensboro",
+      "area": "Guilford",
       "mie": 74,
       "lodging": 116,
       "seasonBegin": "11/01",
@@ -3156,6 +3544,7 @@
     {
       "state": "NC",
       "city": "Greensboro",
+      "area": "Guilford",
       "mie": 74,
       "lodging": 130,
       "seasonBegin": "04/01",
@@ -3164,6 +3553,7 @@
     {
       "state": "NC",
       "city": "Kill Devil Hills",
+      "area": "Dare",
       "mie": 74,
       "lodging": 166,
       "seasonBegin": "10/01",
@@ -3172,6 +3562,7 @@
     {
       "state": "NC",
       "city": "Kill Devil Hills",
+      "area": "Dare",
       "mie": 74,
       "lodging": 120,
       "seasonBegin": "11/01",
@@ -3180,6 +3571,7 @@
     {
       "state": "NC",
       "city": "Kill Devil Hills",
+      "area": "Dare",
       "mie": 74,
       "lodging": 190,
       "seasonBegin": "04/01",
@@ -3188,6 +3580,7 @@
     {
       "state": "NC",
       "city": "Kill Devil Hills",
+      "area": "Dare",
       "mie": 74,
       "lodging": 267,
       "seasonBegin": "06/01",
@@ -3196,6 +3589,7 @@
     {
       "state": "NC",
       "city": "Kill Devil Hills",
+      "area": "Dare",
       "mie": 74,
       "lodging": 166,
       "seasonBegin": "09/01",
@@ -3204,6 +3598,7 @@
     {
       "state": "NC",
       "city": "Raleigh",
+      "area": "Wake",
       "mie": 74,
       "lodging": 142,
       "seasonBegin": "",
@@ -3212,6 +3607,7 @@
     {
       "state": "NC",
       "city": "Wilmington",
+      "area": "New Hanover",
       "mie": 74,
       "lodging": 144,
       "seasonBegin": "10/01",
@@ -3220,6 +3616,7 @@
     {
       "state": "NC",
       "city": "Wilmington",
+      "area": "New Hanover",
       "mie": 74,
       "lodging": 113,
       "seasonBegin": "11/01",
@@ -3228,6 +3625,7 @@
     {
       "state": "NC",
       "city": "Wilmington",
+      "area": "New Hanover",
       "mie": 74,
       "lodging": 145,
       "seasonBegin": "03/01",
@@ -3236,6 +3634,7 @@
     {
       "state": "NC",
       "city": "Wilmington",
+      "area": "New Hanover",
       "mie": 74,
       "lodging": 170,
       "seasonBegin": "06/01",
@@ -3244,6 +3643,7 @@
     {
       "state": "NC",
       "city": "Wilmington",
+      "area": "New Hanover",
       "mie": 74,
       "lodging": 144,
       "seasonBegin": "08/01",
@@ -3252,6 +3652,7 @@
     {
       "state": "NE",
       "city": "Omaha",
+      "area": "Douglas",
       "mie": 80,
       "lodging": 128,
       "seasonBegin": "",
@@ -3260,6 +3661,7 @@
     {
       "state": "NH",
       "city": "Concord",
+      "area": "Merrimack",
       "mie": 74,
       "lodging": 127,
       "seasonBegin": "",
@@ -3268,6 +3670,7 @@
     {
       "state": "NH",
       "city": "Conway",
+      "area": "Carroll",
       "mie": 80,
       "lodging": 168,
       "seasonBegin": "10/01",
@@ -3276,6 +3679,7 @@
     {
       "state": "NH",
       "city": "Conway",
+      "area": "Carroll",
       "mie": 80,
       "lodging": 131,
       "seasonBegin": "11/01",
@@ -3284,6 +3688,7 @@
     {
       "state": "NH",
       "city": "Conway",
+      "area": "Carroll",
       "mie": 80,
       "lodging": 168,
       "seasonBegin": "06/01",
@@ -3292,6 +3697,7 @@
     {
       "state": "NH",
       "city": "Durham",
+      "area": "Strafford",
       "mie": 74,
       "lodging": 127,
       "seasonBegin": "10/01",
@@ -3300,6 +3706,7 @@
     {
       "state": "NH",
       "city": "Durham",
+      "area": "Strafford",
       "mie": 74,
       "lodging": 156,
       "seasonBegin": "06/01",
@@ -3308,6 +3715,7 @@
     {
       "state": "NH",
       "city": "Durham",
+      "area": "Strafford",
       "mie": 74,
       "lodging": 127,
       "seasonBegin": "09/01",
@@ -3316,6 +3724,7 @@
     {
       "state": "NH",
       "city": "Laconia",
+      "area": "Belknap",
       "mie": 74,
       "lodging": 191,
       "seasonBegin": "10/01",
@@ -3324,6 +3733,7 @@
     {
       "state": "NH",
       "city": "Laconia",
+      "area": "Belknap",
       "mie": 74,
       "lodging": 145,
       "seasonBegin": "11/01",
@@ -3332,6 +3742,7 @@
     {
       "state": "NH",
       "city": "Laconia",
+      "area": "Belknap",
       "mie": 74,
       "lodging": 191,
       "seasonBegin": "06/01",
@@ -3340,6 +3751,7 @@
     {
       "state": "NH",
       "city": "Lebanon / Lincoln / West Lebanon",
+      "area": "Grafton",
       "mie": 74,
       "lodging": 186,
       "seasonBegin": "10/01",
@@ -3348,6 +3760,7 @@
     {
       "state": "NH",
       "city": "Lebanon / Lincoln / West Lebanon",
+      "area": "Grafton",
       "mie": 74,
       "lodging": 150,
       "seasonBegin": "11/01",
@@ -3356,6 +3769,7 @@
     {
       "state": "NH",
       "city": "Lebanon / Lincoln / West Lebanon",
+      "area": "Grafton",
       "mie": 74,
       "lodging": 186,
       "seasonBegin": "06/01",
@@ -3364,6 +3778,7 @@
     {
       "state": "NH",
       "city": "Manchester",
+      "area": "Hillsborough",
       "mie": 74,
       "lodging": 136,
       "seasonBegin": "",
@@ -3372,6 +3787,7 @@
     {
       "state": "NH",
       "city": "Portsmouth",
+      "area": "Rockingham",
       "mie": 74,
       "lodging": 186,
       "seasonBegin": "10/01",
@@ -3380,6 +3796,7 @@
     {
       "state": "NH",
       "city": "Portsmouth",
+      "area": "Rockingham",
       "mie": 74,
       "lodging": 129,
       "seasonBegin": "11/01",
@@ -3388,6 +3805,7 @@
     {
       "state": "NH",
       "city": "Portsmouth",
+      "area": "Rockingham",
       "mie": 74,
       "lodging": 186,
       "seasonBegin": "06/01",
@@ -3396,6 +3814,7 @@
     {
       "state": "NJ",
       "city": "Cherry Hill / Moorestown",
+      "area": "Camden / Burlington",
       "mie": 80,
       "lodging": 115,
       "seasonBegin": "",
@@ -3404,6 +3823,7 @@
     {
       "state": "NJ",
       "city": "Eatontown / Freehold",
+      "area": "Monmouth",
       "mie": 86,
       "lodging": 148,
       "seasonBegin": "",
@@ -3412,6 +3832,7 @@
     {
       "state": "NJ",
       "city": "Edison / Piscataway",
+      "area": "Middlesex",
       "mie": 80,
       "lodging": 123,
       "seasonBegin": "",
@@ -3420,6 +3841,7 @@
     {
       "state": "NJ",
       "city": "Flemington",
+      "area": "Hunterdon",
       "mie": 80,
       "lodging": 128,
       "seasonBegin": "",
@@ -3428,6 +3850,7 @@
     {
       "state": "NJ",
       "city": "Newark",
+      "area": "Essex / Bergen / Hudson / Passaic",
       "mie": 86,
       "lodging": 175,
       "seasonBegin": "10/01",
@@ -3436,6 +3859,7 @@
     {
       "state": "NJ",
       "city": "Newark",
+      "area": "Essex / Bergen / Hudson / Passaic",
       "mie": 86,
       "lodging": 164,
       "seasonBegin": "01/01",
@@ -3444,6 +3868,7 @@
     {
       "state": "NJ",
       "city": "Newark",
+      "area": "Essex / Bergen / Hudson / Passaic",
       "mie": 86,
       "lodging": 175,
       "seasonBegin": "09/01",
@@ -3452,6 +3877,7 @@
     {
       "state": "NJ",
       "city": "Parsippany",
+      "area": "Morris",
       "mie": 80,
       "lodging": 148,
       "seasonBegin": "",
@@ -3460,6 +3886,7 @@
     {
       "state": "NJ",
       "city": "Princeton / Trenton",
+      "area": "Mercer",
       "mie": 86,
       "lodging": 151,
       "seasonBegin": "",
@@ -3468,6 +3895,7 @@
     {
       "state": "NJ",
       "city": "Somerset",
+      "area": "Somerset",
       "mie": 80,
       "lodging": 147,
       "seasonBegin": "",
@@ -3476,6 +3904,7 @@
     {
       "state": "NJ",
       "city": "Springfield / Cranford / New Providence",
+      "area": "Union",
       "mie": 80,
       "lodging": 141,
       "seasonBegin": "",
@@ -3484,6 +3913,7 @@
     {
       "state": "NJ",
       "city": "Toms River",
+      "area": "Ocean",
       "mie": 74,
       "lodging": 169,
       "seasonBegin": "10/01",
@@ -3492,6 +3922,7 @@
     {
       "state": "NJ",
       "city": "Toms River",
+      "area": "Ocean",
       "mie": 74,
       "lodging": 217,
       "seasonBegin": "06/01",
@@ -3500,6 +3931,7 @@
     {
       "state": "NJ",
       "city": "Toms River",
+      "area": "Ocean",
       "mie": 74,
       "lodging": 169,
       "seasonBegin": "09/01",
@@ -3508,6 +3940,7 @@
     {
       "state": "NM",
       "city": "Albuquerque",
+      "area": "Bernalillo",
       "mie": 80,
       "lodging": 208,
       "seasonBegin": "10/01",
@@ -3516,6 +3949,7 @@
     {
       "state": "NM",
       "city": "Albuquerque",
+      "area": "Bernalillo",
       "mie": 80,
       "lodging": 154,
       "seasonBegin": "04/01",
@@ -3524,6 +3958,7 @@
     {
       "state": "NM",
       "city": "Carlsbad",
+      "area": "Eddy",
       "mie": 74,
       "lodging": 164,
       "seasonBegin": "",
@@ -3532,6 +3967,7 @@
     {
       "state": "NM",
       "city": "Santa Fe",
+      "area": "Santa Fe",
       "mie": 80,
       "lodging": 175,
       "seasonBegin": "10/01",
@@ -3540,6 +3976,7 @@
     {
       "state": "NM",
       "city": "Santa Fe",
+      "area": "Santa Fe",
       "mie": 80,
       "lodging": 148,
       "seasonBegin": "11/01",
@@ -3548,6 +3985,7 @@
     {
       "state": "NM",
       "city": "Santa Fe",
+      "area": "Santa Fe",
       "mie": 80,
       "lodging": 129,
       "seasonBegin": "01/01",
@@ -3556,6 +3994,7 @@
     {
       "state": "NM",
       "city": "Santa Fe",
+      "area": "Santa Fe",
       "mie": 80,
       "lodging": 175,
       "seasonBegin": "03/01",
@@ -3564,6 +4003,7 @@
     {
       "state": "NM",
       "city": "Taos",
+      "area": "Taos",
       "mie": 74,
       "lodging": 128,
       "seasonBegin": "",
@@ -3572,6 +4012,7 @@
     {
       "state": "NV",
       "city": "Incline Village / Reno / Sparks",
+      "area": "Washoe",
       "mie": 80,
       "lodging": 156,
       "seasonBegin": "10/01",
@@ -3580,6 +4021,7 @@
     {
       "state": "NV",
       "city": "Incline Village / Reno / Sparks",
+      "area": "Washoe",
       "mie": 80,
       "lodging": 183,
       "seasonBegin": "06/01",
@@ -3588,6 +4030,7 @@
     {
       "state": "NV",
       "city": "Incline Village / Reno / Sparks",
+      "area": "Washoe",
       "mie": 80,
       "lodging": 156,
       "seasonBegin": "09/01",
@@ -3596,6 +4039,7 @@
     {
       "state": "NV",
       "city": "Las Vegas",
+      "area": "Clark",
       "mie": 86,
       "lodging": 147,
       "seasonBegin": "10/01",
@@ -3604,6 +4048,7 @@
     {
       "state": "NV",
       "city": "Las Vegas",
+      "area": "Clark",
       "mie": 86,
       "lodging": 173,
       "seasonBegin": "01/01",
@@ -3612,6 +4057,7 @@
     {
       "state": "NV",
       "city": "Las Vegas",
+      "area": "Clark",
       "mie": 86,
       "lodging": 120,
       "seasonBegin": "04/01",
@@ -3620,6 +4066,7 @@
     {
       "state": "NV",
       "city": "Las Vegas",
+      "area": "Clark",
       "mie": 86,
       "lodging": 147,
       "seasonBegin": "09/01",
@@ -3628,6 +4075,7 @@
     {
       "state": "NY",
       "city": "Albany",
+      "area": "Albany",
       "mie": 86,
       "lodging": 133,
       "seasonBegin": "",
@@ -3636,6 +4084,7 @@
     {
       "state": "NY",
       "city": "Binghamton",
+      "area": "Broome",
       "mie": 74,
       "lodging": 127,
       "seasonBegin": "",
@@ -3644,6 +4093,7 @@
     {
       "state": "NY",
       "city": "Buffalo",
+      "area": "Erie",
       "mie": 80,
       "lodging": 144,
       "seasonBegin": "",
@@ -3652,6 +4102,7 @@
     {
       "state": "NY",
       "city": "Floral Park / Garden City / Great Neck",
+      "area": "Nassau",
       "mie": 86,
       "lodging": 172,
       "seasonBegin": "",
@@ -3660,6 +4111,7 @@
     {
       "state": "NY",
       "city": "Glens Falls",
+      "area": "Warren",
       "mie": 86,
       "lodging": 121,
       "seasonBegin": "10/01",
@@ -3668,6 +4120,7 @@
     {
       "state": "NY",
       "city": "Glens Falls",
+      "area": "Warren",
       "mie": 86,
       "lodging": 195,
       "seasonBegin": "07/01",
@@ -3676,6 +4129,7 @@
     {
       "state": "NY",
       "city": "Glens Falls",
+      "area": "Warren",
       "mie": 86,
       "lodging": 121,
       "seasonBegin": "09/01",
@@ -3684,6 +4138,7 @@
     {
       "state": "NY",
       "city": "Ithaca",
+      "area": "Tompkins",
       "mie": 80,
       "lodging": 145,
       "seasonBegin": "",
@@ -3692,6 +4147,7 @@
     {
       "state": "NY",
       "city": "Kingston",
+      "area": "Ulster",
       "mie": 86,
       "lodging": 141,
       "seasonBegin": "",
@@ -3700,6 +4156,7 @@
     {
       "state": "NY",
       "city": "Lake Placid",
+      "area": "Essex",
       "mie": 86,
       "lodging": 170,
       "seasonBegin": "10/01",
@@ -3708,6 +4165,7 @@
     {
       "state": "NY",
       "city": "Lake Placid",
+      "area": "Essex",
       "mie": 86,
       "lodging": 145,
       "seasonBegin": "03/01",
@@ -3716,6 +4174,7 @@
     {
       "state": "NY",
       "city": "Lake Placid",
+      "area": "Essex",
       "mie": 86,
       "lodging": 225,
       "seasonBegin": "07/01",
@@ -3724,6 +4183,7 @@
     {
       "state": "NY",
       "city": "Lake Placid",
+      "area": "Essex",
       "mie": 86,
       "lodging": 170,
       "seasonBegin": "09/01",
@@ -3732,6 +4192,7 @@
     {
       "state": "NY",
       "city": "New York City",
+      "area": "Bronx / Kings / New York / Queens / Richmond",
       "mie": 92,
       "lodging": 358,
       "seasonBegin": "10/01",
@@ -3740,6 +4201,7 @@
     {
       "state": "NY",
       "city": "New York City",
+      "area": "Bronx / Kings / New York / Queens / Richmond",
       "mie": 92,
       "lodging": 189,
       "seasonBegin": "01/01",
@@ -3748,6 +4210,7 @@
     {
       "state": "NY",
       "city": "New York City",
+      "area": "Bronx / Kings / New York / Queens / Richmond",
       "mie": 92,
       "lodging": 296,
       "seasonBegin": "03/01",
@@ -3756,6 +4219,7 @@
     {
       "state": "NY",
       "city": "New York City",
+      "area": "Bronx / Kings / New York / Queens / Richmond",
       "mie": 92,
       "lodging": 250,
       "seasonBegin": "07/01",
@@ -3764,6 +4228,7 @@
     {
       "state": "NY",
       "city": "New York City",
+      "area": "Bronx / Kings / New York / Queens / Richmond",
       "mie": 92,
       "lodging": 358,
       "seasonBegin": "09/01",
@@ -3772,6 +4237,7 @@
     {
       "state": "NY",
       "city": "Niagara Falls",
+      "area": "Niagara",
       "mie": 80,
       "lodging": 113,
       "seasonBegin": "10/01",
@@ -3780,6 +4246,7 @@
     {
       "state": "NY",
       "city": "Niagara Falls",
+      "area": "Niagara",
       "mie": 80,
       "lodging": 148,
       "seasonBegin": "06/01",
@@ -3788,6 +4255,7 @@
     {
       "state": "NY",
       "city": "Niagara Falls",
+      "area": "Niagara",
       "mie": 80,
       "lodging": 113,
       "seasonBegin": "09/01",
@@ -3796,6 +4264,7 @@
     {
       "state": "NY",
       "city": "Nyack / Palisades",
+      "area": "Rockland",
       "mie": 80,
       "lodging": 134,
       "seasonBegin": "",
@@ -3804,6 +4273,7 @@
     {
       "state": "NY",
       "city": "Poughkeepsie",
+      "area": "Dutchess",
       "mie": 80,
       "lodging": 124,
       "seasonBegin": "",
@@ -3812,6 +4282,7 @@
     {
       "state": "NY",
       "city": "Riverhead / Ronkonkoma / Melville",
+      "area": "Suffolk",
       "mie": 86,
       "lodging": 163,
       "seasonBegin": "",
@@ -3820,6 +4291,7 @@
     {
       "state": "NY",
       "city": "Rochester",
+      "area": "Monroe",
       "mie": 80,
       "lodging": 136,
       "seasonBegin": "",
@@ -3828,6 +4300,7 @@
     {
       "state": "NY",
       "city": "Saratoga Springs / Schenectady",
+      "area": "Saratoga / Schenectady",
       "mie": 80,
       "lodging": 137,
       "seasonBegin": "10/01",
@@ -3836,6 +4309,7 @@
     {
       "state": "NY",
       "city": "Saratoga Springs / Schenectady",
+      "area": "Saratoga / Schenectady",
       "mie": 80,
       "lodging": 219,
       "seasonBegin": "07/01",
@@ -3844,6 +4318,7 @@
     {
       "state": "NY",
       "city": "Saratoga Springs / Schenectady",
+      "area": "Saratoga / Schenectady",
       "mie": 80,
       "lodging": 137,
       "seasonBegin": "09/01",
@@ -3852,6 +4327,7 @@
     {
       "state": "NY",
       "city": "Syracuse / Oswego",
+      "area": "Onondaga / Oswego",
       "mie": 80,
       "lodging": 136,
       "seasonBegin": "",
@@ -3860,6 +4336,7 @@
     {
       "state": "NY",
       "city": "Tarrytown / White Plains / New Rochelle",
+      "area": "Westchester",
       "mie": 92,
       "lodging": 168,
       "seasonBegin": "",
@@ -3868,6 +4345,7 @@
     {
       "state": "NY",
       "city": "Troy",
+      "area": "Rensselaer",
       "mie": 80,
       "lodging": 129,
       "seasonBegin": "",
@@ -3876,6 +4354,7 @@
     {
       "state": "NY",
       "city": "West Point",
+      "area": "Orange",
       "mie": 80,
       "lodging": 129,
       "seasonBegin": "",
@@ -3884,6 +4363,7 @@
     {
       "state": "OH",
       "city": "Cincinnati",
+      "area": "Hamilton / Clermont",
       "mie": 86,
       "lodging": 170,
       "seasonBegin": "",
@@ -3892,6 +4372,7 @@
     {
       "state": "OH",
       "city": "Cleveland",
+      "area": "Cuyahoga",
       "mie": 80,
       "lodging": 167,
       "seasonBegin": "",
@@ -3900,6 +4381,7 @@
     {
       "state": "OH",
       "city": "Columbus",
+      "area": "Franklin",
       "mie": 80,
       "lodging": 138,
       "seasonBegin": "",
@@ -3908,6 +4390,7 @@
     {
       "state": "OH",
       "city": "Dayton / Fairborn",
+      "area": "Greene / Montgomery",
       "mie": 74,
       "lodging": 120,
       "seasonBegin": "",
@@ -3916,6 +4399,7 @@
     {
       "state": "OH",
       "city": "Hamilton",
+      "area": "Butler / Warren",
       "mie": 74,
       "lodging": 131,
       "seasonBegin": "",
@@ -3924,6 +4408,7 @@
     {
       "state": "OH",
       "city": "Sandusky",
+      "area": "Erie",
       "mie": 68,
       "lodging": 120,
       "seasonBegin": "10/01",
@@ -3932,6 +4417,7 @@
     {
       "state": "OH",
       "city": "Sandusky",
+      "area": "Erie",
       "mie": 68,
       "lodging": 127,
       "seasonBegin": "12/01",
@@ -3940,6 +4426,7 @@
     {
       "state": "OH",
       "city": "Sandusky",
+      "area": "Erie",
       "mie": 68,
       "lodging": 174,
       "seasonBegin": "06/01",
@@ -3948,6 +4435,7 @@
     {
       "state": "OH",
       "city": "Sandusky",
+      "area": "Erie",
       "mie": 68,
       "lodging": 120,
       "seasonBegin": "09/01",
@@ -3956,6 +4444,7 @@
     {
       "state": "OK",
       "city": "Oklahoma City",
+      "area": "Oklahoma",
       "mie": 80,
       "lodging": 121,
       "seasonBegin": "",
@@ -3964,6 +4453,7 @@
     {
       "state": "OR",
       "city": "Beaverton",
+      "area": "Washington",
       "mie": 80,
       "lodging": 138,
       "seasonBegin": "",
@@ -3972,6 +4462,7 @@
     {
       "state": "OR",
       "city": "Bend",
+      "area": "Deschutes",
       "mie": 86,
       "lodging": 154,
       "seasonBegin": "10/01",
@@ -3980,6 +4471,7 @@
     {
       "state": "OR",
       "city": "Bend",
+      "area": "Deschutes",
       "mie": 86,
       "lodging": 123,
       "seasonBegin": "11/01",
@@ -3988,6 +4480,7 @@
     {
       "state": "OR",
       "city": "Bend",
+      "area": "Deschutes",
       "mie": 86,
       "lodging": 195,
       "seasonBegin": "06/01",
@@ -3996,6 +4489,7 @@
     {
       "state": "OR",
       "city": "Bend",
+      "area": "Deschutes",
       "mie": 86,
       "lodging": 154,
       "seasonBegin": "09/01",
@@ -4004,6 +4498,7 @@
     {
       "state": "OR",
       "city": "Clackamas",
+      "area": "Clackamas",
       "mie": 80,
       "lodging": 137,
       "seasonBegin": "",
@@ -4012,6 +4507,7 @@
     {
       "state": "OR",
       "city": "Eugene / Florence",
+      "area": "Lane",
       "mie": 80,
       "lodging": 146,
       "seasonBegin": "10/01",
@@ -4020,6 +4516,7 @@
     {
       "state": "OR",
       "city": "Eugene / Florence",
+      "area": "Lane",
       "mie": 80,
       "lodging": 202,
       "seasonBegin": "06/01",
@@ -4028,6 +4525,7 @@
     {
       "state": "OR",
       "city": "Eugene / Florence",
+      "area": "Lane",
       "mie": 80,
       "lodging": 146,
       "seasonBegin": "08/01",
@@ -4036,6 +4534,7 @@
     {
       "state": "OR",
       "city": "Lincoln City",
+      "area": "Lincoln",
       "mie": 92,
       "lodging": 127,
       "seasonBegin": "10/01",
@@ -4044,6 +4543,7 @@
     {
       "state": "OR",
       "city": "Lincoln City",
+      "area": "Lincoln",
       "mie": 92,
       "lodging": 178,
       "seasonBegin": "07/01",
@@ -4052,6 +4552,7 @@
     {
       "state": "OR",
       "city": "Lincoln City",
+      "area": "Lincoln",
       "mie": 92,
       "lodging": 127,
       "seasonBegin": "09/01",
@@ -4060,6 +4561,7 @@
     {
       "state": "OR",
       "city": "Portland",
+      "area": "Multnomah",
       "mie": 86,
       "lodging": 161,
       "seasonBegin": "",
@@ -4068,6 +4570,7 @@
     {
       "state": "OR",
       "city": "Seaside",
+      "area": "Clatsop",
       "mie": 86,
       "lodging": 145,
       "seasonBegin": "10/01",
@@ -4076,6 +4579,7 @@
     {
       "state": "OR",
       "city": "Seaside",
+      "area": "Clatsop",
       "mie": 86,
       "lodging": 237,
       "seasonBegin": "07/01",
@@ -4084,6 +4588,7 @@
     {
       "state": "OR",
       "city": "Seaside",
+      "area": "Clatsop",
       "mie": 86,
       "lodging": 145,
       "seasonBegin": "09/01",
@@ -4092,6 +4597,7 @@
     {
       "state": "PA",
       "city": "Bucks",
+      "area": "Bucks",
       "mie": 80,
       "lodging": 121,
       "seasonBegin": "",
@@ -4100,6 +4606,7 @@
     {
       "state": "PA",
       "city": "Chester / Radnor / Essington",
+      "area": "Delaware",
       "mie": 80,
       "lodging": 129,
       "seasonBegin": "",
@@ -4108,6 +4615,7 @@
     {
       "state": "PA",
       "city": "Gettysburg",
+      "area": "Adams",
       "mie": 68,
       "lodging": 120,
       "seasonBegin": "",
@@ -4116,6 +4624,7 @@
     {
       "state": "PA",
       "city": "Harrisburg",
+      "area": "Dauphin County excluding Hershey",
       "mie": 74,
       "lodging": 129,
       "seasonBegin": "",
@@ -4124,6 +4633,7 @@
     {
       "state": "PA",
       "city": "Hershey",
+      "area": "Hershey",
       "mie": 80,
       "lodging": 151,
       "seasonBegin": "10/01",
@@ -4132,6 +4642,7 @@
     {
       "state": "PA",
       "city": "Hershey",
+      "area": "Hershey",
       "mie": 80,
       "lodging": 207,
       "seasonBegin": "06/01",
@@ -4140,6 +4651,7 @@
     {
       "state": "PA",
       "city": "Hershey",
+      "area": "Hershey",
       "mie": 80,
       "lodging": 151,
       "seasonBegin": "09/01",
@@ -4148,6 +4660,7 @@
     {
       "state": "PA",
       "city": "Lancaster",
+      "area": "Lancaster",
       "mie": 74,
       "lodging": 125,
       "seasonBegin": "",
@@ -4156,6 +4669,7 @@
     {
       "state": "PA",
       "city": "Malvern / Frazer / Berwyn",
+      "area": "Chester",
       "mie": 80,
       "lodging": 132,
       "seasonBegin": "",
@@ -4164,6 +4678,7 @@
     {
       "state": "PA",
       "city": "Montgomery",
+      "area": "Montgomery",
       "mie": 80,
       "lodging": 129,
       "seasonBegin": "",
@@ -4172,6 +4687,7 @@
     {
       "state": "PA",
       "city": "Philadelphia",
+      "area": "Philadelphia",
       "mie": 92,
       "lodging": 227,
       "seasonBegin": "10/01",
@@ -4180,6 +4696,7 @@
     {
       "state": "PA",
       "city": "Philadelphia",
+      "area": "Philadelphia",
       "mie": 92,
       "lodging": 185,
       "seasonBegin": "12/01",
@@ -4188,6 +4705,7 @@
     {
       "state": "PA",
       "city": "Philadelphia",
+      "area": "Philadelphia",
       "mie": 92,
       "lodging": 174,
       "seasonBegin": "07/01",
@@ -4196,6 +4714,7 @@
     {
       "state": "PA",
       "city": "Philadelphia",
+      "area": "Philadelphia",
       "mie": 92,
       "lodging": 227,
       "seasonBegin": "09/01",
@@ -4204,6 +4723,7 @@
     {
       "state": "PA",
       "city": "Pittsburgh",
+      "area": "Allegheny",
       "mie": 80,
       "lodging": 144,
       "seasonBegin": "",
@@ -4212,6 +4732,7 @@
     {
       "state": "PA",
       "city": "Reading",
+      "area": "Berks",
       "mie": 74,
       "lodging": 122,
       "seasonBegin": "",
@@ -4220,6 +4741,7 @@
     {
       "state": "PA",
       "city": "State College",
+      "area": "Centre",
       "mie": 74,
       "lodging": 132,
       "seasonBegin": "",
@@ -4228,6 +4750,7 @@
     {
       "state": "RI",
       "city": "Jamestown / Middletown / Newport",
+      "area": "Newport",
       "mie": 80,
       "lodging": 236,
       "seasonBegin": "10/01",
@@ -4236,6 +4759,7 @@
     {
       "state": "RI",
       "city": "Jamestown / Middletown / Newport",
+      "area": "Newport",
       "mie": 80,
       "lodging": 150,
       "seasonBegin": "11/01",
@@ -4244,6 +4768,7 @@
     {
       "state": "RI",
       "city": "Jamestown / Middletown / Newport",
+      "area": "Newport",
       "mie": 80,
       "lodging": 274,
       "seasonBegin": "06/01",
@@ -4252,6 +4777,7 @@
     {
       "state": "RI",
       "city": "Jamestown / Middletown / Newport",
+      "area": "Newport",
       "mie": 80,
       "lodging": 236,
       "seasonBegin": "09/01",
@@ -4260,6 +4786,7 @@
     {
       "state": "RI",
       "city": "Providence / Bristol",
+      "area": "Providence / Bristol",
       "mie": 80,
       "lodging": 161,
       "seasonBegin": "",
@@ -4268,6 +4795,7 @@
     {
       "state": "SC",
       "city": "Charleston",
+      "area": "Charleston / Berkeley / Dorchester",
       "mie": 92,
       "lodging": 244,
       "seasonBegin": "10/01",
@@ -4276,6 +4804,7 @@
     {
       "state": "SC",
       "city": "Charleston",
+      "area": "Charleston / Berkeley / Dorchester",
       "mie": 92,
       "lodging": 218,
       "seasonBegin": "11/01",
@@ -4284,6 +4813,7 @@
     {
       "state": "SC",
       "city": "Charleston",
+      "area": "Charleston / Berkeley / Dorchester",
       "mie": 92,
       "lodging": 288,
       "seasonBegin": "03/01",
@@ -4292,6 +4822,7 @@
     {
       "state": "SC",
       "city": "Charleston",
+      "area": "Charleston / Berkeley / Dorchester",
       "mie": 92,
       "lodging": 244,
       "seasonBegin": "06/01",
@@ -4300,6 +4831,7 @@
     {
       "state": "SC",
       "city": "Columbia",
+      "area": "Richland / Lexington",
       "mie": 74,
       "lodging": 115,
       "seasonBegin": "",
@@ -4308,6 +4840,7 @@
     {
       "state": "SC",
       "city": "Hilton Head",
+      "area": "Beaufort",
       "mie": 80,
       "lodging": 171,
       "seasonBegin": "10/01",
@@ -4316,6 +4849,7 @@
     {
       "state": "SC",
       "city": "Hilton Head",
+      "area": "Beaufort",
       "mie": 80,
       "lodging": 132,
       "seasonBegin": "11/01",
@@ -4324,6 +4858,7 @@
     {
       "state": "SC",
       "city": "Hilton Head",
+      "area": "Beaufort",
       "mie": 80,
       "lodging": 207,
       "seasonBegin": "04/01",
@@ -4332,6 +4867,7 @@
     {
       "state": "SC",
       "city": "Hilton Head",
+      "area": "Beaufort",
       "mie": 80,
       "lodging": 226,
       "seasonBegin": "06/01",
@@ -4340,6 +4876,7 @@
     {
       "state": "SC",
       "city": "Hilton Head",
+      "area": "Beaufort",
       "mie": 80,
       "lodging": 171,
       "seasonBegin": "09/01",
@@ -4348,6 +4885,7 @@
     {
       "state": "SC",
       "city": "Myrtle Beach",
+      "area": "Horry",
       "mie": 74,
       "lodging": 135,
       "seasonBegin": "10/01",
@@ -4356,6 +4894,7 @@
     {
       "state": "SC",
       "city": "Myrtle Beach",
+      "area": "Horry",
       "mie": 74,
       "lodging": 113,
       "seasonBegin": "11/01",
@@ -4364,6 +4903,7 @@
     {
       "state": "SC",
       "city": "Myrtle Beach",
+      "area": "Horry",
       "mie": 74,
       "lodging": 147,
       "seasonBegin": "03/01",
@@ -4372,6 +4912,7 @@
     {
       "state": "SC",
       "city": "Myrtle Beach",
+      "area": "Horry",
       "mie": 74,
       "lodging": 202,
       "seasonBegin": "06/01",
@@ -4380,6 +4921,7 @@
     {
       "state": "SC",
       "city": "Myrtle Beach",
+      "area": "Horry",
       "mie": 74,
       "lodging": 135,
       "seasonBegin": "09/01",
@@ -4388,6 +4930,7 @@
     {
       "state": "SD",
       "city": "Deadwood / Spearfish",
+      "area": "Lawrence",
       "mie": 80,
       "lodging": 113,
       "seasonBegin": "10/01",
@@ -4396,6 +4939,7 @@
     {
       "state": "SD",
       "city": "Deadwood / Spearfish",
+      "area": "Lawrence",
       "mie": 80,
       "lodging": 168,
       "seasonBegin": "06/01",
@@ -4404,6 +4948,7 @@
     {
       "state": "SD",
       "city": "Hot Springs",
+      "area": "Fall River / Custer",
       "mie": 74,
       "lodging": 113,
       "seasonBegin": "10/01",
@@ -4412,6 +4957,7 @@
     {
       "state": "SD",
       "city": "Hot Springs",
+      "area": "Fall River / Custer",
       "mie": 74,
       "lodging": 161,
       "seasonBegin": "06/01",
@@ -4420,6 +4966,7 @@
     {
       "state": "SD",
       "city": "Rapid City",
+      "area": "Pennington",
       "mie": 74,
       "lodging": 113,
       "seasonBegin": "10/01",
@@ -4428,6 +4975,7 @@
     {
       "state": "SD",
       "city": "Rapid City",
+      "area": "Pennington",
       "mie": 74,
       "lodging": 173,
       "seasonBegin": "06/01",
@@ -4436,6 +4984,7 @@
     {
       "state": "SD",
       "city": "Rapid City",
+      "area": "Pennington",
       "mie": 74,
       "lodging": 113,
       "seasonBegin": "09/01",
@@ -4444,6 +4993,7 @@
     {
       "state": "TN",
       "city": "Brentwood / Franklin",
+      "area": "Williamson",
       "mie": 86,
       "lodging": 135,
       "seasonBegin": "",
@@ -4452,6 +5002,7 @@
     {
       "state": "TN",
       "city": "Chattanooga",
+      "area": "Hamilton",
       "mie": 74,
       "lodging": 120,
       "seasonBegin": "",
@@ -4460,6 +5011,7 @@
     {
       "state": "TN",
       "city": "Knoxville",
+      "area": "Knox",
       "mie": 74,
       "lodging": 129,
       "seasonBegin": "",
@@ -4468,6 +5020,7 @@
     {
       "state": "TN",
       "city": "Memphis",
+      "area": "Shelby",
       "mie": 74,
       "lodging": 135,
       "seasonBegin": "",
@@ -4476,6 +5029,7 @@
     {
       "state": "TN",
       "city": "Nashville",
+      "area": "Davidson",
       "mie": 86,
       "lodging": 230,
       "seasonBegin": "",
@@ -4484,6 +5038,7 @@
     {
       "state": "TX",
       "city": "Arlington / Fort Worth / Grapevine",
+      "area": "Tarrant County / City of Grapevine",
       "mie": 80,
       "lodging": 192,
       "seasonBegin": "",
@@ -4492,6 +5047,7 @@
     {
       "state": "TX",
       "city": "Austin",
+      "area": "Travis",
       "mie": 80,
       "lodging": 184,
       "seasonBegin": "",
@@ -4500,6 +5056,7 @@
     {
       "state": "TX",
       "city": "Big Spring",
+      "area": "Howard",
       "mie": 68,
       "lodging": 133,
       "seasonBegin": "",
@@ -4508,6 +5065,7 @@
     {
       "state": "TX",
       "city": "Dallas",
+      "area": "Dallas",
       "mie": 80,
       "lodging": 184,
       "seasonBegin": "",
@@ -4516,6 +5074,7 @@
     {
       "state": "TX",
       "city": "Galveston",
+      "area": "Galveston",
       "mie": 74,
       "lodging": 116,
       "seasonBegin": "10/01",
@@ -4524,6 +5083,7 @@
     {
       "state": "TX",
       "city": "Galveston",
+      "area": "Galveston",
       "mie": 74,
       "lodging": 154,
       "seasonBegin": "06/01",
@@ -4532,6 +5092,7 @@
     {
       "state": "TX",
       "city": "Galveston",
+      "area": "Galveston",
       "mie": 74,
       "lodging": 116,
       "seasonBegin": "08/01",
@@ -4540,6 +5101,7 @@
     {
       "state": "TX",
       "city": "Houston",
+      "area": "Montgomery / Fort Bend / Harris",
       "mie": 80,
       "lodging": 133,
       "seasonBegin": "",
@@ -4548,6 +5110,7 @@
     {
       "state": "TX",
       "city": "Midland / Odessa",
+      "area": "Midland / Andrews / Ector / Martin",
       "mie": 74,
       "lodging": 136,
       "seasonBegin": "",
@@ -4556,6 +5119,7 @@
     {
       "state": "TX",
       "city": "Pecos",
+      "area": "Reeves",
       "mie": 74,
       "lodging": 125,
       "seasonBegin": "",
@@ -4564,6 +5128,7 @@
     {
       "state": "TX",
       "city": "Plano",
+      "area": "Collin",
       "mie": 80,
       "lodging": 133,
       "seasonBegin": "",
@@ -4572,6 +5137,7 @@
     {
       "state": "TX",
       "city": "San Antonio",
+      "area": "Bexar",
       "mie": 74,
       "lodging": 149,
       "seasonBegin": "",
@@ -4580,6 +5146,7 @@
     {
       "state": "TX",
       "city": "South Padre Island",
+      "area": "Cameron",
       "mie": 74,
       "lodging": 123,
       "seasonBegin": "10/01",
@@ -4588,6 +5155,7 @@
     {
       "state": "TX",
       "city": "South Padre Island",
+      "area": "Cameron",
       "mie": 74,
       "lodging": 140,
       "seasonBegin": "03/01",
@@ -4596,6 +5164,7 @@
     {
       "state": "TX",
       "city": "South Padre Island",
+      "area": "Cameron",
       "mie": 74,
       "lodging": 160,
       "seasonBegin": "06/01",
@@ -4604,6 +5173,7 @@
     {
       "state": "TX",
       "city": "South Padre Island",
+      "area": "Cameron",
       "mie": 74,
       "lodging": 123,
       "seasonBegin": "08/01",
@@ -4612,6 +5182,7 @@
     {
       "state": "UT",
       "city": "Moab",
+      "area": "Grand",
       "mie": 86,
       "lodging": 223,
       "seasonBegin": "10/01",
@@ -4620,6 +5191,7 @@
     {
       "state": "UT",
       "city": "Moab",
+      "area": "Grand",
       "mie": 86,
       "lodging": 113,
       "seasonBegin": "11/01",
@@ -4628,6 +5200,7 @@
     {
       "state": "UT",
       "city": "Moab",
+      "area": "Grand",
       "mie": 86,
       "lodging": 212,
       "seasonBegin": "03/01",
@@ -4636,6 +5209,7 @@
     {
       "state": "UT",
       "city": "Moab",
+      "area": "Grand",
       "mie": 86,
       "lodging": 165,
       "seasonBegin": "07/01",
@@ -4644,6 +5218,7 @@
     {
       "state": "UT",
       "city": "Moab",
+      "area": "Grand",
       "mie": 86,
       "lodging": 223,
       "seasonBegin": "09/01",
@@ -4652,6 +5227,7 @@
     {
       "state": "UT",
       "city": "Park City",
+      "area": "Summit",
       "mie": 92,
       "lodging": 227,
       "seasonBegin": "10/01",
@@ -4660,6 +5236,7 @@
     {
       "state": "UT",
       "city": "Park City",
+      "area": "Summit",
       "mie": 92,
       "lodging": 499,
       "seasonBegin": "12/01",
@@ -4668,6 +5245,7 @@
     {
       "state": "UT",
       "city": "Park City",
+      "area": "Summit",
       "mie": 92,
       "lodging": 227,
       "seasonBegin": "04/01",
@@ -4676,6 +5254,7 @@
     {
       "state": "UT",
       "city": "Provo",
+      "area": "Utah",
       "mie": 74,
       "lodging": 130,
       "seasonBegin": "",
@@ -4684,6 +5263,7 @@
     {
       "state": "UT",
       "city": "Salt Lake City",
+      "area": "Salt Lake / Tooele",
       "mie": 80,
       "lodging": 152,
       "seasonBegin": "",
@@ -4692,6 +5272,7 @@
     {
       "state": "VA",
       "city": "Blacksburg",
+      "area": "Montgomery",
       "mie": 68,
       "lodging": 126,
       "seasonBegin": "",
@@ -4700,6 +5281,7 @@
     {
       "state": "VA",
       "city": "Charlottesville",
+      "area": "City of Charlottesville / Albemarle",
       "mie": 80,
       "lodging": 142,
       "seasonBegin": "",
@@ -4708,6 +5290,7 @@
     {
       "state": "VA",
       "city": "Loudoun",
+      "area": "Loudoun",
       "mie": 80,
       "lodging": 121,
       "seasonBegin": "",
@@ -4716,6 +5299,7 @@
     {
       "state": "VA",
       "city": "Lynchburg",
+      "area": "Campbell / Lynchburg City",
       "mie": 68,
       "lodging": 124,
       "seasonBegin": "",
@@ -4724,6 +5308,7 @@
     {
       "state": "VA",
       "city": "Richmond",
+      "area": "City of Richmond",
       "mie": 80,
       "lodging": 161,
       "seasonBegin": "",
@@ -4732,6 +5317,7 @@
     {
       "state": "VA",
       "city": "Roanoke",
+      "area": "City limits of Roanoke",
       "mie": 74,
       "lodging": 125,
       "seasonBegin": "",
@@ -4740,6 +5326,7 @@
     {
       "state": "VA",
       "city": "Virginia Beach",
+      "area": "City of Virginia Beach",
       "mie": 74,
       "lodging": 129,
       "seasonBegin": "10/01",
@@ -4748,6 +5335,7 @@
     {
       "state": "VA",
       "city": "Virginia Beach",
+      "area": "City of Virginia Beach",
       "mie": 74,
       "lodging": 212,
       "seasonBegin": "06/01",
@@ -4756,6 +5344,7 @@
     {
       "state": "VA",
       "city": "Virginia Beach",
+      "area": "City of Virginia Beach",
       "mie": 74,
       "lodging": 129,
       "seasonBegin": "09/01",
@@ -4764,6 +5353,7 @@
     {
       "state": "VA",
       "city": "Wallops Island",
+      "area": "Accomack",
       "mie": 68,
       "lodging": 132,
       "seasonBegin": "10/01",
@@ -4772,6 +5362,7 @@
     {
       "state": "VA",
       "city": "Wallops Island",
+      "area": "Accomack",
       "mie": 68,
       "lodging": 262,
       "seasonBegin": "07/01",
@@ -4780,6 +5371,7 @@
     {
       "state": "VA",
       "city": "Wallops Island",
+      "area": "Accomack",
       "mie": 68,
       "lodging": 132,
       "seasonBegin": "09/01",
@@ -4788,6 +5380,7 @@
     {
       "state": "VA",
       "city": "Williamsburg / York",
+      "area": "James City / York Counties / City of Williamsburg",
       "mie": 80,
       "lodging": 113,
       "seasonBegin": "10/01",
@@ -4796,6 +5389,7 @@
     {
       "state": "VA",
       "city": "Williamsburg / York",
+      "area": "James City / York Counties / City of Williamsburg",
       "mie": 80,
       "lodging": 135,
       "seasonBegin": "03/01",
@@ -4804,6 +5398,7 @@
     {
       "state": "VA",
       "city": "Williamsburg / York",
+      "area": "James City / York Counties / City of Williamsburg",
       "mie": 80,
       "lodging": 113,
       "seasonBegin": "09/01",
@@ -4812,6 +5407,7 @@
     {
       "state": "VT",
       "city": "Burlington",
+      "area": "Chittenden",
       "mie": 86,
       "lodging": 214,
       "seasonBegin": "10/01",
@@ -4820,6 +5416,7 @@
     {
       "state": "VT",
       "city": "Burlington",
+      "area": "Chittenden",
       "mie": 86,
       "lodging": 131,
       "seasonBegin": "11/01",
@@ -4828,6 +5425,7 @@
     {
       "state": "VT",
       "city": "Burlington",
+      "area": "Chittenden",
       "mie": 86,
       "lodging": 202,
       "seasonBegin": "05/01",
@@ -4836,6 +5434,7 @@
     {
       "state": "VT",
       "city": "Burlington",
+      "area": "Chittenden",
       "mie": 86,
       "lodging": 214,
       "seasonBegin": "08/01",
@@ -4844,6 +5443,7 @@
     {
       "state": "VT",
       "city": "Manchester",
+      "area": "Bennington",
       "mie": 86,
       "lodging": 223,
       "seasonBegin": "10/01",
@@ -4852,6 +5452,7 @@
     {
       "state": "VT",
       "city": "Manchester",
+      "area": "Bennington",
       "mie": 86,
       "lodging": 171,
       "seasonBegin": "11/01",
@@ -4860,6 +5461,7 @@
     {
       "state": "VT",
       "city": "Manchester",
+      "area": "Bennington",
       "mie": 86,
       "lodging": 223,
       "seasonBegin": "07/01",
@@ -4868,6 +5470,7 @@
     {
       "state": "VT",
       "city": "Montpelier",
+      "area": "Washington",
       "mie": 74,
       "lodging": 227,
       "seasonBegin": "10/01",
@@ -4876,6 +5479,7 @@
     {
       "state": "VT",
       "city": "Montpelier",
+      "area": "Washington",
       "mie": 74,
       "lodging": 167,
       "seasonBegin": "11/01",
@@ -4884,6 +5488,7 @@
     {
       "state": "VT",
       "city": "Montpelier",
+      "area": "Washington",
       "mie": 74,
       "lodging": 209,
       "seasonBegin": "06/01",
@@ -4892,6 +5497,7 @@
     {
       "state": "VT",
       "city": "Montpelier",
+      "area": "Washington",
       "mie": 74,
       "lodging": 227,
       "seasonBegin": "08/01",
@@ -4900,6 +5506,7 @@
     {
       "state": "VT",
       "city": "Stowe",
+      "area": "Lamoille",
       "mie": 86,
       "lodging": 184,
       "seasonBegin": "",
@@ -4908,6 +5515,7 @@
     {
       "state": "VT",
       "city": "White River Junction",
+      "area": "Windsor",
       "mie": 86,
       "lodging": 172,
       "seasonBegin": "10/01",
@@ -4916,6 +5524,7 @@
     {
       "state": "VT",
       "city": "White River Junction",
+      "area": "Windsor",
       "mie": 86,
       "lodging": 134,
       "seasonBegin": "11/01",
@@ -4924,6 +5533,7 @@
     {
       "state": "VT",
       "city": "White River Junction",
+      "area": "Windsor",
       "mie": 86,
       "lodging": 172,
       "seasonBegin": "06/01",
@@ -4932,6 +5542,7 @@
     {
       "state": "WA",
       "city": "Everett / Lynnwood",
+      "area": "Snohomish",
       "mie": 86,
       "lodging": 120,
       "seasonBegin": "10/01",
@@ -4940,6 +5551,7 @@
     {
       "state": "WA",
       "city": "Everett / Lynnwood",
+      "area": "Snohomish",
       "mie": 86,
       "lodging": 147,
       "seasonBegin": "06/01",
@@ -4948,6 +5560,7 @@
     {
       "state": "WA",
       "city": "Everett / Lynnwood",
+      "area": "Snohomish",
       "mie": 86,
       "lodging": 120,
       "seasonBegin": "09/01",
@@ -4956,6 +5569,7 @@
     {
       "state": "WA",
       "city": "Ocean Shores",
+      "area": "Grays Harbor",
       "mie": 86,
       "lodging": 136,
       "seasonBegin": "10/01",
@@ -4964,6 +5578,7 @@
     {
       "state": "WA",
       "city": "Ocean Shores",
+      "area": "Grays Harbor",
       "mie": 86,
       "lodging": 155,
       "seasonBegin": "07/01",
@@ -4972,6 +5587,7 @@
     {
       "state": "WA",
       "city": "Ocean Shores",
+      "area": "Grays Harbor",
       "mie": 86,
       "lodging": 136,
       "seasonBegin": "09/01",
@@ -4980,6 +5596,7 @@
     {
       "state": "WA",
       "city": "Olympia / Tumwater",
+      "area": "Thurston",
       "mie": 80,
       "lodging": 149,
       "seasonBegin": "10/01",
@@ -4988,6 +5605,7 @@
     {
       "state": "WA",
       "city": "Olympia / Tumwater",
+      "area": "Thurston",
       "mie": 80,
       "lodging": 176,
       "seasonBegin": "06/01",
@@ -4996,6 +5614,7 @@
     {
       "state": "WA",
       "city": "Olympia / Tumwater",
+      "area": "Thurston",
       "mie": 80,
       "lodging": 149,
       "seasonBegin": "09/01",
@@ -5004,6 +5623,7 @@
     {
       "state": "WA",
       "city": "Port Angeles / Port Townsend",
+      "area": "Clallam / Jefferson",
       "mie": 92,
       "lodging": 131,
       "seasonBegin": "10/01",
@@ -5012,6 +5632,7 @@
     {
       "state": "WA",
       "city": "Port Angeles / Port Townsend",
+      "area": "Clallam / Jefferson",
       "mie": 92,
       "lodging": 252,
       "seasonBegin": "06/01",
@@ -5020,6 +5641,7 @@
     {
       "state": "WA",
       "city": "Richland / Pasco",
+      "area": "Benton / Franklin",
       "mie": 86,
       "lodging": 136,
       "seasonBegin": "",
@@ -5028,6 +5650,7 @@
     {
       "state": "WA",
       "city": "Seattle",
+      "area": "King",
       "mie": 92,
       "lodging": 255,
       "seasonBegin": "10/01",
@@ -5036,6 +5659,7 @@
     {
       "state": "WA",
       "city": "Seattle",
+      "area": "King",
       "mie": 92,
       "lodging": 188,
       "seasonBegin": "11/01",
@@ -5044,6 +5668,7 @@
     {
       "state": "WA",
       "city": "Seattle",
+      "area": "King",
       "mie": 92,
       "lodging": 255,
       "seasonBegin": "06/01",
@@ -5052,6 +5677,7 @@
     {
       "state": "WA",
       "city": "Spokane",
+      "area": "Spokane",
       "mie": 86,
       "lodging": 126,
       "seasonBegin": "",
@@ -5060,6 +5686,7 @@
     {
       "state": "WA",
       "city": "Tacoma",
+      "area": "Pierce",
       "mie": 86,
       "lodging": 143,
       "seasonBegin": "",
@@ -5068,6 +5695,7 @@
     {
       "state": "WA",
       "city": "Vancouver",
+      "area": "Clark / Cowlitz / Skamania",
       "mie": 86,
       "lodging": 161,
       "seasonBegin": "",
@@ -5076,6 +5704,7 @@
     {
       "state": "WI",
       "city": "Madison",
+      "area": "Dane",
       "mie": 80,
       "lodging": 138,
       "seasonBegin": "10/01",
@@ -5084,6 +5713,7 @@
     {
       "state": "WI",
       "city": "Madison",
+      "area": "Dane",
       "mie": 80,
       "lodging": 113,
       "seasonBegin": "11/01",
@@ -5092,6 +5722,7 @@
     {
       "state": "WI",
       "city": "Madison",
+      "area": "Dane",
       "mie": 80,
       "lodging": 138,
       "seasonBegin": "04/01",
@@ -5100,6 +5731,7 @@
     {
       "state": "WI",
       "city": "Milwaukee",
+      "area": "Milwaukee",
       "mie": 80,
       "lodging": 144,
       "seasonBegin": "",
@@ -5108,6 +5740,7 @@
     {
       "state": "WI",
       "city": "Sturgeon Bay",
+      "area": "Door",
       "mie": 80,
       "lodging": 139,
       "seasonBegin": "10/01",
@@ -5116,6 +5749,7 @@
     {
       "state": "WI",
       "city": "Sturgeon Bay",
+      "area": "Door",
       "mie": 80,
       "lodging": 113,
       "seasonBegin": "11/01",
@@ -5124,6 +5758,7 @@
     {
       "state": "WI",
       "city": "Sturgeon Bay",
+      "area": "Door",
       "mie": 80,
       "lodging": 139,
       "seasonBegin": "06/01",
@@ -5132,6 +5767,7 @@
     {
       "state": "WV",
       "city": "Charles Town",
+      "area": "Jefferson",
       "mie": 68,
       "lodging": 128,
       "seasonBegin": "",
@@ -5140,6 +5776,7 @@
     {
       "state": "WV",
       "city": "Charleston",
+      "area": "Kanawha",
       "mie": 68,
       "lodging": 117,
       "seasonBegin": "",
@@ -5148,6 +5785,7 @@
     {
       "state": "WY",
       "city": "Cody",
+      "area": "Park",
       "mie": 74,
       "lodging": 128,
       "seasonBegin": "10/01",
@@ -5156,6 +5794,7 @@
     {
       "state": "WY",
       "city": "Cody",
+      "area": "Park",
       "mie": 74,
       "lodging": 213,
       "seasonBegin": "06/01",
@@ -5164,6 +5803,7 @@
     {
       "state": "WY",
       "city": "Jackson / Pinedale",
+      "area": "Teton / Sublette",
       "mie": 92,
       "lodging": 215,
       "seasonBegin": "10/01",
@@ -5172,6 +5812,7 @@
     {
       "state": "WY",
       "city": "Jackson / Pinedale",
+      "area": "Teton / Sublette",
       "mie": 92,
       "lodging": 441,
       "seasonBegin": "06/01",

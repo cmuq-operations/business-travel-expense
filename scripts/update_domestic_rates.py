@@ -17,6 +17,9 @@ The script stops if any M&IE rate in the workbook has no matching tier.
 Season dates are written as MM/DD (for example "06/01"), which is the format
 index.html reads. Rows that cover the whole fiscal year are written with empty
 season dates, meaning "year-round".
+
+"area" is GSA's "County/Location Defined" text. The travel request reader uses it
+to find the rate for a town that GSA covers by county but does not list by name.
 """
 
 import argparse
@@ -110,6 +113,7 @@ def main():
 
     c_state = column(lambda h: h == "STATE", "STATE")
     c_dest = column(lambda h: h == "DESTINATION", "DESTINATION")
+    c_area = column(lambda h: h.startswith("COUNTY"), "COUNTY/LOCATION DEFINED")
     c_begin = column(lambda h: h == "SEASON BEGIN", "SEASON BEGIN")
     c_end = column(lambda h: h == "SEASON END", "SEASON END")
     c_lodging = column(lambda h: "LODGING" in h, "lodging rate")
@@ -130,6 +134,7 @@ def main():
         rates.append({
             "state": str(r[c_state] or "").strip(),
             "city": dest,
+            "area": " ".join(str(r[c_area] or "").split()),
             "mie": int(r[c_mie]),
             "lodging": int(r[c_lodging]),
             "seasonBegin": "" if year_round else f"{begin[0]:02d}/{begin[1]:02d}",
