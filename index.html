@@ -3,372 +3,169 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CMU Per Diem Calculator — Business Travel Expense</title>
-<style>
-  :root {
-    --cmu-red: #c41230;
-    --cmu-dark: #2d2d2d;
-    --cmu-gray: #6b6b6b;
-    --cmu-light: #f7f7f7;
-    --border: #ddd;
-    --highlight: #fff3cd;
-    --success: #d4edda;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    color: var(--cmu-dark);
-    background: var(--cmu-light);
-    line-height: 1.5;
-  }
-  .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
-
-  header {
-    background: var(--cmu-red);
-    color: white;
-    padding: 16px 0;
-    margin-bottom: 24px;
-  }
-  header .container { display: flex; align-items: center; justify-content: space-between; }
-  header h1 { font-size: 1.4rem; font-weight: 600; }
-  header .subtitle { font-size: 0.85rem; opacity: 0.85; }
-
-  .btn-print {
-    padding: 8px 18px;
-    border: 2px solid white;
-    border-radius: 4px;
-    background: rgba(255,255,255,0.15);
-    color: white;
-    font-size: 0.9rem;
-    font-weight: 600;
-    cursor: pointer;
-    transition: background 0.15s;
-    white-space: nowrap;
-  }
-  .btn-print:hover { background: rgba(255,255,255,0.3); }
-
-  .card {
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 20px;
-    margin-bottom: 20px;
-  }
-  .card h2 {
-    font-size: 1.1rem;
-    color: var(--cmu-red);
-    margin-bottom: 14px;
-    padding-bottom: 8px;
-    border-bottom: 2px solid var(--cmu-red);
-  }
-
-  .form-row { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 14px; }
-  .form-group { display: flex; flex-direction: column; min-width: 140px; }
-  .form-group label { font-size: 0.8rem; font-weight: 600; color: var(--cmu-gray); margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.5px; }
-  .form-group input, .form-group select {
-    padding: 8px 10px;
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    font-size: 0.95rem;
-  }
-  .form-group input:focus, .form-group select:focus { outline: none; border-color: var(--cmu-red); }
-
-  .toggle-group { display: inline-flex; gap: 0; }
-  .toggle-group button {
-    padding: 6px 16px;
-    border: 2px solid var(--cmu-red);
-    background: white;
-    color: var(--cmu-red);
-    font-weight: 600;
-    font-size: 0.85rem;
-    cursor: pointer;
-    transition: all 0.15s;
-  }
-  .toggle-group button:first-child { border-radius: 4px 0 0 4px; }
-  .toggle-group button:last-child { border-radius: 0 4px 4px 0; }
-  .toggle-group button.active { background: var(--cmu-red); color: white; }
-
-  .btn {
-    padding: 8px 18px;
-    border: none;
-    border-radius: 4px;
-    font-size: 0.9rem;
-    font-weight: 600;
-    cursor: pointer;
-    transition: opacity 0.15s;
-  }
-  .btn:hover { opacity: 0.85; }
-  .btn-primary { background: var(--cmu-red); color: white; }
-  .btn-secondary { background: var(--cmu-gray); color: white; }
-  .btn-outline { background: white; color: var(--cmu-red); border: 2px solid var(--cmu-red); }
-  .btn-sm { padding: 4px 12px; font-size: 0.8rem; }
-  .btn-danger { background: #dc3545; color: white; }
-
-  .status { padding: 8px 12px; border-radius: 4px; font-size: 0.85rem; margin-top: 8px; display: none; }
-  .status.info { display: block; background: #e3f2fd; color: #1565c0; }
-  .status.success { display: block; background: var(--success); color: #155724; }
-  .status.error { display: block; background: #f8d7da; color: #721c24; }
-  .status.warning { display: block; background: var(--highlight); color: #856404; }
-
-  /* Segment styling */
-  .segment {
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    padding: 16px;
-    margin-bottom: 14px;
-    background: var(--cmu-light);
-    position: relative;
-  }
-  .segment-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 12px;
-  }
-  .segment-header h3 {
-    font-size: 0.95rem;
-    color: var(--cmu-dark);
-  }
-  .segment-rate {
-    font-size: 0.85rem;
-    padding: 6px 10px;
-    background: var(--success);
-    border-radius: 4px;
-    color: #155724;
-    margin-top: 8px;
-    display: none;
-  }
-  .segment-rate.visible { display: block; }
-
-  /* Lodging toggle */
-  .lodging-row { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
-  .lodging-row label { font-size: 0.85rem; font-weight: 600; color: var(--cmu-gray); text-transform: uppercase; letter-spacing: 0.5px; }
-
-  /* Daily grid table */
-  .grid-wrapper { overflow-x: auto; }
-  table.day-grid {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 0.85rem;
-    table-layout: fixed;
-  }
-  table.day-grid th {
-    background: var(--cmu-dark);
-    color: white;
-    padding: 8px 6px;
-    text-align: left;
-    font-weight: 600;
-  }
-  table.day-grid td {
-    padding: 5px 6px;
-    border-bottom: 1px solid var(--border);
-    vertical-align: middle;
-  }
-  table.day-grid tr:hover { background: #f0f0f0; }
-  table.day-grid tr.first-last-day { background: var(--highlight); }
-  table.day-grid tr.first-last-day:hover { background: #ffe9a0; }
-  table.day-grid tr.transition-day { background: #e3f2fd; }
-  table.day-grid tr.transition-day:hover { background: #bbdefb; }
-  table.day-grid tr.extended-stay { background: #e8f5e9; }
-  table.day-grid td.amount { text-align: right; font-variant-numeric: tabular-nums; }
-  table.day-grid input[type="checkbox"] { width: 14px; height: 14px; cursor: pointer; vertical-align: middle; margin-right: 3px; }
-  table.day-grid .seg-divider td { background: var(--cmu-red); color: white; font-weight: 600; font-size: 0.8rem; padding: 4px 6px; }
-  /* Meal cell: checkbox + amount inline */
-  table.day-grid .meal-cell { white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
-  table.day-grid .meal-cell .deducted { text-decoration: line-through; color: #999; }
-
-  .bulk-select { background: var(--cmu-light); border: 1px solid var(--border); border-radius: 4px; padding: 12px; margin-bottom: 14px; }
-
-  .summary-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-bottom: 16px; }
-  .summary-box { background: var(--cmu-light); border-radius: 6px; padding: 14px; text-align: center; }
-  .summary-box .label { font-size: 0.75rem; text-transform: uppercase; color: var(--cmu-gray); font-weight: 600; letter-spacing: 0.5px; }
-  .summary-box .value { font-size: 1.5rem; font-weight: 700; color: var(--cmu-dark); margin-top: 4px; }
-  .summary-box.total .value { color: var(--cmu-red); }
-
-  .hidden { display: none !important; }
-
-  @media print {
-    body { background: white; font-size: 11px; }
-    .no-print { display: none !important; }
-    .container { max-width: 100%; padding: 0; }
-    header { background: white !important; color: black !important; padding: 8px 0; margin-bottom: 10px; border-bottom: 3px solid var(--cmu-red); }
-    header h1 { color: var(--cmu-red); }
-    header .subtitle { color: var(--cmu-gray); }
-    .card { border: none; padding: 10px 0; margin-bottom: 10px; break-inside: avoid; }
-    .card h2 { font-size: 1rem; }
-    .segment { background: white !important; border: 1px solid var(--border); padding: 8px; }
-    table.day-grid { font-size: 10px; }
-    table.day-grid th { background: var(--cmu-dark) !important; color: white !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; padding: 4px 6px; }
-    table.day-grid td { padding: 3px 6px; }
-    table.day-grid tr.first-last-day { background: var(--highlight) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    table.day-grid tr.transition-day { background: #e3f2fd !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    table.day-grid tr.extended-stay { background: #e8f5e9 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    table.day-grid .seg-divider td { background: var(--cmu-red) !important; color: white !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    table.day-grid .meal-cell .deducted { text-decoration: line-through; color: #999; }
-    input[type="checkbox"] { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    .summary-grid { grid-template-columns: 1fr 1fr 1fr; }
-    .summary-box { border: 1px solid var(--border); background: var(--cmu-light) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    .bulk-select { display: none; }
-    .policy-ref { display: block !important; font-size: 9px; color: var(--cmu-gray); margin-top: 10px; border-top: 1px solid var(--border); padding-top: 6px; }
-    #justificationPrintText { display: block !important; }
-  }
-
-  @media (max-width: 768px) {
-    .form-row { flex-direction: column; }
-    .summary-grid { grid-template-columns: 1fr; }
-  }
-</style>
+<meta name="referrer" content="no-referrer">
+<title>CMU-Q Per Diem Calculator</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="brand/tokens.css">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header>
-  <div class="container">
-    <div>
-      <h1>Per Diem Meal & Incidentals Calculator</h1>
-      <div class="subtitle">Carnegie Mellon University — Business Travel Expense</div>
-    </div>
-    <button class="btn-print no-print" onclick="window.print()">Print / Save PDF</button>
-  </div>
+  <div class="container brandbar"><img src="brand/cmuq-lockup.webp" width="350" height="26" alt="Carnegie Mellon University Qatar"></div>
+  <div class="band"><div class="container">
+    <h1>Per Diem Calculator</h1>
+    <p class="no-print">Add your travel request, and the form fills itself in and writes the justification for Oracle. You can also fill it in yourself.</p>
+  </div></div>
 </header>
 
-<div class="container">
+<main class="container">
 
-  <div style="background:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:12px 16px;margin-bottom:20px;font-size:0.85rem;color:#664d03;">
-    <strong>Per Diem Eligibility:</strong> This tool calculates per diem meal &amp; incidentals for <strong>CMU employees on overnight business travel</strong> only.
-    Non-employees must use actual receipts. Per diem and actual cost cannot be mixed on the same trip.
-    Refer to the <a href="https://www.cmu.edu/policies/financial-management/business-travel-expense.html" target="_blank" style="color:#664d03;text-decoration:underline;">CMU Business Travel Expense Policy</a> for full details.
-  </div>
+  <!-- Travel request upload: travel-request.js -->
+  <section class="card no-print" aria-labelledby="requestTitle">
+    <h2 id="requestTitle">Start from your travel request</h2>
+    <p id="requestOff" class="hint hidden" style="margin-bottom:0;"></p>
+    <div id="requestUpload" class="hidden">
+      <div class="drop" id="requestDrop">
+        <p id="requestHint">Drop or choose the PDF of the approved travel request. If you have the conference schedule or the hotel confirmation, add it too, so that provided meals are deducted. This replaces anything already in the form below.</p>
+        <label class="choose"><input type="file" id="requestInput" multiple accept="application/pdf,image/png,image/jpeg,image/webp" aria-label="Choose files: travel request" aria-describedby="requestHint"><span class="btn btn-outline">Choose files</span></label>
+        <ul class="files" id="requestFileList"></ul>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn btn-primary" id="btnReadRequest" onclick="readRequest()">Fill in my per diem</button>
+        <button type="button" class="btn btn-outline" onclick="startOver()">Start over</button>
+        <span role="status" id="requestStatus"></span>
+      </div>
+      <p class="problem" role="alert" id="requestProblem"></p>
+      <p class="note">Your files are sent to OpenAI to be read. This page does not save them. Leave out passport copies, and cover any ID, card, or bank number first.</p>
+    </div>
+    <div id="requestNotes" class="hidden">
+      <h3 id="requestNotesTitle" tabindex="-1">Your form is filled in below. Check these points before you use the amounts.</h3>
+      <ul class="marks" id="requestNoteList"></ul>
+    </div>
+  </section>
 
-  <!-- Traveler Info -->
-  <div class="card">
-    <h2>Trip Details</h2>
+  <p class="eligibility">
+    <strong>Who can use per diem:</strong> CMU employees on overnight business travel. Everyone else claims actual costs with receipts. Use one method for the whole trip: per diem or actual costs, not both. See the
+    <a href="https://www.cmu.edu/policies/financial-management/business-travel-expense.html" target="_blank" rel="noopener">CMU Business and Travel Expense Policy</a>.
+  </p>
+
+  <section class="card">
+    <h2>Trip details</h2>
     <div class="form-row">
-      <div class="form-group" style="flex:1;">
-        <label>Traveler Name</label>
-        <input type="text" id="travelerName" placeholder="Full name">
+      <div class="form-group">
+        <label for="requestNumber">Travel request number</label>
+        <input type="text" id="requestNumber" placeholder="For example, QTR000123" oninput="updateJustification()">
       </div>
-      <div class="form-group" style="flex:1;">
-        <label>Department</label>
-        <input type="text" id="department" placeholder="Department or unit">
+      <div class="form-group grow">
+        <label for="travelerName">Traveler name</label>
+        <input type="text" id="travelerName" placeholder="First name first" oninput="updateJustification()">
+      </div>
+      <div class="form-group grow">
+        <label for="department">Department</label>
+        <input type="text" id="department">
       </div>
     </div>
     <div class="form-row">
-      <div class="form-group" style="flex:1;">
-        <label>Trip Purpose</label>
-        <input type="text" id="tripPurpose" placeholder="e.g., Conference attendance, research collaboration">
+      <div class="form-group grow">
+        <label for="tripPurpose">Trip purpose (goes into the justification)</label>
+        <input type="text" id="tripPurpose" placeholder="For example, to present a paper at the Example Conference" oninput="updateJustification()">
       </div>
     </div>
-    <div class="lodging-row">
-      <label>Lodging</label>
-      <div class="toggle-group">
-        <button id="btnLodgingDirect" class="active" onclick="setLodging('direct')">Paid Directly (e.g., by university)</button>
-        <button id="btnLodgingPerDiem" onclick="setLodging('perdiem')">Per Diem Lodging Rate</button>
-      </div>
+    <div class="group-label" id="lodgingLabel">Lodging</div>
+    <div class="toggle-group" role="group" aria-labelledby="lodgingLabel">
+      <button type="button" id="btnLodgingDirect" class="active" onclick="setLodging('direct')">Paid directly (for example, by the university)</button>
+      <button type="button" id="btnLodgingPerDiem" onclick="setLodging('perdiem')">Per diem lodging rate</button>
     </div>
-    <div id="lodgingNote" class="status info" style="display:block;">Lodging is paid directly — only M&IE (meals and incidentals) will be calculated below.</div>
-  </div>
+    <div id="lodgingNote" class="status info">Lodging is paid directly, so only meals and incidentals (M&amp;IE) are calculated below.</div>
+  </section>
 
-  <!-- Trip Segments -->
-  <div class="card">
-    <h2>Trip Segments</h2>
-    <p style="font-size:0.85rem;color:var(--cmu-gray);margin-bottom:14px;">Add one segment per destination. For multi-city trips, add additional segments below.</p>
-
-    <div id="segmentsContainer"></div>
-
-    <button class="btn btn-outline btn-sm no-print" onclick="addSegment()" style="margin-top:4px;">+ Add Another Destination</button>
-
-    <div id="globalStatus" class="status" style="margin-top:12px;"></div>
-
-    <div style="margin-top:16px;">
-      <button class="btn btn-primary no-print" onclick="generateGrid()">Generate Daily Grid</button>
+  <section class="card">
+    <h2>Destinations and dates</h2>
+    <p class="hint no-print">Add one segment for each destination. When you travel between two cities, end one segment and start the next on the same day. Leave out personal days.</p>
+    <div id="segmentsContainer" onchange="tripChanged()"></div>
+    <button type="button" class="btn btn-outline btn-sm no-print" onclick="addSegment()">+ Add Another Destination</button>
+    <div class="actions no-print">
+      <button type="button" class="btn btn-primary" onclick="generateGrid()">Generate Daily Grid</button>
     </div>
-  </div>
+    <div id="globalStatus" class="status" role="status"></div>
+  </section>
 
-  <!-- Bulk Meal Selection + Daily Grid -->
-  <div class="card hidden" id="bulkSelectCard">
-    <h2>Daily Per Diem Breakdown <span style="font-weight:400;font-size:0.85rem;color:var(--cmu-gray);">— Check meals to deduct (provided by conference or not available due to travel)</span></h2>
+  <section class="card hidden" id="bulkSelectCard">
+    <h2>Daily breakdown</h2>
+    <p class="hint no-print">Tick each meal to deduct, because the hotel, host, or conference provided it or because you were in transit.</p>
     <div class="bulk-select no-print">
-      <div class="form-row" style="align-items:end;margin-bottom:0;">
+      <div class="form-row">
         <div class="form-group">
-          <label>From Date</label>
+          <label for="bulkStart">From date</label>
           <input type="date" id="bulkStart">
         </div>
         <div class="form-group">
-          <label>To Date</label>
+          <label for="bulkEnd">To date</label>
           <input type="date" id="bulkEnd">
         </div>
         <div class="form-group">
-          <label>Meals to Deduct</label>
-          <div style="display:flex;gap:12px;padding:6px 0;">
-            <label style="font-size:0.85rem;text-transform:none;font-weight:normal;display:flex;align-items:center;gap:4px;">
-              <input type="checkbox" id="bulkBreakfast"> Breakfast
-            </label>
-            <label style="font-size:0.85rem;text-transform:none;font-weight:normal;display:flex;align-items:center;gap:4px;">
-              <input type="checkbox" id="bulkLunch"> Lunch
-            </label>
-            <label style="font-size:0.85rem;text-transform:none;font-weight:normal;display:flex;align-items:center;gap:4px;">
-              <input type="checkbox" id="bulkDinner"> Dinner
-            </label>
+          <div class="group-label">Meals to deduct</div>
+          <div class="ticks">
+            <label><input type="checkbox" id="bulkBreakfast"> Breakfast</label>
+            <label><input type="checkbox" id="bulkLunch"> Lunch</label>
+            <label><input type="checkbox" id="bulkDinner"> Dinner</label>
           </div>
         </div>
-        <div class="form-group">
-          <button class="btn btn-secondary btn-sm" onclick="applyBulkSelection()">Apply</button>
-          <button class="btn btn-outline btn-sm" style="margin-left:4px;" onclick="clearAllMeals()">Clear All</button>
+        <div class="ticks">
+          <button type="button" class="btn btn-outline" onclick="applyBulkSelection()">Apply</button>
+          <button type="button" class="link" onclick="clearAllMeals()">Clear all</button>
         </div>
       </div>
     </div>
-
-    <div class="grid-wrapper" style="margin-top:14px;">
+    <div class="grid-wrapper">
       <table class="day-grid" id="dayGrid">
         <thead id="dayGridHead"></thead>
         <tbody id="dayGridBody"></tbody>
       </table>
     </div>
-  </div>
+  </section>
 
-  <!-- Summary -->
-  <div class="card hidden" id="summaryCard">
-    <h2>Reimbursement Summary</h2>
+  <section class="card hidden" id="summaryCard">
+    <h2>Amount and justification</h2>
     <div class="summary-grid" id="summaryGrid"></div>
 
-    <div style="background: var(--cmu-light); border: 1px solid var(--border); border-radius: 6px; padding: 14px; margin-bottom: 14px;">
-      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:8px;">
-        <label style="font-size:0.8rem; font-weight:600; color: var(--cmu-gray); text-transform:uppercase; letter-spacing:0.5px;">Reimbursement Justification</label>
-        <div class="no-print" style="display:flex; align-items:center; gap:10px;">
-          <span style="font-size:0.75rem; color:var(--cmu-gray);"><span id="justCharCount">0</span> / 240 chars</span>
-          <button id="btnCopyJust" class="btn btn-secondary btn-sm" onclick="copyJustification()">Copy</button>
+    <div class="just">
+      <div class="just-head">
+        <h3>Justification for Oracle</h3>
+        <div class="no-print">
+          <span class="note"><span id="justCharCount">0</span> of 240 characters</span>
+          <button type="button" id="btnCopyJust" class="btn btn-outline btn-sm" onclick="copyJustification()">Copy</button>
         </div>
       </div>
-      <textarea id="justificationText" readonly class="no-print" style="width:100%; min-height:60px; padding:8px; border:1px solid var(--border); border-radius:4px; font-family:inherit; font-size:0.85rem; background:white; resize:vertical; box-sizing:border-box;"></textarea>
-      <div id="justificationPrintText" style="display:none; font-size:0.85rem; padding:6px 0; line-height:1.5;"></div>
+      <textarea id="justificationText" readonly class="no-print" aria-label="Justification for Oracle"></textarea>
+      <div id="justificationPrintText"></div>
+      <p id="justNote" class="status no-print" role="status"></p>
     </div>
 
-    <div style="font-size:0.8rem;color:var(--cmu-gray);">
-      <p><strong>Legend:</strong>
-        <span style="background:var(--highlight);padding:2px 6px;border-radius:3px;">Yellow</span> = First/last travel day (75% rate) &nbsp;
-        <span style="background:#e3f2fd;padding:2px 6px;border-radius:3px;">Blue</span> = Transition day between cities (use checkboxes to deduct meals not available) &nbsp;
-        <span style="background:#e8f5e9;padding:2px 6px;border-radius:3px;">Green</span> = Extended stay (60% rate)
-      </p>
-      <p style="margin-top:6px;">Incidentals are always reimbursed in full. Use the "Deduct" checkboxes to remove meals that were provided (conference, group meals) or not available due to travel timing.</p>
-      <p style="margin-top:6px;"><strong>Transition days:</strong> When two segments share the same date (e.g., depart City A and arrive City B on April 25), <strong>both rows appear</strong> — one labeled "departing" and one "arriving" — each using its own city's rates. Assign meals to the city where they were consumed. Incidentals are counted <strong>once</strong> (on the departing city row). To trigger this, set Segment 1's end date and Segment 2's start date to the same day.</p>
+    <div class="note legend">
+      <p><span class="key first-last-day">Yellow</span> first or last travel day (75%) &nbsp;
+        <span class="key transition-day">Blue</span> travel day between two cities &nbsp;
+        <span class="key extended-stay">Green</span> more than 30 consecutive days in one location (60%)</p>
+      <p>Incidentals are always paid in full. On a travel day between two cities, both cities appear, each at its own rate. Tick each meal off in the city where you did not eat it. Incidentals count once, in the city you leave.</p>
     </div>
-  </div>
+    <div class="actions no-print">
+      <button type="button" class="btn btn-primary" onclick="printReport()">Print / Save PDF</button>
+    </div>
+  </section>
 
-  <div class="policy-ref" style="display:none;">
-    Per CMU Policy on Business Travel Expenses (cmu.edu/policies/financial-management/business-travel-expense.html).
-    Per diem rates from U.S. GSA (gsa.gov) for domestic travel and U.S. Dept. of State for international travel.
-    First/last travel day reimbursed at 75%. Extended stays (&gt;30 days) reimbursed at 60%.
+  <p class="policy-ref">
+    Per CMU Policy on Business and Travel Expenses (cmu.edu/policies/financial-management/business-travel-expense.html).
+    Per diem rates from U.S. GSA (gsa.gov) for domestic travel and U.S. Department of State for international travel.
+    First and last travel days at 75%. Stays of more than 30 consecutive days in one location at 60%.
     Generated on <span id="printDate"></span>.
-  </div>
+  </p>
+</main>
 
-  <!-- Version footer -->
-  <div style="text-align:center;padding:16px 0;font-size:0.75rem;color:var(--cmu-gray);border-top:1px solid var(--border);margin-top:10px;">
-    v1.7 | Updated Jun 28, 2026 | FY2026 Rates (seasonal) | Domestic: 296 locations | International: 1,034 locations (228 countries) |
-    <a href="https://github.com/cmuq-operations/business-travel-expense" target="_blank" style="color:var(--cmu-gray);">GitHub</a>
-  </div>
+<footer><div class="container">v2.0 | App updated Dec 27, 2026<span id="rateFooter"></span></div></footer>
 
-</div>
-
+<!-- PER_DIEM_DATA -->
+<script src="travel-request.js"></script>
 <script>
 // ============================================================
 // Constants & State
@@ -379,11 +176,12 @@ let days = [];
 let segmentCounter = 0;
 
 // Loaded from JSON files on init
-let STANDARD_RATE = {m: 68, l: 110};
+let STANDARD_RATE = null;         // {m, l}: standard CONUS rate for locations not listed
 let mieBreakdownTable = {};       // CONUS: 5 tiers (keyed by M&IE total)
 let oconusMieBreakdown = {};      // OCONUS: 265 tiers (keyed by M&IE total, $1-$265)
 let domesticRates = [];
 let internationalRates = [];
+let RATE_PERIODS = null;          // dates the loaded rate sets cover, for out-of-period warnings
 
 const US_STATES = [
   ['AL','Alabama'],['AK','Alaska'],['AZ','Arizona'],['AR','Arkansas'],['CA','California'],
@@ -399,6 +197,10 @@ const US_STATES = [
   ['DC','District of Columbia']
 ];
 
+// GSA's CONUS rates (including the standard rate) cover only the continental U.S.
+// Alaska and Hawaii rates are set by the Defense Travel Management Office instead.
+const NON_CONUS_STATES = ['AK', 'HI'];
+
 // ============================================================
 // Initialization — load rates from JSON files
 // ============================================================
@@ -408,22 +210,32 @@ document.addEventListener('DOMContentLoaded', async () => {
   });
 
   try {
-    const cacheBust = `?v=1.4`;
-    const [domResp, intlResp] = await Promise.all([
-      fetch('data/domestic-rates.json' + cacheBust),
-      fetch('data/international-rates.json' + cacheBust)
-    ]);
-
-    if (!domResp.ok || !intlResp.ok) throw new Error('Failed to load rate files');
-
-    const domData = await domResp.json();
-    const intlData = await intlResp.json();
+    let domData, intlData;
+    if (window.PER_DIEM_DATA) {
+      // Single-file build for Google Sites: the rates are bundled into the page
+      // by scripts/build_apps_script.py, so nothing needs to be fetched.
+      domData = window.PER_DIEM_DATA.domestic;
+      intlData = window.PER_DIEM_DATA.international;
+    } else {
+      // Source version: read the rates from the data/ folder. 'no-cache' makes the
+      // browser check for updated files instead of reusing an old copy.
+      const [domResp, intlResp] = await Promise.all([
+        fetch('data/domestic-rates.json', {cache: 'no-cache'}),
+        fetch('data/international-rates.json', {cache: 'no-cache'})
+      ]);
+      if (!domResp.ok || !intlResp.ok) throw new Error('Failed to load rate files');
+      domData = await domResp.json();
+      intlData = await intlResp.json();
+    }
 
     // Load domestic rates (with seasonal data)
-    STANDARD_RATE = domData.metadata.standardRate || {m: 68, l: 110};
+    // The JSON stores the standard rate as {mie, lodging}; the app uses {m, l}
+    const std = domData.metadata.standardRate;
+    if (!std || !std.mie || !std.lodging) throw new Error('Standard rate missing from domestic-rates.json');
+    STANDARD_RATE = {m: std.mie, l: std.lodging};
     domesticRates = domData.rates.map(r => ({
       s: r.state, c: r.city, m: r.mie, l: r.lodging,
-      sb: r.seasonBegin || '', se: r.seasonEnd || ''
+      sb: r.seasonBegin || '', se: r.seasonEnd || '', a: r.area || ''
     }));
 
     // Build MIE breakdown table from JSON
@@ -444,16 +256,35 @@ document.addEventListener('DOMContentLoaded', async () => {
       oconusMieBreakdown[t.total] = {breakfast: t.breakfast, lunch: t.lunch, dinner: t.dinner, incidentals: t.incidentals};
     });
 
+    // Domestic rates cover one federal fiscal year (October 1 to September 30).
+    // International rates have no end date; they apply from their effective date.
+    const domEnd = new Date(domData.metadata.effectiveDate + 'T00:00:00');
+    domEnd.setFullYear(domEnd.getFullYear() + 1);
+    domEnd.setDate(domEnd.getDate() - 1);
+    RATE_PERIODS = {
+      domestic: {label: domData.metadata.fiscalYear, start: domData.metadata.effectiveDate, end: toISODate(domEnd)},
+      international: {start: intlData.metadata.effectiveDate}
+    };
+
+    // Footer: state which rate sets are loaded, read from the data files themselves
+    const domLocations = new Set(domesticRates.map(r => `${r.s}|${r.c}`)).size;
+    const intlLocations = new Set(internationalRates.map(r => `${r.c}|${r.p}`)).size;
+    const intlCountries = new Set(internationalRates.map(r => r.c)).size;
+    document.getElementById('rateFooter').textContent =
+      ` | Domestic rates: GSA ${domData.metadata.fiscalYear}, effective ${fmtLongDate(domData.metadata.effectiveDate)} (${domLocations.toLocaleString('en-US')} locations)` +
+      ` | International rates: U.S. Department of State, effective ${fmtLongDate(intlData.metadata.effectiveDate)} (${intlLocations.toLocaleString('en-US')} locations, ${intlCountries} countries)`;
+
   } catch (e) {
     console.error('Error loading rate data:', e);
-    document.querySelector('.container').insertAdjacentHTML('afterbegin',
-      '<div style="background:#f8d7da;border:1px solid #f5c6cb;border-radius:6px;padding:12px 16px;margin-bottom:20px;font-size:0.85rem;color:#721c24;">' +
+    document.querySelector('main').insertAdjacentHTML('afterbegin',
+      '<div class="problem" style="margin-bottom:24px;">' +
       '<strong>Error:</strong> Could not load per diem rate files. Make sure <code>data/domestic-rates.json</code> and <code>data/international-rates.json</code> are present. ' +
-      'If opening locally, use a web server (e.g., <code>python3 -m http.server</code>) as browsers block file:// fetch requests.</div>'
+      'If opening locally, use a web server (e.g., <code>python3 -m http.server</code>) as browsers block a page opened from disk from reading other files.</div>'
     );
   }
 
   addSegment();
+  startReader();
 });
 
 // ============================================================
@@ -465,14 +296,14 @@ function setLodging(mode) {
   document.getElementById('btnLodgingPerDiem').classList.toggle('active', mode === 'perdiem');
   const note = document.getElementById('lodgingNote');
   if (mode === 'direct') {
-    note.textContent = 'Lodging is paid directly — only M&IE (meals and incidentals) will be calculated below.';
+    note.textContent = 'Lodging is paid directly, so only meals and incidentals (M&IE) are calculated below.';
     note.className = 'status info';
-    note.style.display = 'block';
   } else {
-    note.textContent = 'Lodging per diem rate will be included in the daily breakdown.';
+    note.textContent = 'The lodging rate is included for each night in the daily breakdown.';
     note.className = 'status info';
-    note.style.display = 'block';
   }
+  // Show or hide the lodging rate on each segment's rate line
+  segments.forEach(s => { if (s.destination) showSegRate(s.id, s); });
   // Re-render if grid already generated
   if (days.length > 0) {
     renderGrid();
@@ -485,7 +316,7 @@ function setLodging(mode) {
 // ============================================================
 function addSegment() {
   const id = segmentCounter++;
-  const seg = { id, type: 'domestic', destination: '', mie: 0, lodging: 0, breakdown: null, startDate: '', endDate: '', cityCache: null };
+  const seg = { id, type: 'domestic', destination: '', mie: 0, lodging: 0, breakdown: null, startDate: '', endDate: '', cityCache: null, place: '' };
   segments.push(seg);
   renderSegment(seg);
 }
@@ -494,6 +325,17 @@ function removeSegment(id) {
   if (segments.length <= 1) return;
   segments = segments.filter(s => s.id !== id);
   document.getElementById(`seg_${id}`).remove();
+  // Renumber the remaining segments so the headings stay 1, 2, 3...
+  segments.forEach((s, i) => {
+    const h = document.querySelector(`#seg_${s.id} .segment-header h3`);
+    if (h) h.textContent = `Segment ${i + 1}`;
+  });
+  tripChanged();
+}
+
+// The amounts below belong to the last grid, so say when the trip no longer matches it
+function tripChanged() {
+  if (days.length) showStatus('globalStatus', 'You changed the trip. Click Generate Daily Grid to update the amounts and the justification.', 'warning');
 }
 
 function renderSegment(seg) {
@@ -507,25 +349,25 @@ function renderSegment(seg) {
   div.innerHTML = `
     <div class="segment-header">
       <h3>Segment ${segments.length}</h3>
-      <div style="display:flex;align-items:center;gap:10px;">
+      <div>
         <div class="toggle-group no-print">
           <button class="active" id="seg_${seg.id}_btnDom" onclick="setSegType(${seg.id},'domestic')">Domestic</button>
           <button id="seg_${seg.id}_btnIntl" onclick="setSegType(${seg.id},'international')">International</button>
         </div>
-        ${segments.length > 1 ? `<button class="btn btn-danger btn-sm no-print" onclick="removeSegment(${seg.id})">Remove</button>` : ''}
+        ${segments.length > 1 ? `<button class="btn btn-outline btn-sm btn-remove no-print" onclick="removeSegment(${seg.id})">Remove</button>` : ''}
       </div>
     </div>
 
     <div id="seg_${seg.id}_domFields" class="form-row">
       <div class="form-group">
-        <label>State</label>
+        <label for="seg_${seg.id}_state">State</label>
         <select id="seg_${seg.id}_state" onchange="onStateChange(${seg.id})">
           <option value="">Select state...</option>
           ${stateOptions}
         </select>
       </div>
-      <div class="form-group" style="min-width:200px;">
-        <label>City</label>
+      <div class="form-group">
+        <label for="seg_${seg.id}_city">City</label>
         <select id="seg_${seg.id}_city" onchange="onDomCityChange(${seg.id})">
           <option value="">Select state first...</option>
         </select>
@@ -534,14 +376,14 @@ function renderSegment(seg) {
 
     <div id="seg_${seg.id}_intlFields" class="form-row hidden">
       <div class="form-group">
-        <label>Country</label>
+        <label for="seg_${seg.id}_country">Country</label>
         <select id="seg_${seg.id}_country" onchange="onCountryChange(${seg.id})">
           <option value="">Select country...</option>
           ${countryOptions}
         </select>
       </div>
       <div class="form-group">
-        <label>City / Post</label>
+        <label for="seg_${seg.id}_post">City / Post</label>
         <select id="seg_${seg.id}_post" onchange="onIntlPostChange(${seg.id})">
           <option value="">Select country first...</option>
         </select>
@@ -550,11 +392,11 @@ function renderSegment(seg) {
 
     <div class="form-row">
       <div class="form-group">
-        <label>Start Date</label>
+        <label for="seg_${seg.id}_start">Start Date</label>
         <input type="date" id="seg_${seg.id}_start">
       </div>
       <div class="form-group">
-        <label>End Date</label>
+        <label for="seg_${seg.id}_end">End Date</label>
         <input type="date" id="seg_${seg.id}_end">
       </div>
     </div>
@@ -571,6 +413,7 @@ function setSegType(id, type) {
   if (!seg) return;
   seg.type = type;
   seg.destination = '';
+  seg.place = '';
   seg.mie = 0;
   seg.lodging = 0;
   seg.breakdown = null;
@@ -592,13 +435,26 @@ function onStateChange(id) {
   const state = document.getElementById(`seg_${id}_state`).value;
   const citySel = document.getElementById(`seg_${id}_city`);
   seg.destination = '';
+  seg.place = '';
   seg.mie = 0;
   seg.lodging = 0;
   seg.breakdown = null;
   document.getElementById(`seg_${id}_rateInfo`).classList.remove('visible');
+  showStatus(`seg_${id}_status`, '', '');
 
   if (!state) {
     citySel.innerHTML = '<option value="">Select state first...</option>';
+    return;
+  }
+
+  const stateName = US_STATES.find(s => s[0] === state)?.[1] || state;
+  if (NON_CONUS_STATES.includes(state)) {
+    citySel.innerHTML = '<option value="">Not covered by this tool</option>';
+    seg.cityCache = null;
+    showStatus(`seg_${id}_status`,
+      `${stateName} is outside the continental U.S., so GSA per diem rates do not apply. ` +
+      `Its rates are set by the Defense Travel Management Office (travel.dod.mil) and are not included in this tool.`,
+      'warning');
     return;
   }
 
@@ -608,10 +464,12 @@ function onStateChange(id) {
   const uniqueCities = [...new Map(stateCities.map(r => [r.c, r])).values()].sort((a, b) => a.c.localeCompare(b.c));
 
   citySel.innerHTML = '<option value="">Select city...</option>';
-  const stdOpt = document.createElement('option');
-  stdOpt.value = '__STANDARD__';
-  stdOpt.textContent = `All other ${US_STATES.find(s=>s[0]===state)?.[1]||state} locations ($${STANDARD_RATE.m} M&IE)`;
-  citySel.appendChild(stdOpt);
+  if (STANDARD_RATE) {
+    const stdOpt = document.createElement('option');
+    stdOpt.value = '__STANDARD__';
+    stdOpt.textContent = `All other ${stateName} locations ($${STANDARD_RATE.m} M&IE)`;
+    citySel.appendChild(stdOpt);
+  }
 
   uniqueCities.forEach(r => {
     const opt = document.createElement('option');
@@ -629,7 +487,8 @@ function onDomCityChange(id) {
   if (!seg) return;
   const cityName = document.getElementById(`seg_${id}_city`).value;
   const state = document.getElementById(`seg_${id}_state`).value;
-  if (!cityName) return;
+  seg.place = '';
+  if (!cityName) { seg.destination = ''; return; }
 
   if (cityName === '__STANDARD__') {
     const stateName = US_STATES.find(s => s[0] === state)?.[1] || state;
@@ -664,6 +523,7 @@ function onCountryChange(id) {
   const postSel = document.getElementById(`seg_${id}_post`);
   postSel.innerHTML = '<option value="">Select city...</option>';
   seg.destination = '';
+  seg.place = '';
   seg.mie = 0;
   seg.lodging = 0;
   document.getElementById(`seg_${id}_rateInfo`).classList.remove('visible');
@@ -683,7 +543,8 @@ function onIntlPostChange(id) {
   if (!seg) return;
   const country = document.getElementById(`seg_${id}_country`).value;
   const post = document.getElementById(`seg_${id}_post`).value;
-  if (!country || !post) return;
+  seg.place = '';
+  if (!country || !post) { seg.destination = ''; return; }
 
   // Store ALL seasonal entries for this post
   seg.seasonalRates = internationalRates.filter(r => r.c === country && r.p === post)
@@ -701,8 +562,13 @@ function onIntlPostChange(id) {
 function showSegRate(id, seg) {
   const info = document.getElementById(`seg_${id}_rateInfo`);
   let text = `${seg.destination} — M&IE: $${seg.mie}/day`;
-  if (lodgingMode === 'perdiem' && seg.lodging) {
-    text += ` | Lodging: $${seg.lodging}/night`;
+  if (lodgingMode === 'perdiem') {
+    // Seasonal locations have several lodging rates; show the range
+    const nightly = (seg.seasonalRates || []).map(r => r.l).filter(Boolean);
+    if (nightly.length) {
+      const lo = Math.min(...nightly), hi = Math.max(...nightly);
+      text += lo === hi ? ` | Lodging: $${lo}/night` : ` | Lodging: $${lo} to $${hi}/night, depending on season`;
+    }
   }
   info.textContent = text;
   info.classList.add('visible');
@@ -741,6 +607,43 @@ function generateGrid() {
   // Sort segments by start date
   const sorted = [...segments].sort((a, b) => a.startDate.localeCompare(b.startDate));
 
+  // Segments may share one date (a transition day: one ends the day the next begins),
+  // but must not overlap beyond that, or the same days would be paid twice.
+  // Gaps between segments are allowed but flagged, because those days are not paid.
+  const warnings = [];
+  for (let i = 1; i < sorted.length; i++) {
+    const prev = sorted[i - 1], cur = sorted[i];
+    if (cur.startDate < prev.endDate) {
+      showStatus('globalStatus',
+        `"${prev.destination}" (${fmtLongDate(prev.startDate)} to ${fmtLongDate(prev.endDate)}) and ` +
+        `"${cur.destination}" (${fmtLongDate(cur.startDate)} to ${fmtLongDate(cur.endDate)}) overlap. ` +
+        `Segments can share only one date: the day you leave one destination and arrive at the next. Please adjust the dates.`,
+        'error');
+      return;
+    }
+    const gapDays = daysBetween(prev.endDate, cur.startDate) - 1;
+    if (gapDays > 0) {
+      warnings.push(`No destination covers the ${plural(gapDays, 'day', 'days')} between ${fmtLongDate(prev.endDate)} ` +
+        `and ${fmtLongDate(cur.startDate)}, so ${gapDays === 1 ? 'it is' : 'they are'} not included. ` +
+        `Leave it like this for personal days. If you were travelling for work then, please add a segment.`);
+    }
+  }
+
+  // Extended stay (CMU policy): more than 30 consecutive days in ONE location are paid
+  // at 60%, starting from the first day there. Back-to-back segments at the same
+  // destination count as one stay.
+  const extendedSegs = new Set();
+  let stay = [sorted[0]];
+  const closeStay = () => {
+    if (daysBetween(stay[0].startDate, stay[stay.length - 1].endDate) + 1 > 30) stay.forEach(s => extendedSegs.add(s));
+  };
+  for (let i = 1; i < sorted.length; i++) {
+    const prev = stay[stay.length - 1], cur = sorted[i];
+    if (cur.destination === prev.destination && daysBetween(prev.endDate, cur.startDate) <= 1) stay.push(cur);
+    else { closeStay(); stay = [cur]; }
+  }
+  closeStay();
+
   // Build a set of transition dates: when seg[i-1].endDate === seg[i].startDate,
   // that date is a transition day owned by the NEW segment (seg[i]).
   // We skip that date from the previous segment to avoid duplication.
@@ -751,24 +654,18 @@ function generateGrid() {
     }
   }
 
-  // Compute total trip length (first start to last end)
-  const tripStart = new Date(sorted[0].startDate + 'T00:00:00');
-  const tripEnd = new Date(sorted[sorted.length - 1].endDate + 'T00:00:00');
-  const totalTripDays = Math.round((tripEnd - tripStart) / 86400000) + 1;
-  const isExtended = totalTripDays > 30;
-
   days = [];
   let globalDayNum = 0;
 
   sorted.forEach((seg, segIdx) => {
     const startD = new Date(seg.startDate + 'T00:00:00');
-    const endD = new Date(seg.endDate + 'T00:00:00');
-    const segDays = Math.round((endD - startD) / 86400000) + 1;
+    const segDays = daysBetween(seg.startDate, seg.endDate) + 1;
+    const isExtended = extendedSegs.has(seg);
 
     for (let i = 0; i < segDays; i++) {
       const d = new Date(startD);
       d.setDate(d.getDate() + i);
-      const dateStr = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+      const dateStr = toISODate(d);
 
       // Resolve seasonal rate for this specific day
       const seasonalEntry = getSeasonalRate(seg.seasonalRates, d);
@@ -820,6 +717,7 @@ function generateGrid() {
         dayNum: globalDayNum,
         segmentIdx: segIdx,
         segmentDest: seg.destination,
+        place: placeName(seg),
         segmentType: seg.type,
         isFirstOrLast,
         isTransition,
@@ -844,6 +742,27 @@ function generateGrid() {
     }
   });
 
+  // Warn when travel falls outside the period the loaded rates cover
+  if (RATE_PERIODS) {
+    const countDates = test => new Set(days.filter(test).map(d => d.dateStr)).size;
+    const dom = RATE_PERIODS.domestic;
+    const domOutside = countDates(d => d.segmentType === 'domestic' && (d.dateStr < dom.start || d.dateStr > dom.end));
+    if (domOutside) {
+      warnings.push(`The domestic rates loaded are GSA ${dom.label}, which apply from ${fmtLongDate(dom.start)} ` +
+        `to ${fmtLongDate(dom.end)}. ${plural(domOutside, 'day', 'days')} of this trip ${domOutside === 1 ? 'falls' : 'fall'} ` +
+        `outside that period, so the domestic rates shown for ${domOutside === 1 ? 'it' : 'them'} may not be correct.`);
+    }
+    const intl = RATE_PERIODS.international;
+    const intlBefore = countDates(d => d.segmentType === 'international' && d.dateStr < intl.start);
+    if (intlBefore) {
+      warnings.push(`The international rates loaded took effect on ${fmtLongDate(intl.start)}. ` +
+        `${plural(intlBefore, 'day', 'days')} of this trip ${intlBefore === 1 ? 'is' : 'are'} before that date, ` +
+        `so the international rates shown for ${intlBefore === 1 ? 'it' : 'them'} may not be correct.`);
+    }
+  }
+  if (warnings.length) showStatus('globalStatus', warnings.join('\n'), 'warning');
+
+  applyProvidedMeals(); // meals that the uploaded files show as provided
   renderGrid();
   document.getElementById('bulkSelectCard').classList.remove('hidden');
   document.getElementById('summaryCard').classList.remove('hidden');
@@ -909,8 +828,8 @@ function renderGrid() {
     const dateStr = `${dayName}, ${day.date.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}`;
 
     let rateNote = '';
-    if (day.isTransitOutgoing) rateNote = '<br><small style="color:#1565c0">departing</small>';
-    else if (day.isTransitIncoming) rateNote = '<br><small style="color:#1565c0">arriving</small>';
+    if (day.isTransitOutgoing) rateNote = '<br><small>departing</small>';
+    else if (day.isTransitIncoming) rateNote = '<br><small>arriving</small>';
     else if (day.isFirstOrLast && day.isExtended) rateNote = '<br><small>75%&times;60%</small>';
     else if (day.isFirstOrLast) rateNote = '<br><small>75%</small>';
     else if (day.isExtended) rateNote = '<br><small>60%</small>';
@@ -921,17 +840,17 @@ function renderGrid() {
     const allChk = (day.providedBreakfast && day.providedLunch && day.providedDinner) ? 'checked' : '';
 
     let html = `
-      <td><input type="checkbox" ${allChk} onchange="toggleDay(${idx}, this.checked)" title="Deduct all meals for this day" style="margin-right:6px;">${dateStr}</td>
+      <td><input type="checkbox" id="allChk_${idx}" ${allChk} onchange="toggleDay(${idx}, this.checked)" title="Deduct all meals for this day" style="margin-right:6px;">${dateStr}</td>
       <td style="text-align:center">${day.dayNum}</td>
       <td class="amount">$${day.adjustedMIE.toFixed(2)}${rateNote}</td>
       <td class="meal-cell" id="bCell_${idx}"><input type="checkbox" ${bChk} onchange="toggleMeal(${idx},'breakfast',this.checked)"><span>$${day.breakfast.toFixed(2)}</span></td>
       <td class="meal-cell" id="lCell_${idx}"><input type="checkbox" ${lChk} onchange="toggleMeal(${idx},'lunch',this.checked)"><span>$${day.lunch.toFixed(2)}</span></td>
       <td class="meal-cell" id="dCell_${idx}"><input type="checkbox" ${dChk} onchange="toggleMeal(${idx},'dinner',this.checked)"><span>$${day.dinner.toFixed(2)}</span></td>
-      <td class="amount">${day.isTransitIncoming ? '<span style="color:#999" title="Incidentals counted on departing city row">—</span>' : '$'+day.incidentals.toFixed(2)}</td>`;
+      <td class="amount">${day.isTransitIncoming ? '<span title="Incidentals counted on departing city row">—</span>' : '$'+day.incidentals.toFixed(2)}</td>`;
     if (showLodging) {
       html += day.lodgingNight
         ? `<td class="amount">$${day.adjustedLodging.toFixed(2)}</td>`
-        : `<td class="amount"><span style="color:#999" title="No lodging — checkout/departure day (lodging is charged per night)">&mdash;</span></td>`;
+        : `<td class="amount"><span title="No lodging — checkout/departure day (lodging is charged per night)">&mdash;</span></td>`;
     }
     html += `<td class="amount" id="reimb_${idx}" style="font-weight:600">$0.00</td>`;
 
@@ -981,6 +900,9 @@ function recalculate() {
     updateMealCell(`bCell_${idx}`, day.breakfast, day.providedBreakfast);
     updateMealCell(`lCell_${idx}`, day.lunch, day.providedLunch);
     updateMealCell(`dCell_${idx}`, day.dinner, day.providedDinner);
+    // Keep the row's "deduct all" box in step with the three meal boxes
+    const allBox = document.getElementById(`allChk_${idx}`);
+    if (allBox) allBox.checked = day.providedBreakfast && day.providedLunch && day.providedDinner;
 
     document.getElementById(`reimb_${idx}`).textContent = `$${dayTotal.toFixed(2)}`;
 
@@ -1079,6 +1001,18 @@ function clearAllMeals() {
 // ============================================================
 function round(n) { return Math.round(n * 100) / 100; }
 
+// Local-date helpers; dates are handled as "YYYY-MM-DD" strings at local midnight
+function toISODate(d) {
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+function daysBetween(isoA, isoB) {
+  return Math.round((new Date(isoB + 'T00:00:00') - new Date(isoA + 'T00:00:00')) / 86400000);
+}
+function fmtLongDate(iso) {
+  return new Date(iso + 'T00:00:00').toLocaleDateString('en-US', {year: 'numeric', month: 'long', day: 'numeric'});
+}
+function plural(n, one, many) { return `${n} ${n === 1 ? one : many}`; }
+
 // Resolve the correct M&IE and lodging for a date based on seasonal entries
 // Season dates are like "01/01"-"06/30" (MM/DD without year)
 function getSeasonalRate(seasonalRates, date) {
@@ -1086,7 +1020,8 @@ function getSeasonalRate(seasonalRates, date) {
     return seasonalRates?.[0] || null;
   }
   const month = date.getMonth() + 1;
-  const day = date.getDate();
+  // 29 February belongs to whichever season contains 28 February (seasons end "02/28")
+  const day = (month === 2 && date.getDate() === 29) ? 28 : date.getDate();
   const mmdd = month * 100 + day; // e.g., March 15 = 315, Dec 1 = 1201
 
   for (const entry of seasonalRates) {
@@ -1130,120 +1065,137 @@ function showStatus(id, msg, type) {
 }
 
 // ============================================================
-// Reimbursement Justification (auto-generated text)
+// Justification for Oracle (at most 240 characters)
+// Written here, not by the AI, so that it always matches the meals and dates in the grid. It follows what the
+// Expense Pre-check looks for: the request number, the traveler, only the meals claimed, the place, the dates
+// with the year, the 75% first and last days, and the business reason.
 // ============================================================
+const JUST_MAX = 240;
+const SHORT_MONTHS = ['Jan.', 'Feb.', 'Mar.', 'Apr.', 'May', 'Jun.', 'Jul.', 'Aug.', 'Sep.', 'Oct.', 'Nov.', 'Dec.'];
+const textLength = s => [...s].length;
+const titleCase = s => s.toLowerCase().replace(/(^|[\s(-])([a-z])/g, (m, a, b) => a + b.toUpperCase()).replace(/\b(And|Of|The)\b/g, w => w.toLowerCase());
+
+// "Jun. 1-3, 2027", "May 31-Jun. 6, 2027", or without the year
+function describeRange(a, b, year = true) {
+  const [ya, ma, da] = a.split('-').map(Number), [yb, mb, db] = b.split('-').map(Number);
+  const end = year ? `, ${yb}` : '';
+  if (a === b) return `${SHORT_MONTHS[ma - 1]} ${da}${end}`;
+  if (ya !== yb) return `${SHORT_MONTHS[ma - 1]} ${da}, ${ya}-${SHORT_MONTHS[mb - 1]} ${db}, ${yb}`;
+  return `${SHORT_MONTHS[ma - 1]} ${da}-${ma === mb ? '' : SHORT_MONTHS[mb - 1] + ' '}${db}${end}`;
+}
+
+// A sorted list of dates, as runs of consecutive days
+function describeDates(dates, year = true) {
+  const runs = [];
+  dates.forEach(d => {
+    const last = runs[runs.length - 1];
+    if (last && daysBetween(last[1], d) === 1) last[1] = d;
+    else runs.push([d, d]);
+  });
+  return joinWords(runs.map(([a, b]) => describeRange(a, b, year)));
+}
+
+function placeName(seg) {
+  if (seg.place) return seg.place;
+  const part = seg.destination.slice(0, seg.destination.lastIndexOf(', ')).replace(' (standard rate)', '');
+  if (part === 'District of Columbia') return 'Washington, DC';
+  if (seg.type === 'international' && /^other\b/i.test(part)) return titleCase(document.getElementById(`seg_${seg.id}_country`).value);
+  return part;
+}
+
+// "Noor Al-Hassan", "Dr. Noor Al-Hassan", and "Al-Hassan, Noor" all become "N. Al-Hassan"
+function shortName(name) {
+  let n = name.trim().replace(/\s+/g, ' ');
+  const comma = n.match(/^([^,]+), (.+)$/);
+  if (comma) n = `${comma[2]} ${comma[1]}`;
+  n = n.replace(/^(dr|prof|professor|mr|mrs|ms)\.? /i, '');
+  const at = n.indexOf(' ');
+  return at > 0 ? `${[...n][0].toUpperCase()}. ${n.slice(at + 1)}` : n;
+}
+
 function generateJustification() {
-  if (!days || days.length === 0) return '';
+  if (!days.length) return {text: '', shortened: false};
+  const value = id => document.getElementById(id).value.trim().replace(/\s+/g, ' ');
 
-  // Group rows by calendar date — transition days have 2 rows for 1 date,
-  // so we union meal-included flags across them.
-  const dateMap = new Map();
-  for (const day of days) {
-    if (!dateMap.has(day.dateStr)) {
-      dateMap.set(day.dateStr, {
-        date: new Date(day.date),
-        dateStr: day.dateStr,
-        bIn: false, lIn: false, dIn: false,
-        factor: day.factor
-      });
-    }
-    const e = dateMap.get(day.dateStr);
-    if (!day.providedBreakfast && day.breakfast > 0) e.bIn = true;
-    if (!day.providedLunch && day.lunch > 0) e.lIn = true;
-    if (!day.providedDinner && day.dinner > 0) e.dIn = true;
-    if (day.factor > e.factor) e.factor = day.factor;
-  }
+  // A date can have two rows (a travel day between cities). A meal is claimed when either row claims it.
+  const byDate = new Map();
+  days.forEach(d => {
+    const e = byDate.get(d.dateStr) || {breakfast: false, lunch: false, dinner: false};
+    if (!d.providedBreakfast) e.breakfast = true;
+    if (!d.providedLunch) e.lunch = true;
+    if (!d.providedDinner) e.dinner = true;
+    byDate.set(d.dateStr, e);
+  });
+  const dates = [...byDate.keys()].sort();
+  const missed = {};
+  ['breakfast', 'lunch', 'dinner'].forEach(m => { missed[m] = dates.filter(d => !byDate.get(d)[m]); });
+  const claimed = Object.keys(missed).filter(m => missed[m].length < dates.length);
 
-  const dates = Array.from(dateMap.values()).sort((a, b) => a.dateStr.localeCompare(b.dateStr));
-  if (dates.length === 0) return '';
+  const request = value('requestNumber');
+  const head = [/^\d/.test(request) ? `TR ${request}` : request, shortName(value('travelerName'))].filter(Boolean).join(' - ');
 
-  const fmtDate = d => {
-    const yy = String(d.date.getFullYear()).slice(-2);
-    const mm = String(d.date.getMonth() + 1).padStart(2, '0');
-    const dd = String(d.date.getDate()).padStart(2, '0');
-    return `${mm}/${dd}/${yy}`;
-  };
-  const fmtPct = d => `${Math.round(d.factor * 100)}%`;
-  const describeMeals = d => {
-    const meals = [];
-    if (d.bIn) meals.push('breakfast');
-    if (d.lIn) meals.push('lunch');
-    if (d.dIn) meals.push('dinner');
-    if (meals.length === 3) return 'meals and incidentals';
-    if (meals.length === 0) return 'only incidentals';
-    if (meals.length === 1) return `only ${meals[0]} and incidentals`;
-    return `only ${meals[0]}, ${meals[1]}, and incidentals`;
+  const nights = lodgingMode === 'perdiem' ? days.filter(d => d.lodgingNight).length : 0;
+  const items = short => {
+    const list = short && claimed.length === 3 ? ['meals'] : [...claimed];
+    if (nights) list.unshift(`lodging (${plural(nights, 'night', 'nights')})`);
+    const text = joinWords([...list, 'incidentals']) + (claimed.length ? '' : ' only');
+    return text.charAt(0).toUpperCase() + text.slice(1);
   };
 
-  // Single-day trip
-  if (dates.length === 1) {
-    const d = dates[0];
-    return `Per diem ${describeMeals(d)} at ${fmtPct(d)} for ${fmtDate(d)}`;
+  const places = [...new Set(days.map(d => d.place))];
+  const where = short => short && places.length > 2 ? `${places[0]} and ${places.length - 1} other cities` : joinWords(places);
+
+  const long = [...new Set(days.filter(d => d.isExtended).map(d => d.place))];
+  const rates = [plural(dates.length, 'day', 'days')];
+  if (long.length) rates.push(long.length === places.length ? '60% rate' : `60% rate in ${joinWords(long)}`);
+  if (days.some(d => d.isFirstOrLast)) rates.push(dates.length === 1 ? '75% rate' : 'first and last days at 75%');
+
+  // Meals not claimed, with the dates, or in a few words when there is no room for them
+  const notClaimed = short => {
+    const groups = new Map();
+    Object.keys(missed).filter(m => missed[m].length).forEach(m => {
+      const when = missed[m].length === dates.length ? '' : short ? 'some days' : describeDates(missed[m], false);
+      groups.set(when, [...(groups.get(when) || []), m]);
+    });
+    if (!groups.size) return '';
+    return ` Not claimed: ${[...groups].map(([when, meals]) => joinWords(meals) + (when ? ` (${when})` : '')).join('; ')}.`;
+  };
+
+  const purpose = value('tripPurpose').replace(/[\s.,;]+$/, '');
+  const build = (o, why) => {
+    let text = `${head ? head + ' - ' : ''}${items(o.items)} in ${where(o.places)}, ${describeDates(dates)} (${rates.join('; ')})`;
+    if (why) text += /^(to|for|because|as) /i.test(why) ? `, ${why.charAt(0).toLowerCase()}${why.slice(1)}` : `. Purpose: ${why}`;
+    return `${text}.${notClaimed(o.meals)}`;
+  };
+
+  // Drop the least important detail first
+  const steps = [{}, {meals: true}, {meals: true, places: true}, {meals: true, places: true, items: true}];
+  for (const o of steps) {
+    const text = build(o, purpose);
+    if (textLength(text) <= JUST_MAX) return {text, shortened: false};
   }
-
-  const first = dates[0];
-  const last = dates[dates.length - 1];
-  const middle = dates.slice(1, -1);
-
-  const clauses = [];
-  const firstMeals = describeMeals(first);
-  clauses.push(`${firstMeals} at ${fmtPct(first)} for first day, ${fmtDate(first)}`);
-
-  const lastMeals = describeMeals(last);
-  if (lastMeals === firstMeals) {
-    clauses.push(`${fmtPct(last)} for last day, ${fmtDate(last)}`);
-  } else {
-    clauses.push(`${lastMeals} at ${fmtPct(last)} for last day, ${fmtDate(last)}`);
+  // Still too long: shorten the purpose at the end of a word
+  const last = steps[steps.length - 1], words = purpose.split(' ');
+  while (words.pop()) {
+    const why = words.join(' ').replace(/[\s.,;:-]+$/, '').replace(/( (a|an|the|and|of|to|at|on|in|for|with))+$/i, '');
+    const text = build(last, words.length > 1 ? why : '');
+    if (textLength(text) <= JUST_MAX) return {text, shortened: true};
   }
-
-  // Middle: emit one range per distinct factor, plus exceptions for days with deductions
-  if (middle.length > 0) {
-    const factorBuckets = new Map();
-    for (const d of middle) {
-      const pct = fmtPct(d);
-      if (!factorBuckets.has(pct)) factorBuckets.set(pct, []);
-      factorBuckets.get(pct).push(d);
-    }
-
-    for (const [pct, group] of factorBuckets) {
-      const start = group[0];
-      const end = group[group.length - 1];
-      const exceptions = group.filter(d => describeMeals(d) !== 'meals and incidentals');
-
-      if (group.length === 1) {
-        const d = group[0];
-        clauses.push(`${pct} of ${describeMeals(d)} on ${fmtDate(d)}`);
-      } else {
-        let c = `${pct} of meals and incidentals from ${fmtDate(start)} to ${fmtDate(end)}`;
-        if (exceptions.length > 0) {
-          const exClauses = exceptions.map(d => `${describeMeals(d)} on ${fmtDate(d)}`);
-          c += ` except ${exClauses.join(', ')}`;
-        }
-        clauses.push(c);
-      }
-    }
-  }
-
-  return 'Per diem ' + clauses.join(', and ');
+  return {text: [...build(last, '')].slice(0, JUST_MAX).join(''), shortened: true};
 }
 
 function updateJustification() {
-  const text = generateJustification();
-  const ta = document.getElementById('justificationText');
-  const cnt = document.getElementById('justCharCount');
-  const printDiv = document.getElementById('justificationPrintText');
-  if (ta) ta.value = text;
-  if (printDiv) printDiv.textContent = text;
-  if (cnt) {
-    cnt.textContent = text.length;
-    if (text.length > 240) {
-      cnt.style.color = 'var(--cmu-red)';
-      cnt.style.fontWeight = '700';
-    } else {
-      cnt.style.color = '';
-      cnt.style.fontWeight = '';
-    }
-  }
+  const {text, shortened} = generateJustification();
+  document.getElementById('justificationText').value = text;
+  document.getElementById('justificationPrintText').textContent = text;
+  document.getElementById('justCharCount').textContent = textLength(text);
+  if (!text) return;
+  const missing = [['requestNumber', 'travel request number'], ['travelerName', 'traveler name'], ['tripPurpose', 'trip purpose']]
+    .filter(([id]) => !document.getElementById(id).value.trim()).map(m => m[1]);
+  const notes = [];
+  if (missing.length) notes.push(`Add the ${joinWords(missing)} in Trip details. The justification needs ${missing.length === 1 ? 'it' : 'them'}.`);
+  if (shortened) notes.push('The text was cut to fit 240 characters. Shorten the trip purpose in Trip details, then read it again.');
+  showStatus('justNote', notes.join('\n'), 'warning');
 }
 
 function copyJustification() {
@@ -1264,6 +1216,50 @@ function copyJustification() {
   }
   // Drop the selection so the textarea doesn't stay highlighted
   if (window.getSelection) window.getSelection().removeAllRanges();
+}
+
+// ============================================================
+// Printing
+// ============================================================
+// On Google Sites the calculator runs inside a sandboxed frame, where browsers
+// can silently ignore window.print(). When embedded, open a print-ready copy of
+// the current page in a new tab and print from there instead.
+function printReport() {
+  let embedded;
+  try { embedded = window.self !== window.top; } catch (e) { embedded = true; }
+  if (!embedded) { window.print(); return; }
+
+  const w = window.open('', '_blank');
+  if (!w) { window.print(); return; } // new tab blocked: fall back to printing in place
+  w.document.open();
+  w.document.write(buildPrintCopy());
+  w.document.close();
+}
+
+function buildPrintCopy() {
+  // Write what the traveller typed and ticked into the HTML itself, so the copy shows it
+  document.querySelectorAll('input').forEach(el => {
+    if (el.type === 'checkbox') el.toggleAttribute('checked', el.checked);
+    else el.setAttribute('value', el.value);
+  });
+  document.querySelectorAll('select option').forEach(o => o.toggleAttribute('selected', o.selected));
+  document.querySelectorAll('textarea').forEach(t => { t.textContent = t.value; });
+
+  const copy = document.documentElement.cloneNode(true);
+  copy.querySelectorAll('script').forEach(s => s.remove()); // the copy is a static snapshot
+
+  const body = copy.querySelector('body');
+  const note = document.createElement('div');
+  note.className = 'no-print';
+  note.style.cssText = 'background:#e3f2fd;color:#1565c0;padding:10px 16px;font-size:0.9rem;text-align:center;';
+  note.textContent = 'This is a print copy of your calculation. If the print dialog does not open, press Ctrl+P (Windows) or Cmd+P (Mac). Close this tab to return to the calculator.';
+  body.insertBefore(note, body.firstChild);
+
+  const autoPrint = document.createElement('script');
+  autoPrint.textContent = 'window.addEventListener("load", function () { setTimeout(function () { window.print(); }, 300); });';
+  body.appendChild(autoPrint);
+
+  return '<!DOCTYPE html>\n' + copy.outerHTML;
 }
 </script>
 

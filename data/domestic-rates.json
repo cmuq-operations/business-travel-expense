@@ -1,15 +1,15 @@
 {
   "metadata": {
     "source": "U.S. General Services Administration (GSA)",
-    "fiscalYear": "FY2026",
-    "effectiveDate": "2025-10-01",
-    "lastUpdated": "2026-03-27",
-    "downloadUrl": "https://www.gsa.gov/system/files/FY2026_PerDiemMasterRatesFile.xlsx",
+    "fiscalYear": "FY2027",
+    "effectiveDate": "2026-10-01",
+    "lastUpdated": "2026-12-27",
+    "downloadUrl": "https://www.gsa.gov/system/files/FY2027_PerDiemRates_Validated090126.xlsx",
     "standardRate": {
       "mie": 68,
-      "lodging": 110
+      "lodging": 113
     },
-    "notes": "Includes seasonal lodging rates. M&IE does not vary by season for domestic. Cities not listed use the standard CONUS rate."
+    "notes": "Seasonal lodging rates use MM/DD season dates; empty dates mean year-round. Cities not listed use the standard CONUS rate."
   },
   "mieBreakdown": [
     {
@@ -52,222 +52,232 @@
     {
       "state": "AL",
       "city": "Birmingham",
+      "area": "Jefferson",
       "mie": 80,
-      "lodging": 126,
+      "lodging": 135,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "AL",
       "city": "Gulf Shores",
+      "area": "Baldwin",
       "mie": 74,
-      "lodging": 134,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
+      "lodging": 144,
+      "seasonBegin": "10/01",
+      "seasonEnd": "02/28"
     },
     {
       "state": "AL",
       "city": "Gulf Shores",
+      "area": "Baldwin",
       "mie": 74,
-      "lodging": 216,
-      "seasonBegin": "June 1",
-      "seasonEnd": "July 31"
+      "lodging": 177,
+      "seasonBegin": "03/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "AL",
       "city": "Gulf Shores",
+      "area": "Baldwin",
       "mie": 74,
-      "lodging": 163,
-      "seasonBegin": "March 1",
-      "seasonEnd": "May 31"
+      "lodging": 221,
+      "seasonBegin": "06/01",
+      "seasonEnd": "07/31"
     },
     {
       "state": "AL",
       "city": "Gulf Shores",
+      "area": "Baldwin",
       "mie": 74,
-      "lodging": 134,
-      "seasonBegin": "October 1",
-      "seasonEnd": "February 28"
+      "lodging": 144,
+      "seasonBegin": "08/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "AL",
       "city": "Huntsville",
+      "area": "Madison",
       "mie": 74,
-      "lodging": 134,
-      "seasonBegin": "April 1",
-      "seasonEnd": "July 31"
-    },
-    {
-      "state": "AL",
-      "city": "Huntsville",
-      "mie": 74,
-      "lodging": 141,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "AL",
-      "city": "Huntsville",
-      "mie": 74,
-      "lodging": 141,
-      "seasonBegin": "October 1",
-      "seasonEnd": "March 31"
+      "lodging": 146,
+      "seasonBegin": "",
+      "seasonEnd": ""
     },
     {
       "state": "AL",
       "city": "Mobile",
+      "area": "Mobile",
       "mie": 74,
-      "lodging": 114,
+      "lodging": 126,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "AR",
       "city": "Hot Springs",
+      "area": "Garland",
       "mie": 68,
-      "lodging": 114,
+      "lodging": 115,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "AZ",
       "city": "Grand Canyon / Flagstaff",
+      "area": "Coconino / Yavapai less the city of Sedona",
       "mie": 80,
-      "lodging": 144,
-      "seasonBegin": "March 1",
-      "seasonEnd": "September 30"
+      "lodging": 152,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "AZ",
       "city": "Grand Canyon / Flagstaff",
+      "area": "Coconino / Yavapai less the city of Sedona",
       "mie": 80,
-      "lodging": 110,
-      "seasonBegin": "November 1",
-      "seasonEnd": "February 28"
+      "lodging": 113,
+      "seasonBegin": "11/01",
+      "seasonEnd": "02/28"
     },
     {
       "state": "AZ",
       "city": "Grand Canyon / Flagstaff",
+      "area": "Coconino / Yavapai less the city of Sedona",
       "mie": 80,
-      "lodging": 144,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 152,
+      "seasonBegin": "03/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "AZ",
       "city": "Kayenta",
+      "area": "Navajo",
       "mie": 74,
-      "lodging": 145,
+      "lodging": 147,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "AZ",
       "city": "Phoenix / Scottsdale",
+      "area": "Maricopa",
       "mie": 86,
-      "lodging": 161,
-      "seasonBegin": "April 1",
-      "seasonEnd": "May 31"
+      "lodging": 165,
+      "seasonBegin": "10/01",
+      "seasonEnd": "01/31"
     },
     {
       "state": "AZ",
       "city": "Phoenix / Scottsdale",
+      "area": "Maricopa",
       "mie": 86,
-      "lodging": 229,
-      "seasonBegin": "February 1",
-      "seasonEnd": "March 31"
+      "lodging": 232,
+      "seasonBegin": "02/01",
+      "seasonEnd": "03/31"
     },
     {
       "state": "AZ",
       "city": "Phoenix / Scottsdale",
+      "area": "Maricopa",
       "mie": 86,
-      "lodging": 113,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "AZ",
-      "city": "Phoenix / Scottsdale",
-      "mie": 86,
-      "lodging": 160,
-      "seasonBegin": "October 1",
-      "seasonEnd": "January 31"
-    },
-    {
-      "state": "AZ",
-      "city": "Phoenix / Scottsdale",
-      "mie": 86,
-      "lodging": 160,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "AZ",
-      "city": "Sedona",
-      "mie": 92,
-      "lodging": 164,
-      "seasonBegin": "January 1",
-      "seasonEnd": "February 28"
-    },
-    {
-      "state": "AZ",
-      "city": "Sedona",
-      "mie": 92,
-      "lodging": 274,
-      "seasonBegin": "March 1",
-      "seasonEnd": "April 30"
-    },
-    {
-      "state": "AZ",
-      "city": "Sedona",
-      "mie": 92,
-      "lodging": 183,
-      "seasonBegin": "May 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "AZ",
-      "city": "Sedona",
-      "mie": 92,
-      "lodging": 213,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
-    },
-    {
-      "state": "AZ",
-      "city": "Sedona",
-      "mie": 92,
-      "lodging": 213,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "AZ",
-      "city": "Tucson",
-      "mie": 80,
-      "lodging": 123,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "AZ",
-      "city": "Tucson",
-      "mie": 80,
       "lodging": 171,
-      "seasonBegin": "January 1",
-      "seasonEnd": "March 31"
+      "seasonBegin": "04/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "AZ",
+      "city": "Phoenix / Scottsdale",
+      "area": "Maricopa",
+      "mie": 86,
+      "lodging": 122,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "AZ",
+      "city": "Phoenix / Scottsdale",
+      "area": "Maricopa",
+      "mie": 86,
+      "lodging": 165,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "AZ",
+      "city": "Sedona",
+      "area": "City Limits of Sedona",
+      "mie": 92,
+      "lodging": 220,
+      "seasonBegin": "10/01",
+      "seasonEnd": "12/31"
+    },
+    {
+      "state": "AZ",
+      "city": "Sedona",
+      "area": "City Limits of Sedona",
+      "mie": 92,
+      "lodging": 172,
+      "seasonBegin": "01/01",
+      "seasonEnd": "02/28"
+    },
+    {
+      "state": "AZ",
+      "city": "Sedona",
+      "area": "City Limits of Sedona",
+      "mie": 92,
+      "lodging": 282,
+      "seasonBegin": "03/01",
+      "seasonEnd": "04/30"
+    },
+    {
+      "state": "AZ",
+      "city": "Sedona",
+      "area": "City Limits of Sedona",
+      "mie": 92,
+      "lodging": 189,
+      "seasonBegin": "05/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "AZ",
+      "city": "Sedona",
+      "area": "City Limits of Sedona",
+      "mie": 92,
+      "lodging": 220,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "AZ",
       "city": "Tucson",
+      "area": "Pima",
       "mie": 80,
-      "lodging": 123,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
+      "lodging": 154,
+      "seasonBegin": "10/01",
+      "seasonEnd": "12/31"
+    },
+    {
+      "state": "AZ",
+      "city": "Tucson",
+      "area": "Pima",
+      "mie": 80,
+      "lodging": 208,
+      "seasonBegin": "01/01",
+      "seasonEnd": "03/31"
+    },
+    {
+      "state": "AZ",
+      "city": "Tucson",
+      "area": "Pima",
+      "mie": 80,
+      "lodging": 154,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CA",
       "city": "Antioch / Brentwood / Concord",
+      "area": "Contra Costa",
       "mie": 86,
       "lodging": 147,
       "seasonBegin": "",
@@ -276,950 +286,1105 @@
     {
       "state": "CA",
       "city": "Bakersfield / Ridgecrest",
+      "area": "Kern",
       "mie": 74,
-      "lodging": 132,
+      "lodging": 164,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "Barstow / Ontario / Victorville",
+      "area": "San Bernardino",
       "mie": 86,
-      "lodging": 124,
+      "lodging": 129,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "Death Valley",
+      "area": "Inyo / NAWS China Lake",
       "mie": 80,
-      "lodging": 142,
+      "lodging": 154,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "Eureka / Arcata / McKinleyville",
+      "area": "Humboldt",
       "mie": 86,
-      "lodging": 172,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 130,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "CA",
       "city": "Eureka / Arcata / McKinleyville",
+      "area": "Humboldt",
       "mie": 86,
-      "lodging": 125,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 181,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "CA",
       "city": "Eureka / Arcata / McKinleyville",
+      "area": "Humboldt",
       "mie": 86,
-      "lodging": 125,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 130,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CA",
       "city": "Fresno",
+      "area": "Fresno",
       "mie": 86,
-      "lodging": 129,
+      "lodging": 136,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "Los Angeles",
+      "area": "Los Angeles / Orange / Ventura / Edwards AFB less the city of Santa Monica",
       "mie": 86,
-      "lodging": 191,
+      "lodging": 199,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "Mammoth Lakes",
+      "area": "Mono",
       "mie": 86,
-      "lodging": 139,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
+      "lodging": 146,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
     },
     {
       "state": "CA",
       "city": "Mammoth Lakes",
+      "area": "Mono",
       "mie": 86,
-      "lodging": 195,
-      "seasonBegin": "December 1",
-      "seasonEnd": "March 31"
+      "lodging": 208,
+      "seasonBegin": "12/01",
+      "seasonEnd": "03/31"
     },
     {
       "state": "CA",
       "city": "Mammoth Lakes",
+      "area": "Mono",
       "mie": 86,
-      "lodging": 139,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
+      "lodging": 146,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CA",
       "city": "Mill Valley / San Rafael / Novato",
+      "area": "Marin",
       "mie": 92,
-      "lodging": 175,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "CA",
-      "city": "Mill Valley / San Rafael / Novato",
-      "mie": 92,
-      "lodging": 153,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 169,
+      "seasonBegin": "",
+      "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "Monterey",
+      "area": "Monterey",
       "mie": 92,
-      "lodging": 199,
-      "seasonBegin": "February 1",
-      "seasonEnd": "June 30"
+      "lodging": 196,
+      "seasonBegin": "10/01",
+      "seasonEnd": "01/31"
     },
     {
       "state": "CA",
       "city": "Monterey",
+      "area": "Monterey",
       "mie": 92,
-      "lodging": 279,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 209,
+      "seasonBegin": "02/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "CA",
       "city": "Monterey",
+      "area": "Monterey",
       "mie": 92,
-      "lodging": 191,
-      "seasonBegin": "October 1",
-      "seasonEnd": "January 31"
+      "lodging": 293,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "CA",
       "city": "Monterey",
+      "area": "Monterey",
       "mie": 92,
-      "lodging": 191,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 196,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CA",
       "city": "Napa",
+      "area": "Napa",
       "mie": 92,
-      "lodging": 172,
-      "seasonBegin": "December 1",
-      "seasonEnd": "January 31"
+      "lodging": 266,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
     },
     {
       "state": "CA",
       "city": "Napa",
+      "area": "Napa",
       "mie": 92,
-      "lodging": 246,
-      "seasonBegin": "February 1",
-      "seasonEnd": "September 30"
+      "lodging": 194,
+      "seasonBegin": "12/01",
+      "seasonEnd": "03/31"
     },
     {
       "state": "CA",
       "city": "Napa",
+      "area": "Napa",
       "mie": 92,
-      "lodging": 246,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
+      "lodging": 266,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CA",
       "city": "Oakhurst",
+      "area": "Madera",
       "mie": 80,
-      "lodging": 135,
+      "lodging": 137,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "Oakland",
+      "area": "Alameda",
       "mie": 92,
-      "lodging": 145,
+      "lodging": 152,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "Palm Springs",
+      "area": "Riverside",
       "mie": 86,
-      "lodging": 141,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
+      "lodging": 186,
+      "seasonBegin": "10/01",
+      "seasonEnd": "01/31"
     },
     {
       "state": "CA",
       "city": "Palm Springs",
+      "area": "Riverside",
       "mie": 86,
-      "lodging": 186,
-      "seasonBegin": "October 1",
-      "seasonEnd": "April 30"
+      "lodging": 192,
+      "seasonBegin": "02/01",
+      "seasonEnd": "04/30"
+    },
+    {
+      "state": "CA",
+      "city": "Palm Springs",
+      "area": "Riverside",
+      "mie": 86,
+      "lodging": 141,
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CA",
       "city": "Point Arena / Gualala",
+      "area": "Mendocino",
       "mie": 86,
-      "lodging": 129,
+      "lodging": 134,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "Sacramento",
+      "area": "Sacramento",
       "mie": 86,
-      "lodging": 150,
+      "lodging": 156,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "San Diego",
+      "area": "San Diego",
       "mie": 86,
-      "lodging": 199,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
+      "lodging": 208,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "CA",
       "city": "San Diego",
+      "area": "San Diego",
       "mie": 86,
-      "lodging": 237,
-      "seasonBegin": "June 1",
-      "seasonEnd": "July 31"
+      "lodging": 249,
+      "seasonBegin": "06/01",
+      "seasonEnd": "07/31"
     },
     {
       "state": "CA",
       "city": "San Diego",
+      "area": "San Diego",
       "mie": 86,
-      "lodging": 199,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 208,
+      "seasonBegin": "08/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CA",
       "city": "San Francisco",
+      "area": "San Francisco",
       "mie": 92,
-      "lodging": 259,
-      "seasonBegin": "January 1",
-      "seasonEnd": "August 31"
+      "lodging": 279,
+      "seasonBegin": "10/01",
+      "seasonEnd": "12/31"
     },
     {
       "state": "CA",
       "city": "San Francisco",
+      "area": "San Francisco",
       "mie": 92,
-      "lodging": 272,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
+      "lodging": 325,
+      "seasonBegin": "01/01",
+      "seasonEnd": "03/31"
     },
     {
       "state": "CA",
       "city": "San Francisco",
+      "area": "San Francisco",
       "mie": 92,
-      "lodging": 272,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 232,
+      "seasonBegin": "04/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "CA",
+      "city": "San Francisco",
+      "area": "San Francisco",
+      "mie": 92,
+      "lodging": 279,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CA",
       "city": "San Luis Obispo",
+      "area": "San Luis Obispo",
       "mie": 86,
-      "lodging": 163,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
+      "lodging": 170,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "CA",
       "city": "San Luis Obispo",
+      "area": "San Luis Obispo",
       "mie": 86,
-      "lodging": 203,
-      "seasonBegin": "June 1",
-      "seasonEnd": "July 31"
+      "lodging": 213,
+      "seasonBegin": "06/01",
+      "seasonEnd": "07/31"
     },
     {
       "state": "CA",
       "city": "San Luis Obispo",
+      "area": "San Luis Obispo",
       "mie": 86,
-      "lodging": 163,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 170,
+      "seasonBegin": "08/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CA",
       "city": "San Mateo / Foster City / Belmont",
+      "area": "San Mateo",
       "mie": 86,
-      "lodging": 183,
-      "seasonBegin": "",
-      "seasonEnd": ""
+      "lodging": 217,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
+    },
+    {
+      "state": "CA",
+      "city": "San Mateo / Foster City / Belmont",
+      "area": "San Mateo",
+      "mie": 86,
+      "lodging": 194,
+      "seasonBegin": "12/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "CA",
+      "city": "San Mateo / Foster City / Belmont",
+      "area": "San Mateo",
+      "mie": 86,
+      "lodging": 217,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CA",
       "city": "Santa Barbara",
+      "area": "Santa Barbara",
       "mie": 92,
-      "lodging": 262,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 214,
+      "seasonBegin": "10/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "CA",
       "city": "Santa Barbara",
+      "area": "Santa Barbara",
       "mie": 92,
-      "lodging": 205,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
+      "lodging": 277,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "CA",
       "city": "Santa Barbara",
+      "area": "Santa Barbara",
       "mie": 92,
-      "lodging": 205,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 214,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CA",
       "city": "Santa Cruz",
+      "area": "Santa Cruz",
       "mie": 86,
-      "lodging": 176,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 149,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "CA",
       "city": "Santa Cruz",
+      "area": "Santa Cruz",
       "mie": 86,
-      "lodging": 139,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 181,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "CA",
       "city": "Santa Cruz",
+      "area": "Santa Cruz",
       "mie": 86,
-      "lodging": 139,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 149,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CA",
       "city": "Santa Monica",
+      "area": "City limits of Santa Monica",
       "mie": 92,
-      "lodging": 273,
+      "lodging": 283,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "Santa Rosa",
+      "area": "Sonoma",
       "mie": 86,
-      "lodging": 157,
+      "lodging": 163,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "South Lake Tahoe",
+      "area": "El Dorado",
       "mie": 86,
-      "lodging": 143,
-      "seasonBegin": "April 1",
-      "seasonEnd": "May 31"
+      "lodging": 198,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
     },
     {
       "state": "CA",
       "city": "South Lake Tahoe",
+      "area": "El Dorado",
       "mie": 86,
-      "lodging": 247,
-      "seasonBegin": "December 1",
-      "seasonEnd": "March 31"
+      "lodging": 262,
+      "seasonBegin": "12/01",
+      "seasonEnd": "03/31"
     },
     {
       "state": "CA",
       "city": "South Lake Tahoe",
+      "area": "El Dorado",
       "mie": 86,
-      "lodging": 171,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 168,
+      "seasonBegin": "04/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "CA",
       "city": "South Lake Tahoe",
+      "area": "El Dorado",
       "mie": 86,
-      "lodging": 141,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
-    },
-    {
-      "state": "CA",
-      "city": "South Lake Tahoe",
-      "mie": 86,
-      "lodging": 141,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 198,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CA",
       "city": "Stockton",
+      "area": "San Joaquin",
       "mie": 74,
-      "lodging": 132,
+      "lodging": 137,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "Sunnyvale / Palo Alto / San Jose",
+      "area": "Santa Clara",
       "mie": 92,
-      "lodging": 192,
+      "lodging": 218,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "Tahoe City",
+      "area": "Placer",
       "mie": 86,
-      "lodging": 131,
+      "lodging": 132,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "Truckee",
+      "area": "Nevada",
       "mie": 86,
-      "lodging": 169,
-      "seasonBegin": "December 1",
-      "seasonEnd": "February 28"
+      "lodging": 148,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
     },
     {
       "state": "CA",
       "city": "Truckee",
+      "area": "Nevada",
       "mie": 86,
-      "lodging": 173,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 178,
+      "seasonBegin": "12/01",
+      "seasonEnd": "02/28"
     },
     {
       "state": "CA",
       "city": "Truckee",
+      "area": "Nevada",
       "mie": 86,
-      "lodging": 146,
-      "seasonBegin": "March 1",
-      "seasonEnd": "May 31"
+      "lodging": 151,
+      "seasonBegin": "03/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "CA",
       "city": "Truckee",
+      "area": "Nevada",
       "mie": 86,
-      "lodging": 142,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
-    },
-    {
-      "state": "CA",
-      "city": "Truckee",
-      "mie": 86,
-      "lodging": 142,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 174,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CA",
       "city": "Visalia",
+      "area": "Tulare",
       "mie": 80,
-      "lodging": 131,
+      "lodging": 136,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "West Sacramento / Davis",
+      "area": "Yolo",
       "mie": 80,
-      "lodging": 142,
+      "lodging": 148,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CA",
       "city": "Yosemite National Park",
+      "area": "Mariposa",
       "mie": 86,
-      "lodging": 203,
-      "seasonBegin": "January 1",
-      "seasonEnd": "April 30"
+      "lodging": 184,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
     },
     {
       "state": "CA",
       "city": "Yosemite National Park",
+      "area": "Mariposa",
       "mie": 86,
-      "lodging": 181,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
+      "lodging": 212,
+      "seasonBegin": "12/01",
+      "seasonEnd": "04/30"
     },
     {
       "state": "CA",
       "city": "Yosemite National Park",
+      "area": "Mariposa",
       "mie": 86,
-      "lodging": 181,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
+      "lodging": 184,
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CO",
       "city": "Aspen",
+      "area": "Pitkin",
       "mie": 92,
-      "lodging": 207,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
+      "lodging": 173,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
     },
     {
       "state": "CO",
       "city": "Aspen",
+      "area": "Pitkin",
       "mie": 92,
-      "lodging": 407,
-      "seasonBegin": "December 1",
-      "seasonEnd": "March 31"
+      "lodging": 419,
+      "seasonBegin": "12/01",
+      "seasonEnd": "03/31"
     },
     {
       "state": "CO",
       "city": "Aspen",
+      "area": "Pitkin",
       "mie": 92,
-      "lodging": 207,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
+      "lodging": 217,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CO",
       "city": "Boulder / Broomfield",
+      "area": "Boulder / Broomfield",
       "mie": 80,
       "lodging": 173,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "CO",
       "city": "Boulder / Broomfield",
+      "area": "Boulder / Broomfield",
       "mie": 80,
       "lodging": 125,
-      "seasonBegin": "November 1",
-      "seasonEnd": "April 30"
+      "seasonBegin": "11/01",
+      "seasonEnd": "04/30"
     },
     {
       "state": "CO",
       "city": "Boulder / Broomfield",
+      "area": "Boulder / Broomfield",
       "mie": 80,
       "lodging": 173,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CO",
       "city": "Colorado Springs",
+      "area": "El Paso",
       "mie": 86,
-      "lodging": 168,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 128,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "CO",
       "city": "Colorado Springs",
+      "area": "El Paso",
       "mie": 86,
-      "lodging": 123,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 176,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "CO",
       "city": "Colorado Springs",
+      "area": "El Paso",
       "mie": 86,
-      "lodging": 123,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 128,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CO",
       "city": "Cortez",
+      "area": "Montezuma",
       "mie": 74,
-      "lodging": 133,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
+      "lodging": 140,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "CO",
       "city": "Cortez",
+      "area": "Montezuma",
       "mie": 74,
-      "lodging": 110,
-      "seasonBegin": "November 1",
-      "seasonEnd": "April 30"
+      "lodging": 113,
+      "seasonBegin": "11/01",
+      "seasonEnd": "04/30"
     },
     {
       "state": "CO",
       "city": "Cortez",
+      "area": "Montezuma",
       "mie": 74,
-      "lodging": 133,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 140,
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CO",
       "city": "Crested Butte / Gunnison",
+      "area": "Gunnison",
       "mie": 86,
-      "lodging": 154,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "CO",
-      "city": "Denver / Aurora",
-      "mie": 92,
-      "lodging": 215,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "CO",
-      "city": "Denver / Aurora",
-      "mie": 92,
-      "lodging": 165,
-      "seasonBegin": "November 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "CO",
-      "city": "Denver / Aurora",
-      "mie": 92,
-      "lodging": 215,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
-    },
-    {
-      "state": "CO",
-      "city": "Douglas",
-      "mie": 80,
-      "lodging": 142,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "CO",
-      "city": "Douglas",
-      "mie": 80,
-      "lodging": 111,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "CO",
-      "city": "Douglas",
-      "mie": 80,
-      "lodging": 111,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "CO",
-      "city": "Durango",
-      "mie": 80,
-      "lodging": 184,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "CO",
-      "city": "Durango",
-      "mie": 80,
-      "lodging": 121,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "CO",
-      "city": "Fort Collins / Loveland",
-      "mie": 80,
-      "lodging": 140,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "CO",
-      "city": "Fort Collins / Loveland",
-      "mie": 80,
-      "lodging": 110,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "CO",
-      "city": "Fort Collins / Loveland",
-      "mie": 80,
-      "lodging": 110,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "CO",
-      "city": "Grand Lake",
-      "mie": 86,
-      "lodging": 122,
-      "seasonBegin": "April 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "CO",
-      "city": "Grand Lake",
-      "mie": 86,
-      "lodging": 173,
-      "seasonBegin": "December 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "CO",
-      "city": "Grand Lake",
-      "mie": 86,
-      "lodging": 145,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "CO",
-      "city": "Grand Lake",
-      "mie": 86,
-      "lodging": 145,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
-    },
-    {
-      "state": "CO",
-      "city": "Montrose",
-      "mie": 74,
-      "lodging": 185,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "CO",
-      "city": "Montrose",
-      "mie": 74,
-      "lodging": 136,
-      "seasonBegin": "November 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "CO",
-      "city": "Montrose",
-      "mie": 74,
-      "lodging": 185,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
-    },
-    {
-      "state": "CO",
-      "city": "Silverthorne / Breckenridge",
-      "mie": 92,
-      "lodging": 162,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "CO",
-      "city": "Silverthorne / Breckenridge",
-      "mie": 92,
-      "lodging": 282,
-      "seasonBegin": "December 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "CO",
-      "city": "Silverthorne / Breckenridge",
-      "mie": 92,
-      "lodging": 162,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
-    },
-    {
-      "state": "CO",
-      "city": "Steamboat Springs",
-      "mie": 92,
-      "lodging": 123,
-      "seasonBegin": "April 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "CO",
-      "city": "Steamboat Springs",
-      "mie": 92,
-      "lodging": 288,
-      "seasonBegin": "December 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "CO",
-      "city": "Steamboat Springs",
-      "mie": 92,
       "lodging": 179,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "CO",
+      "city": "Crested Butte / Gunnison",
+      "area": "Gunnison",
+      "mie": 86,
+      "lodging": 150,
+      "seasonBegin": "11/01",
+      "seasonEnd": "03/31"
+    },
+    {
+      "state": "CO",
+      "city": "Crested Butte / Gunnison",
+      "area": "Gunnison",
+      "mie": 86,
+      "lodging": 140,
+      "seasonBegin": "04/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "CO",
+      "city": "Crested Butte / Gunnison",
+      "area": "Gunnison",
+      "mie": 86,
+      "lodging": 179,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "CO",
+      "city": "Denver / Aurora",
+      "area": "Denver / Adams / Arapahoe / Jefferson",
+      "mie": 92,
+      "lodging": 227,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "CO",
+      "city": "Denver / Aurora",
+      "area": "Denver / Adams / Arapahoe / Jefferson",
+      "mie": 92,
+      "lodging": 170,
+      "seasonBegin": "11/01",
+      "seasonEnd": "03/31"
+    },
+    {
+      "state": "CO",
+      "city": "Denver / Aurora",
+      "area": "Denver / Adams / Arapahoe / Jefferson",
+      "mie": 92,
+      "lodging": 227,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "CO",
+      "city": "Douglas",
+      "area": "Douglas",
+      "mie": 80,
+      "lodging": 113,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "CO",
+      "city": "Douglas",
+      "area": "Douglas",
+      "mie": 80,
+      "lodging": 139,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "CO",
+      "city": "Douglas",
+      "area": "Douglas",
+      "mie": 80,
+      "lodging": 113,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "CO",
+      "city": "Durango",
+      "area": "La Plata",
+      "mie": 80,
+      "lodging": 122,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "CO",
+      "city": "Durango",
+      "area": "La Plata",
+      "mie": 80,
+      "lodging": 190,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "CO",
+      "city": "Fort Collins / Loveland",
+      "area": "Larimer",
+      "mie": 80,
+      "lodging": 120,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "CO",
+      "city": "Fort Collins / Loveland",
+      "area": "Larimer",
+      "mie": 80,
+      "lodging": 157,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "CO",
+      "city": "Fort Collins / Loveland",
+      "area": "Larimer",
+      "mie": 80,
+      "lodging": 120,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "CO",
+      "city": "Grand Lake",
+      "area": "Grand",
+      "mie": 86,
+      "lodging": 152,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
+    },
+    {
+      "state": "CO",
+      "city": "Grand Lake",
+      "area": "Grand",
+      "mie": 86,
+      "lodging": 182,
+      "seasonBegin": "12/01",
+      "seasonEnd": "03/31"
+    },
+    {
+      "state": "CO",
+      "city": "Grand Lake",
+      "area": "Grand",
+      "mie": 86,
+      "lodging": 128,
+      "seasonBegin": "04/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "CO",
+      "city": "Grand Lake",
+      "area": "Grand",
+      "mie": 86,
+      "lodging": 152,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "CO",
+      "city": "Montrose",
+      "area": "Montrose",
+      "mie": 74,
+      "lodging": 194,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "CO",
+      "city": "Montrose",
+      "area": "Montrose",
+      "mie": 74,
+      "lodging": 143,
+      "seasonBegin": "11/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "CO",
+      "city": "Montrose",
+      "area": "Montrose",
+      "mie": 74,
+      "lodging": 194,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "CO",
+      "city": "Silverthorne / Breckenridge",
+      "area": "Summit",
+      "mie": 92,
+      "lodging": 164,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
+    },
+    {
+      "state": "CO",
+      "city": "Silverthorne / Breckenridge",
+      "area": "Summit",
+      "mie": 92,
+      "lodging": 296,
+      "seasonBegin": "12/01",
+      "seasonEnd": "03/31"
+    },
+    {
+      "state": "CO",
+      "city": "Silverthorne / Breckenridge",
+      "area": "Summit",
+      "mie": 92,
+      "lodging": 164,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CO",
       "city": "Steamboat Springs",
+      "area": "Routt",
       "mie": 92,
-      "lodging": 132,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
+      "lodging": 135,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
+    },
+    {
+      "state": "CO",
+      "city": "Steamboat Springs",
+      "area": "Routt",
+      "mie": 92,
+      "lodging": 299,
+      "seasonBegin": "12/01",
+      "seasonEnd": "03/31"
+    },
+    {
+      "state": "CO",
+      "city": "Steamboat Springs",
+      "area": "Routt",
+      "mie": 92,
+      "lodging": 126,
+      "seasonBegin": "04/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "CO",
+      "city": "Steamboat Springs",
+      "area": "Routt",
+      "mie": 92,
+      "lodging": 188,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CO",
       "city": "Telluride",
+      "area": "San Miguel",
       "mie": 92,
-      "lodging": 184,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
+      "lodging": 186,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
     },
     {
       "state": "CO",
       "city": "Telluride",
+      "area": "San Miguel",
       "mie": 92,
-      "lodging": 350,
-      "seasonBegin": "December 1",
-      "seasonEnd": "March 31"
+      "lodging": 367,
+      "seasonBegin": "12/01",
+      "seasonEnd": "03/31"
     },
     {
       "state": "CO",
       "city": "Telluride",
+      "area": "San Miguel",
       "mie": 92,
-      "lodging": 184,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
+      "lodging": 186,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CO",
       "city": "Vail",
+      "area": "Eagle",
       "mie": 92,
-      "lodging": 201,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
+      "lodging": 205,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
     },
     {
       "state": "CO",
       "city": "Vail",
+      "area": "Eagle",
       "mie": 92,
-      "lodging": 397,
-      "seasonBegin": "December 1",
-      "seasonEnd": "March 31"
+      "lodging": 417,
+      "seasonBegin": "12/01",
+      "seasonEnd": "03/31"
     },
     {
       "state": "CO",
       "city": "Vail",
+      "area": "Eagle",
       "mie": 92,
-      "lodging": 201,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
+      "lodging": 205,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "CT",
       "city": "Bridgeport / Danbury",
+      "area": "Fairfield",
       "mie": 86,
-      "lodging": 146,
+      "lodging": 156,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CT",
       "city": "Hartford",
+      "area": "Hartford",
       "mie": 80,
-      "lodging": 138,
+      "lodging": 146,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CT",
       "city": "New Haven",
+      "area": "New Haven",
       "mie": 80,
-      "lodging": 130,
+      "lodging": 132,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "CT",
       "city": "New London / Groton",
+      "area": "New London",
       "mie": 86,
-      "lodging": 124,
+      "lodging": 149,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "DC",
       "city": "District of Columbia",
+      "area": "Washington DC (also the cities of Alexandria, Falls Church and Fairfax, and the counties of Arlington and Fairfax, in Virginia; and the counties of Montgomery and Prince George's in Maryland)",
       "mie": 92,
-      "lodging": 183,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 287,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "DC",
       "city": "District of Columbia",
+      "area": "Washington DC (also the cities of Alexandria, Falls Church and Fairfax, and the counties of Arlington and Fairfax, in Virginia; and the counties of Montgomery and Prince George's in Maryland)",
       "mie": 92,
-      "lodging": 276,
-      "seasonBegin": "March 1",
-      "seasonEnd": "June 30"
+      "lodging": 203,
+      "seasonBegin": "11/01",
+      "seasonEnd": "02/28"
     },
     {
       "state": "DC",
       "city": "District of Columbia",
+      "area": "Washington DC (also the cities of Alexandria, Falls Church and Fairfax, and the counties of Arlington and Fairfax, in Virginia; and the counties of Montgomery and Prince George's in Maryland)",
       "mie": 92,
-      "lodging": 196,
-      "seasonBegin": "November 1",
-      "seasonEnd": "February 28"
+      "lodging": 295,
+      "seasonBegin": "03/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "DC",
       "city": "District of Columbia",
+      "area": "Washington DC (also the cities of Alexandria, Falls Church and Fairfax, and the counties of Arlington and Fairfax, in Virginia; and the counties of Montgomery and Prince George's in Maryland)",
       "mie": 92,
-      "lodging": 275,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 192,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "DC",
       "city": "District of Columbia",
+      "area": "Washington DC (also the cities of Alexandria, Falls Church and Fairfax, and the counties of Arlington and Fairfax, in Virginia; and the counties of Montgomery and Prince George's in Maryland)",
       "mie": 92,
-      "lodging": 275,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 287,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "DE",
       "city": "Lewes",
+      "area": "Sussex",
       "mie": 74,
-      "lodging": 221,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 126,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "DE",
       "city": "Lewes",
+      "area": "Sussex",
       "mie": 74,
-      "lodging": 124,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 216,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "DE",
       "city": "Lewes",
+      "area": "Sussex",
       "mie": 74,
-      "lodging": 124,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 126,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "DE",
       "city": "Wilmington",
+      "area": "New Castle",
       "mie": 74,
       "lodging": 127,
       "seasonBegin": "",
@@ -1228,1046 +1393,1168 @@
     {
       "state": "FL",
       "city": "Boca Raton / Delray Beach / Jupiter",
+      "area": "Palm Beach / Hendry",
       "mie": 86,
-      "lodging": 244,
-      "seasonBegin": "January 1",
-      "seasonEnd": "April 30"
+      "lodging": 186,
+      "seasonBegin": "10/01",
+      "seasonEnd": "12/31"
     },
     {
       "state": "FL",
       "city": "Boca Raton / Delray Beach / Jupiter",
+      "area": "Palm Beach / Hendry",
       "mie": 86,
-      "lodging": 143,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
+      "lodging": 265,
+      "seasonBegin": "01/01",
+      "seasonEnd": "04/30"
     },
     {
       "state": "FL",
       "city": "Boca Raton / Delray Beach / Jupiter",
+      "area": "Palm Beach / Hendry",
       "mie": 86,
-      "lodging": 171,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
+      "lodging": 157,
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "FL",
       "city": "Bradenton",
-      "mie": 80,
-      "lodging": 145,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Bradenton",
-      "mie": 80,
-      "lodging": 225,
-      "seasonBegin": "February 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "FL",
-      "city": "Bradenton",
-      "mie": 80,
-      "lodging": 151,
-      "seasonBegin": "October 1",
-      "seasonEnd": "January 31"
-    },
-    {
-      "state": "FL",
-      "city": "Cocoa Beach",
-      "mie": 74,
-      "lodging": 166,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Cocoa Beach",
-      "mie": 74,
-      "lodging": 208,
-      "seasonBegin": "February 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "FL",
-      "city": "Cocoa Beach",
-      "mie": 74,
-      "lodging": 166,
-      "seasonBegin": "October 1",
-      "seasonEnd": "January 31"
-    },
-    {
-      "state": "FL",
-      "city": "Daytona Beach",
-      "mie": 80,
-      "lodging": 116,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Daytona Beach",
+      "area": "Manatee",
       "mie": 80,
       "lodging": 157,
-      "seasonBegin": "January 1",
-      "seasonEnd": "April 30"
+      "seasonBegin": "10/01",
+      "seasonEnd": "01/31"
     },
     {
       "state": "FL",
-      "city": "Daytona Beach",
+      "city": "Bradenton",
+      "area": "Manatee",
       "mie": 80,
-      "lodging": 138,
-      "seasonBegin": "May 1",
-      "seasonEnd": "July 31"
+      "lodging": 237,
+      "seasonBegin": "02/01",
+      "seasonEnd": "03/31"
     },
     {
       "state": "FL",
-      "city": "Daytona Beach",
-      "mie": 80,
-      "lodging": 116,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
-    },
-    {
-      "state": "FL",
-      "city": "Fort Lauderdale",
-      "mie": 86,
-      "lodging": 224,
-      "seasonBegin": "January 1",
-      "seasonEnd": "April 30"
-    },
-    {
-      "state": "FL",
-      "city": "Fort Lauderdale",
-      "mie": 86,
-      "lodging": 143,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Fort Lauderdale",
-      "mie": 86,
-      "lodging": 172,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
-    },
-    {
-      "state": "FL",
-      "city": "Fort Myers",
-      "mie": 80,
-      "lodging": 139,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Fort Myers",
-      "mie": 80,
-      "lodging": 216,
-      "seasonBegin": "January 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "FL",
-      "city": "Fort Myers",
-      "mie": 80,
-      "lodging": 139,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
-    },
-    {
-      "state": "FL",
-      "city": "Fort Walton Beach / De Funiak Springs",
-      "mie": 86,
-      "lodging": 164,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Fort Walton Beach / De Funiak Springs",
-      "mie": 86,
-      "lodging": 260,
-      "seasonBegin": "June 1",
-      "seasonEnd": "July 31"
-    },
-    {
-      "state": "FL",
-      "city": "Fort Walton Beach / De Funiak Springs",
-      "mie": 86,
-      "lodging": 184,
-      "seasonBegin": "March 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "FL",
-      "city": "Fort Walton Beach / De Funiak Springs",
-      "mie": 86,
-      "lodging": 110,
-      "seasonBegin": "November 1",
-      "seasonEnd": "February 28"
-    },
-    {
-      "state": "FL",
-      "city": "Fort Walton Beach / De Funiak Springs",
-      "mie": 86,
-      "lodging": 164,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
-    },
-    {
-      "state": "FL",
-      "city": "Gulf Breeze",
-      "mie": 74,
-      "lodging": 124,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Gulf Breeze",
-      "mie": 74,
-      "lodging": 214,
-      "seasonBegin": "June 1",
-      "seasonEnd": "July 31"
-    },
-    {
-      "state": "FL",
-      "city": "Gulf Breeze",
-      "mie": 74,
-      "lodging": 161,
-      "seasonBegin": "March 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "FL",
-      "city": "Gulf Breeze",
-      "mie": 74,
-      "lodging": 124,
-      "seasonBegin": "October 1",
-      "seasonEnd": "February 28"
-    },
-    {
-      "state": "FL",
-      "city": "Key West",
-      "mie": 86,
-      "lodging": 366,
-      "seasonBegin": "December 1",
-      "seasonEnd": "January 31"
-    },
-    {
-      "state": "FL",
-      "city": "Key West",
-      "mie": 86,
-      "lodging": 436,
-      "seasonBegin": "February 1",
-      "seasonEnd": "April 30"
-    },
-    {
-      "state": "FL",
-      "city": "Key West",
-      "mie": 86,
-      "lodging": 258,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Key West",
-      "mie": 86,
-      "lodging": 269,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
-    },
-    {
-      "state": "FL",
-      "city": "Miami",
-      "mie": 92,
-      "lodging": 182,
-      "seasonBegin": "April 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "FL",
-      "city": "Miami",
-      "mie": 92,
-      "lodging": 210,
-      "seasonBegin": "December 1",
-      "seasonEnd": "January 31"
-    },
-    {
-      "state": "FL",
-      "city": "Miami",
-      "mie": 92,
-      "lodging": 232,
-      "seasonBegin": "February 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "FL",
-      "city": "Miami",
-      "mie": 92,
-      "lodging": 145,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Miami",
-      "mie": 92,
-      "lodging": 145,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
-    },
-    {
-      "state": "FL",
-      "city": "Naples",
-      "mie": 80,
-      "lodging": 257,
-      "seasonBegin": "December 1",
-      "seasonEnd": "January 31"
-    },
-    {
-      "state": "FL",
-      "city": "Naples",
-      "mie": 80,
-      "lodging": 314,
-      "seasonBegin": "February 1",
-      "seasonEnd": "April 30"
-    },
-    {
-      "state": "FL",
-      "city": "Naples",
-      "mie": 80,
-      "lodging": 164,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Naples",
-      "mie": 80,
-      "lodging": 164,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
-    },
-    {
-      "state": "FL",
-      "city": "Orlando",
-      "mie": 80,
-      "lodging": 140,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Orlando",
-      "mie": 80,
-      "lodging": 169,
-      "seasonBegin": "January 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "FL",
-      "city": "Orlando",
-      "mie": 80,
-      "lodging": 140,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
-    },
-    {
-      "state": "FL",
-      "city": "Panama City",
-      "mie": 80,
-      "lodging": 110,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Panama City",
-      "mie": 80,
-      "lodging": 194,
-      "seasonBegin": "June 1",
-      "seasonEnd": "July 31"
-    },
-    {
-      "state": "FL",
-      "city": "Panama City",
-      "mie": 80,
-      "lodging": 147,
-      "seasonBegin": "March 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "FL",
-      "city": "Panama City",
-      "mie": 80,
-      "lodging": 110,
-      "seasonBegin": "October 1",
-      "seasonEnd": "February 28"
-    },
-    {
-      "state": "FL",
-      "city": "Pensacola",
-      "mie": 74,
-      "lodging": 120,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Pensacola",
-      "mie": 74,
-      "lodging": 190,
-      "seasonBegin": "June 1",
-      "seasonEnd": "July 31"
-    },
-    {
-      "state": "FL",
-      "city": "Pensacola",
-      "mie": 74,
-      "lodging": 149,
-      "seasonBegin": "March 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "FL",
-      "city": "Pensacola",
-      "mie": 74,
-      "lodging": 120,
-      "seasonBegin": "October 1",
-      "seasonEnd": "February 28"
-    },
-    {
-      "state": "FL",
-      "city": "Punta Gorda",
-      "mie": 74,
-      "lodging": 124,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Punta Gorda",
-      "mie": 74,
-      "lodging": 192,
-      "seasonBegin": "February 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "FL",
-      "city": "Punta Gorda",
-      "mie": 74,
-      "lodging": 124,
-      "seasonBegin": "October 1",
-      "seasonEnd": "January 31"
-    },
-    {
-      "state": "FL",
-      "city": "Sarasota",
-      "mie": 86,
-      "lodging": 205,
-      "seasonBegin": "February 1",
-      "seasonEnd": "April 30"
-    },
-    {
-      "state": "FL",
-      "city": "Sarasota",
-      "mie": 86,
-      "lodging": 131,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Sarasota",
-      "mie": 86,
-      "lodging": 145,
-      "seasonBegin": "October 1",
-      "seasonEnd": "January 31"
-    },
-    {
-      "state": "FL",
-      "city": "Sebring",
-      "mie": 74,
-      "lodging": 126,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Sebring",
-      "mie": 74,
-      "lodging": 219,
-      "seasonBegin": "February 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "FL",
-      "city": "Sebring",
-      "mie": 74,
-      "lodging": 126,
-      "seasonBegin": "October 1",
-      "seasonEnd": "January 31"
-    },
-    {
-      "state": "FL",
-      "city": "St. Augustine",
+      "city": "Bradenton",
+      "area": "Manatee",
       "mie": 80,
       "lodging": 151,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "FL",
-      "city": "St. Augustine",
+      "city": "Cocoa Beach",
+      "area": "Brevard",
+      "mie": 74,
+      "lodging": 166,
+      "seasonBegin": "10/01",
+      "seasonEnd": "01/31"
+    },
+    {
+      "state": "FL",
+      "city": "Cocoa Beach",
+      "area": "Brevard",
+      "mie": 74,
+      "lodging": 212,
+      "seasonBegin": "02/01",
+      "seasonEnd": "03/31"
+    },
+    {
+      "state": "FL",
+      "city": "Cocoa Beach",
+      "area": "Brevard",
+      "mie": 74,
+      "lodging": 166,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "FL",
+      "city": "Daytona Beach",
+      "area": "Volusia",
+      "mie": 80,
+      "lodging": 128,
+      "seasonBegin": "10/01",
+      "seasonEnd": "12/31"
+    },
+    {
+      "state": "FL",
+      "city": "Daytona Beach",
+      "area": "Volusia",
+      "mie": 80,
+      "lodging": 158,
+      "seasonBegin": "01/01",
+      "seasonEnd": "04/30"
+    },
+    {
+      "state": "FL",
+      "city": "Daytona Beach",
+      "area": "Volusia",
+      "mie": 80,
+      "lodging": 138,
+      "seasonBegin": "05/01",
+      "seasonEnd": "07/31"
+    },
+    {
+      "state": "FL",
+      "city": "Daytona Beach",
+      "area": "Volusia",
+      "mie": 80,
+      "lodging": 128,
+      "seasonBegin": "08/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "FL",
+      "city": "Fort Lauderdale",
+      "area": "Broward",
+      "mie": 86,
+      "lodging": 180,
+      "seasonBegin": "10/01",
+      "seasonEnd": "12/31"
+    },
+    {
+      "state": "FL",
+      "city": "Fort Lauderdale",
+      "area": "Broward",
+      "mie": 86,
+      "lodging": 232,
+      "seasonBegin": "01/01",
+      "seasonEnd": "04/30"
+    },
+    {
+      "state": "FL",
+      "city": "Fort Lauderdale",
+      "area": "Broward",
+      "mie": 86,
+      "lodging": 150,
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "FL",
+      "city": "Fort Myers",
+      "area": "Lee",
+      "mie": 80,
+      "lodging": 141,
+      "seasonBegin": "10/01",
+      "seasonEnd": "12/31"
+    },
+    {
+      "state": "FL",
+      "city": "Fort Myers",
+      "area": "Lee",
+      "mie": 80,
+      "lodging": 213,
+      "seasonBegin": "01/01",
+      "seasonEnd": "04/30"
+    },
+    {
+      "state": "FL",
+      "city": "Fort Myers",
+      "area": "Lee",
+      "mie": 80,
+      "lodging": 141,
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "FL",
+      "city": "Fort Walton Beach / De Funiak Springs",
+      "area": "Okaloosa / Walton",
+      "mie": 86,
+      "lodging": 171,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "FL",
+      "city": "Fort Walton Beach / De Funiak Springs",
+      "area": "Okaloosa / Walton",
+      "mie": 86,
+      "lodging": 113,
+      "seasonBegin": "11/01",
+      "seasonEnd": "02/28"
+    },
+    {
+      "state": "FL",
+      "city": "Fort Walton Beach / De Funiak Springs",
+      "area": "Okaloosa / Walton",
+      "mie": 86,
+      "lodging": 190,
+      "seasonBegin": "03/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "FL",
+      "city": "Fort Walton Beach / De Funiak Springs",
+      "area": "Okaloosa / Walton",
+      "mie": 86,
+      "lodging": 274,
+      "seasonBegin": "06/01",
+      "seasonEnd": "07/31"
+    },
+    {
+      "state": "FL",
+      "city": "Fort Walton Beach / De Funiak Springs",
+      "area": "Okaloosa / Walton",
+      "mie": 86,
+      "lodging": 171,
+      "seasonBegin": "08/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "FL",
+      "city": "Gulf Breeze",
+      "area": "Santa Rosa",
+      "mie": 74,
+      "lodging": 131,
+      "seasonBegin": "10/01",
+      "seasonEnd": "02/28"
+    },
+    {
+      "state": "FL",
+      "city": "Gulf Breeze",
+      "area": "Santa Rosa",
+      "mie": 74,
+      "lodging": 164,
+      "seasonBegin": "03/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "FL",
+      "city": "Gulf Breeze",
+      "area": "Santa Rosa",
+      "mie": 74,
+      "lodging": 210,
+      "seasonBegin": "06/01",
+      "seasonEnd": "07/31"
+    },
+    {
+      "state": "FL",
+      "city": "Gulf Breeze",
+      "area": "Santa Rosa",
+      "mie": 74,
+      "lodging": 131,
+      "seasonBegin": "08/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "FL",
+      "city": "Key West",
+      "area": "Monroe",
+      "mie": 86,
+      "lodging": 279,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
+    },
+    {
+      "state": "FL",
+      "city": "Key West",
+      "area": "Monroe",
+      "mie": 86,
+      "lodging": 383,
+      "seasonBegin": "12/01",
+      "seasonEnd": "01/31"
+    },
+    {
+      "state": "FL",
+      "city": "Key West",
+      "area": "Monroe",
+      "mie": 86,
+      "lodging": 452,
+      "seasonBegin": "02/01",
+      "seasonEnd": "04/30"
+    },
+    {
+      "state": "FL",
+      "city": "Key West",
+      "area": "Monroe",
+      "mie": 86,
+      "lodging": 267,
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "FL",
+      "city": "Miami",
+      "area": "Miami-Dade",
+      "mie": 92,
+      "lodging": 151,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
+    },
+    {
+      "state": "FL",
+      "city": "Miami",
+      "area": "Miami-Dade",
+      "mie": 92,
+      "lodging": 219,
+      "seasonBegin": "12/01",
+      "seasonEnd": "01/31"
+    },
+    {
+      "state": "FL",
+      "city": "Miami",
+      "area": "Miami-Dade",
+      "mie": 92,
+      "lodging": 244,
+      "seasonBegin": "02/01",
+      "seasonEnd": "03/31"
+    },
+    {
+      "state": "FL",
+      "city": "Miami",
+      "area": "Miami-Dade",
+      "mie": 92,
+      "lodging": 194,
+      "seasonBegin": "04/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "FL",
+      "city": "Miami",
+      "area": "Miami-Dade",
+      "mie": 92,
+      "lodging": 151,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "FL",
+      "city": "Naples",
+      "area": "Collier",
       "mie": 80,
       "lodging": 170,
-      "seasonBegin": "December 1",
-      "seasonEnd": "March 31"
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
+    },
+    {
+      "state": "FL",
+      "city": "Naples",
+      "area": "Collier",
+      "mie": 80,
+      "lodging": 267,
+      "seasonBegin": "12/01",
+      "seasonEnd": "01/31"
+    },
+    {
+      "state": "FL",
+      "city": "Naples",
+      "area": "Collier",
+      "mie": 80,
+      "lodging": 326,
+      "seasonBegin": "02/01",
+      "seasonEnd": "04/30"
+    },
+    {
+      "state": "FL",
+      "city": "Naples",
+      "area": "Collier",
+      "mie": 80,
+      "lodging": 170,
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "FL",
+      "city": "Orlando",
+      "area": "Orange",
+      "mie": 80,
+      "lodging": 145,
+      "seasonBegin": "10/01",
+      "seasonEnd": "12/31"
+    },
+    {
+      "state": "FL",
+      "city": "Orlando",
+      "area": "Orange",
+      "mie": 80,
+      "lodging": 178,
+      "seasonBegin": "01/01",
+      "seasonEnd": "03/31"
+    },
+    {
+      "state": "FL",
+      "city": "Orlando",
+      "area": "Orange",
+      "mie": 80,
+      "lodging": 145,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "FL",
+      "city": "Panama City",
+      "area": "Bay",
+      "mie": 80,
+      "lodging": 115,
+      "seasonBegin": "10/01",
+      "seasonEnd": "02/28"
+    },
+    {
+      "state": "FL",
+      "city": "Panama City",
+      "area": "Bay",
+      "mie": 80,
+      "lodging": 149,
+      "seasonBegin": "03/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "FL",
+      "city": "Panama City",
+      "area": "Bay",
+      "mie": 80,
+      "lodging": 195,
+      "seasonBegin": "06/01",
+      "seasonEnd": "07/31"
+    },
+    {
+      "state": "FL",
+      "city": "Panama City",
+      "area": "Bay",
+      "mie": 80,
+      "lodging": 115,
+      "seasonBegin": "08/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "FL",
+      "city": "Pensacola",
+      "area": "Escambia",
+      "mie": 74,
+      "lodging": 127,
+      "seasonBegin": "10/01",
+      "seasonEnd": "02/28"
+    },
+    {
+      "state": "FL",
+      "city": "Pensacola",
+      "area": "Escambia",
+      "mie": 74,
+      "lodging": 154,
+      "seasonBegin": "03/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "FL",
+      "city": "Pensacola",
+      "area": "Escambia",
+      "mie": 74,
+      "lodging": 188,
+      "seasonBegin": "06/01",
+      "seasonEnd": "07/31"
+    },
+    {
+      "state": "FL",
+      "city": "Pensacola",
+      "area": "Escambia",
+      "mie": 74,
+      "lodging": 127,
+      "seasonBegin": "08/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "FL",
+      "city": "Punta Gorda",
+      "area": "Charlotte",
+      "mie": 74,
+      "lodging": 127,
+      "seasonBegin": "10/01",
+      "seasonEnd": "01/31"
+    },
+    {
+      "state": "FL",
+      "city": "Punta Gorda",
+      "area": "Charlotte",
+      "mie": 74,
+      "lodging": 202,
+      "seasonBegin": "02/01",
+      "seasonEnd": "03/31"
+    },
+    {
+      "state": "FL",
+      "city": "Punta Gorda",
+      "area": "Charlotte",
+      "mie": 74,
+      "lodging": 127,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "FL",
+      "city": "Sarasota",
+      "area": "Sarasota",
+      "mie": 86,
+      "lodging": 146,
+      "seasonBegin": "10/01",
+      "seasonEnd": "01/31"
+    },
+    {
+      "state": "FL",
+      "city": "Sarasota",
+      "area": "Sarasota",
+      "mie": 86,
+      "lodging": 205,
+      "seasonBegin": "02/01",
+      "seasonEnd": "04/30"
+    },
+    {
+      "state": "FL",
+      "city": "Sarasota",
+      "area": "Sarasota",
+      "mie": 86,
+      "lodging": 131,
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "FL",
+      "city": "Sebring",
+      "area": "Highlands",
+      "mie": 74,
+      "lodging": 148,
+      "seasonBegin": "10/01",
+      "seasonEnd": "01/31"
+    },
+    {
+      "state": "FL",
+      "city": "Sebring",
+      "area": "Highlands",
+      "mie": 74,
+      "lodging": 236,
+      "seasonBegin": "02/01",
+      "seasonEnd": "03/31"
+    },
+    {
+      "state": "FL",
+      "city": "Sebring",
+      "area": "Highlands",
+      "mie": 74,
+      "lodging": 148,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "FL",
       "city": "St. Augustine",
+      "area": "St. Johns",
       "mie": 80,
-      "lodging": 151,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
+      "lodging": 157,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
+    },
+    {
+      "state": "FL",
+      "city": "St. Augustine",
+      "area": "St. Johns",
+      "mie": 80,
+      "lodging": 178,
+      "seasonBegin": "12/01",
+      "seasonEnd": "03/31"
+    },
+    {
+      "state": "FL",
+      "city": "St. Augustine",
+      "area": "St. Johns",
+      "mie": 80,
+      "lodging": 157,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "FL",
       "city": "Stuart",
+      "area": "Martin",
       "mie": 80,
-      "lodging": 129,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
+      "lodging": 154,
+      "seasonBegin": "10/01",
+      "seasonEnd": "01/31"
     },
     {
       "state": "FL",
       "city": "Stuart",
+      "area": "Martin",
       "mie": 80,
-      "lodging": 214,
-      "seasonBegin": "February 1",
-      "seasonEnd": "March 31"
+      "lodging": 238,
+      "seasonBegin": "02/01",
+      "seasonEnd": "03/31"
     },
     {
       "state": "FL",
       "city": "Stuart",
+      "area": "Martin",
       "mie": 80,
-      "lodging": 129,
-      "seasonBegin": "October 1",
-      "seasonEnd": "January 31"
+      "lodging": 154,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "FL",
       "city": "Tallahassee",
+      "area": "Leon",
+      "mie": 80,
+      "lodging": 113,
+      "seasonBegin": "10/01",
+      "seasonEnd": "12/31"
+    },
+    {
+      "state": "FL",
+      "city": "Tallahassee",
+      "area": "Leon",
       "mie": 80,
       "lodging": 138,
-      "seasonBegin": "January 1",
-      "seasonEnd": "April 30"
+      "seasonBegin": "01/01",
+      "seasonEnd": "04/30"
     },
     {
       "state": "FL",
       "city": "Tallahassee",
+      "area": "Leon",
       "mie": 80,
       "lodging": 113,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Tallahassee",
-      "mie": 80,
-      "lodging": 113,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "FL",
       "city": "Tampa / St. Petersburg",
+      "area": "Pinellas / Hillsborough",
       "mie": 80,
-      "lodging": 200,
-      "seasonBegin": "February 1",
-      "seasonEnd": "April 30"
+      "lodging": 155,
+      "seasonBegin": "10/01",
+      "seasonEnd": "01/31"
     },
     {
       "state": "FL",
       "city": "Tampa / St. Petersburg",
+      "area": "Pinellas / Hillsborough",
       "mie": 80,
-      "lodging": 148,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
+      "lodging": 212,
+      "seasonBegin": "02/01",
+      "seasonEnd": "04/30"
     },
     {
       "state": "FL",
       "city": "Tampa / St. Petersburg",
+      "area": "Pinellas / Hillsborough",
       "mie": 80,
-      "lodging": 148,
-      "seasonBegin": "October 1",
-      "seasonEnd": "January 31"
+      "lodging": 155,
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "FL",
       "city": "Vero Beach",
+      "area": "Indian River",
+      "mie": 74,
+      "lodging": 181,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
+    },
+    {
+      "state": "FL",
+      "city": "Vero Beach",
+      "area": "Indian River",
       "mie": 74,
       "lodging": 259,
-      "seasonBegin": "December 1",
-      "seasonEnd": "April 30"
+      "seasonBegin": "12/01",
+      "seasonEnd": "04/30"
     },
     {
       "state": "FL",
       "city": "Vero Beach",
+      "area": "Indian River",
       "mie": 74,
       "lodging": 181,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "FL",
-      "city": "Vero Beach",
-      "mie": 74,
-      "lodging": 181,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "GA",
       "city": "Athens",
+      "area": "Clarke",
       "mie": 74,
-      "lodging": 136,
+      "lodging": 154,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "GA",
       "city": "Atlanta",
+      "area": "Fulton / Dekalb",
       "mie": 86,
-      "lodging": 182,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
+      "lodging": 188,
+      "seasonBegin": "10/01",
+      "seasonEnd": "12/31"
     },
     {
       "state": "GA",
       "city": "Atlanta",
+      "area": "Fulton / Dekalb",
       "mie": 86,
-      "lodging": 197,
-      "seasonBegin": "January 1",
-      "seasonEnd": "March 31"
+      "lodging": 207,
+      "seasonBegin": "01/01",
+      "seasonEnd": "03/31"
     },
     {
       "state": "GA",
       "city": "Atlanta",
+      "area": "Fulton / Dekalb",
       "mie": 86,
-      "lodging": 182,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
+      "lodging": 188,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "GA",
       "city": "Augusta",
+      "area": "Richmond",
       "mie": 74,
-      "lodging": 125,
-      "seasonBegin": "July 1",
-      "seasonEnd": "September 30"
+      "lodging": 131,
+      "seasonBegin": "10/01",
+      "seasonEnd": "04/30"
     },
     {
       "state": "GA",
       "city": "Augusta",
+      "area": "Richmond",
       "mie": 74,
-      "lodging": 110,
-      "seasonBegin": "May 1",
-      "seasonEnd": "June 30"
+      "lodging": 113,
+      "seasonBegin": "05/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "GA",
       "city": "Augusta",
+      "area": "Richmond",
       "mie": 74,
-      "lodging": 125,
-      "seasonBegin": "October 1",
-      "seasonEnd": "April 30"
+      "lodging": 131,
+      "seasonBegin": "07/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "GA",
       "city": "Jekyll Island / Brunswick",
+      "area": "Glynn",
       "mie": 86,
-      "lodging": 172,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
+      "lodging": 176,
+      "seasonBegin": "10/01",
+      "seasonEnd": "02/28"
     },
     {
       "state": "GA",
       "city": "Jekyll Island / Brunswick",
+      "area": "Glynn",
       "mie": 86,
-      "lodging": 223,
-      "seasonBegin": "March 1",
-      "seasonEnd": "July 31"
+      "lodging": 230,
+      "seasonBegin": "03/01",
+      "seasonEnd": "07/31"
     },
     {
       "state": "GA",
       "city": "Jekyll Island / Brunswick",
+      "area": "Glynn",
       "mie": 86,
-      "lodging": 172,
-      "seasonBegin": "October 1",
-      "seasonEnd": "February 28"
+      "lodging": 176,
+      "seasonBegin": "08/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "GA",
       "city": "Marietta",
+      "area": "Cobb",
       "mie": 74,
-      "lodging": 126,
+      "lodging": 131,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "GA",
       "city": "Savannah",
+      "area": "Chatham",
       "mie": 80,
-      "lodging": 176,
-      "seasonBegin": "March 1",
-      "seasonEnd": "April 30"
+      "lodging": 153,
+      "seasonBegin": "10/01",
+      "seasonEnd": "02/28"
     },
     {
       "state": "GA",
       "city": "Savannah",
+      "area": "Chatham",
       "mie": 80,
-      "lodging": 147,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
+      "lodging": 186,
+      "seasonBegin": "03/01",
+      "seasonEnd": "04/30"
     },
     {
       "state": "GA",
       "city": "Savannah",
+      "area": "Chatham",
       "mie": 80,
-      "lodging": 147,
-      "seasonBegin": "October 1",
-      "seasonEnd": "February 28"
+      "lodging": 153,
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "IA",
       "city": "Dallas",
+      "area": "Dallas",
       "mie": 80,
-      "lodging": 115,
+      "lodging": 117,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "IA",
       "city": "Des Moines",
+      "area": "Polk",
       "mie": 80,
-      "lodging": 121,
+      "lodging": 122,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "ID",
       "city": "Boise",
+      "area": "Ada",
       "mie": 86,
-      "lodging": 191,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
+      "lodging": 201,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "ID",
       "city": "Boise",
+      "area": "Ada",
       "mie": 86,
-      "lodging": 167,
-      "seasonBegin": "November 1",
-      "seasonEnd": "May 31"
+      "lodging": 176,
+      "seasonBegin": "11/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "ID",
       "city": "Boise",
+      "area": "Ada",
       "mie": 86,
-      "lodging": 191,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 201,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "ID",
       "city": "Coeur d'Alene",
+      "area": "Kootenai",
       "mie": 74,
-      "lodging": 217,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 148,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "ID",
       "city": "Coeur d'Alene",
+      "area": "Kootenai",
       "mie": 74,
-      "lodging": 142,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 227,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "ID",
       "city": "Coeur d'Alene",
+      "area": "Kootenai",
       "mie": 74,
-      "lodging": 142,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 148,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "ID",
       "city": "Sun Valley / Ketchum",
+      "area": "Blaine / Elmore",
       "mie": 80,
-      "lodging": 181,
-      "seasonBegin": "April 1",
-      "seasonEnd": "May 31"
+      "lodging": 184,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
     },
     {
       "state": "ID",
       "city": "Sun Valley / Ketchum",
+      "area": "Blaine / Elmore",
       "mie": 80,
-      "lodging": 300,
-      "seasonBegin": "December 1",
-      "seasonEnd": "March 31"
+      "lodging": 316,
+      "seasonBegin": "12/01",
+      "seasonEnd": "03/31"
     },
     {
       "state": "ID",
       "city": "Sun Valley / Ketchum",
+      "area": "Blaine / Elmore",
       "mie": 80,
-      "lodging": 295,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
+      "lodging": 183,
+      "seasonBegin": "04/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "ID",
       "city": "Sun Valley / Ketchum",
+      "area": "Blaine / Elmore",
       "mie": 80,
-      "lodging": 191,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
+      "lodging": 293,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "IL",
       "city": "Bolingbrook / Romeoville / Lemont",
+      "area": "Will",
       "mie": 74,
-      "lodging": 114,
+      "lodging": 119,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "IL",
       "city": "Chicago",
+      "area": "Cook / Lake",
       "mie": 92,
-      "lodging": 234,
-      "seasonBegin": "April 1",
-      "seasonEnd": "June 30"
+      "lodging": 232,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
     },
     {
       "state": "IL",
       "city": "Chicago",
+      "area": "Cook / Lake",
       "mie": 92,
-      "lodging": 142,
-      "seasonBegin": "December 1",
-      "seasonEnd": "March 31"
+      "lodging": 148,
+      "seasonBegin": "12/01",
+      "seasonEnd": "03/31"
     },
     {
       "state": "IL",
       "city": "Chicago",
+      "area": "Cook / Lake",
       "mie": 92,
-      "lodging": 202,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 238,
+      "seasonBegin": "04/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "IL",
       "city": "Chicago",
+      "area": "Cook / Lake",
       "mie": 92,
-      "lodging": 223,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
+      "lodging": 213,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "IL",
       "city": "Chicago",
+      "area": "Cook / Lake",
       "mie": 92,
-      "lodging": 223,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 232,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "IL",
       "city": "East St. Louis / O'Fallon / Fairview Heights",
+      "area": "St. Clair",
       "mie": 86,
-      "lodging": 150,
+      "lodging": 156,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "IL",
-      "city": "Oak Brook Terrace",
+      "city": "Oakbrook Terrace",
+      "area": "DuPage",
       "mie": 80,
-      "lodging": 115,
+      "lodging": 123,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "IN",
       "city": "Bloomington",
+      "area": "Monroe",
       "mie": 74,
-      "lodging": 139,
-      "seasonBegin": "May 1",
-      "seasonEnd": "August 31"
+      "lodging": 121,
+      "seasonBegin": "10/01",
+      "seasonEnd": "04/30"
     },
     {
       "state": "IN",
       "city": "Bloomington",
+      "area": "Monroe",
       "mie": 74,
-      "lodging": 110,
-      "seasonBegin": "October 1",
-      "seasonEnd": "April 30"
+      "lodging": 154,
+      "seasonBegin": "05/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "IN",
       "city": "Bloomington",
+      "area": "Monroe",
       "mie": 74,
-      "lodging": 110,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 121,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "IN",
       "city": "Indianapolis / Carmel",
+      "area": "Marion / Hamilton",
       "mie": 80,
-      "lodging": 133,
+      "lodging": 140,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "IN",
       "city": "Lafayette / West Lafayette",
+      "area": "Tippecanoe",
       "mie": 74,
-      "lodging": 143,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "IN",
-      "city": "Lafayette / West Lafayette",
-      "mie": 74,
-      "lodging": 123,
-      "seasonBegin": "October 1",
-      "seasonEnd": "July 31"
+      "lodging": 132,
+      "seasonBegin": "",
+      "seasonEnd": ""
     },
     {
       "state": "KS",
       "city": "Kansas City / Overland Park",
+      "area": "Wyandotte / Johnson / Leavenworth",
       "mie": 80,
-      "lodging": 135,
+      "lodging": 139,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "KY",
       "city": "Boone",
+      "area": "Boone",
       "mie": 68,
-      "lodging": 116,
+      "lodging": 119,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "KY",
       "city": "Kenton",
+      "area": "Kenton",
       "mie": 86,
-      "lodging": 163,
+      "lodging": 170,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "KY",
       "city": "Lexington",
+      "area": "Fayette",
       "mie": 80,
+      "lodging": 125,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "KY",
+      "city": "Louisville",
+      "area": "Jefferson",
+      "mie": 80,
+      "lodging": 180,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "KY",
+      "city": "Louisville",
+      "area": "Jefferson",
+      "mie": 80,
+      "lodging": 132,
+      "seasonBegin": "11/01",
+      "seasonEnd": "01/31"
+    },
+    {
+      "state": "KY",
+      "city": "Louisville",
+      "area": "Jefferson",
+      "mie": 80,
+      "lodging": 185,
+      "seasonBegin": "02/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "KY",
+      "city": "Louisville",
+      "area": "Jefferson",
+      "mie": 80,
+      "lodging": 158,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "KY",
+      "city": "Louisville",
+      "area": "Jefferson",
+      "mie": 80,
+      "lodging": 180,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "LA",
+      "city": "Alexandria / Leesville / Natchitoches",
+      "area": "Allen / Jefferson Davis / Natchitoches / Rapides / Vernon Parishes",
+      "mie": 68,
       "lodging": 118,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
-      "state": "KY",
-      "city": "Louisville",
-      "mie": 80,
-      "lodging": 155,
-      "seasonBegin": "February 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "KY",
-      "city": "Louisville",
-      "mie": 80,
-      "lodging": 134,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "KY",
-      "city": "Louisville",
-      "mie": 80,
-      "lodging": 120,
-      "seasonBegin": "November 1",
-      "seasonEnd": "January 31"
-    },
-    {
-      "state": "KY",
-      "city": "Louisville",
-      "mie": 80,
-      "lodging": 164,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
-    },
-    {
-      "state": "KY",
-      "city": "Louisville",
-      "mie": 80,
-      "lodging": 164,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
       "state": "LA",
-      "city": "Alexandria / Leesville / Natchitoches",
-      "mie": 68,
-      "lodging": 112,
-      "seasonBegin": "",
-      "seasonEnd": ""
+      "city": "New Orleans",
+      "area": "Orleans / Jefferson Parishes",
+      "mie": 80,
+      "lodging": 162,
+      "seasonBegin": "10/01",
+      "seasonEnd": "01/31"
     },
     {
       "state": "LA",
       "city": "New Orleans",
+      "area": "Orleans / Jefferson Parishes",
       "mie": 80,
-      "lodging": 179,
-      "seasonBegin": "February 1",
-      "seasonEnd": "May 31"
+      "lodging": 188,
+      "seasonBegin": "02/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "LA",
       "city": "New Orleans",
+      "area": "Orleans / Jefferson Parishes",
       "mie": 80,
-      "lodging": 133,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 138,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "LA",
       "city": "New Orleans",
+      "area": "Orleans / Jefferson Parishes",
       "mie": 80,
-      "lodging": 157,
-      "seasonBegin": "October 1",
-      "seasonEnd": "January 31"
-    },
-    {
-      "state": "LA",
-      "city": "New Orleans",
-      "mie": 80,
-      "lodging": 157,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 162,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MA",
       "city": "Andover",
+      "area": "Essex",
       "mie": 80,
       "lodging": 137,
       "seasonBegin": "",
@@ -2276,142 +2563,160 @@
     {
       "state": "MA",
       "city": "Boston / Cambridge",
+      "area": "Suffolk, city of Cambridge",
       "mie": 92,
-      "lodging": 291,
-      "seasonBegin": "March 1",
-      "seasonEnd": "August 31"
+      "lodging": 365,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "MA",
       "city": "Boston / Cambridge",
+      "area": "Suffolk, city of Cambridge",
       "mie": 92,
-      "lodging": 209,
-      "seasonBegin": "November 1",
-      "seasonEnd": "February 28"
+      "lodging": 213,
+      "seasonBegin": "11/01",
+      "seasonEnd": "02/28"
     },
     {
       "state": "MA",
       "city": "Boston / Cambridge",
+      "area": "Suffolk, city of Cambridge",
       "mie": 92,
-      "lodging": 349,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 305,
+      "seasonBegin": "03/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "MA",
       "city": "Boston / Cambridge",
+      "area": "Suffolk, city of Cambridge",
       "mie": 92,
-      "lodging": 349,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 365,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MA",
       "city": "Burlington / Woburn",
+      "area": "Middlesex less the city of Cambridge",
       "mie": 86,
-      "lodging": 178,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
+      "lodging": 187,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "MA",
       "city": "Burlington / Woburn",
+      "area": "Middlesex less the city of Cambridge",
       "mie": 86,
-      "lodging": 144,
-      "seasonBegin": "November 1",
-      "seasonEnd": "April 30"
+      "lodging": 152,
+      "seasonBegin": "11/01",
+      "seasonEnd": "04/30"
     },
     {
       "state": "MA",
       "city": "Burlington / Woburn",
+      "area": "Middlesex less the city of Cambridge",
       "mie": 86,
-      "lodging": 178,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 187,
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MA",
       "city": "Falmouth",
+      "area": "City limits of Falmouth",
       "mie": 86,
-      "lodging": 253,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 138,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "MA",
       "city": "Falmouth",
+      "area": "City limits of Falmouth",
       "mie": 86,
-      "lodging": 142,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
+      "lodging": 247,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "MA",
       "city": "Falmouth",
+      "area": "City limits of Falmouth",
       "mie": 86,
-      "lodging": 142,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 138,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MA",
       "city": "Hyannis",
-      "mie": 92,
-      "lodging": 209,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "MA",
-      "city": "Hyannis",
+      "area": "Barnstable less the city of Falmouth",
       "mie": 92,
       "lodging": 131,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
+      "seasonBegin": "10/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "MA",
       "city": "Hyannis",
+      "area": "Barnstable less the city of Falmouth",
+      "mie": 92,
+      "lodging": 220,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "MA",
+      "city": "Hyannis",
+      "area": "Barnstable less the city of Falmouth",
       "mie": 92,
       "lodging": 131,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MA",
       "city": "Martha's Vineyard",
+      "area": "Dukes",
       "mie": 92,
-      "lodging": 462,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
+      "lodging": 199,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "MA",
       "city": "Martha's Vineyard",
+      "area": "Dukes",
       "mie": 92,
-      "lodging": 196,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 473,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MA",
       "city": "Nantucket",
+      "area": "Nantucket",
       "mie": 92,
-      "lodging": 471,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
+      "lodging": 171,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "MA",
       "city": "Nantucket",
+      "area": "Nantucket",
       "mie": 92,
-      "lodging": 175,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 487,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MA",
       "city": "Northampton",
+      "area": "Hampshire",
       "mie": 80,
       "lodging": 157,
       "seasonBegin": "",
@@ -2420,1110 +2725,1285 @@
     {
       "state": "MA",
       "city": "Pittsfield",
+      "area": "Berkshire",
       "mie": 86,
-      "lodging": 178,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 142,
+      "seasonBegin": "10/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "MA",
       "city": "Pittsfield",
+      "area": "Berkshire",
       "mie": 86,
-      "lodging": 136,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
+      "lodging": 188,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "MA",
       "city": "Pittsfield",
+      "area": "Berkshire",
       "mie": 86,
-      "lodging": 136,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 142,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MA",
       "city": "Plymouth / Taunton / New Bedford",
+      "area": "Plymouth / Bristol",
       "mie": 80,
-      "lodging": 126,
+      "lodging": 127,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MA",
       "city": "Quincy",
+      "area": "Norfolk",
       "mie": 80,
-      "lodging": 175,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
+      "lodging": 190,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "MA",
       "city": "Quincy",
+      "area": "Norfolk",
       "mie": 80,
-      "lodging": 139,
-      "seasonBegin": "November 1",
-      "seasonEnd": "April 30"
+      "lodging": 146,
+      "seasonBegin": "11/01",
+      "seasonEnd": "04/30"
     },
     {
       "state": "MA",
       "city": "Quincy",
+      "area": "Norfolk",
       "mie": 80,
-      "lodging": 175,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 190,
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MA",
       "city": "Springfield",
+      "area": "Hampden",
       "mie": 74,
-      "lodging": 128,
+      "lodging": 131,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MA",
       "city": "Worcester",
+      "area": "Worcester",
       "mie": 80,
-      "lodging": 135,
+      "lodging": 140,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MD",
       "city": "Aberdeen / Bel Air / Belcamp",
+      "area": "Harford",
       "mie": 74,
-      "lodging": 113,
+      "lodging": 117,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MD",
       "city": "Annapolis",
+      "area": "Anne Arundel",
       "mie": 80,
-      "lodging": 161,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
+      "lodging": 169,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "MD",
       "city": "Annapolis",
+      "area": "Anne Arundel",
       "mie": 80,
-      "lodging": 125,
-      "seasonBegin": "November 1",
-      "seasonEnd": "April 30"
+      "lodging": 130,
+      "seasonBegin": "11/01",
+      "seasonEnd": "04/30"
     },
     {
       "state": "MD",
       "city": "Annapolis",
+      "area": "Anne Arundel",
       "mie": 80,
-      "lodging": 161,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 169,
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MD",
       "city": "Baltimore City",
+      "area": "Baltimore City",
       "mie": 86,
-      "lodging": 150,
+      "lodging": 166,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MD",
       "city": "Cambridge / St. Michaels",
+      "area": "Dorchester / Talbot",
       "mie": 80,
-      "lodging": 186,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 147,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "MD",
       "city": "Cambridge / St. Michaels",
+      "area": "Dorchester / Talbot",
       "mie": 80,
-      "lodging": 145,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 195,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "MD",
       "city": "Cambridge / St. Michaels",
+      "area": "Dorchester / Talbot",
       "mie": 80,
-      "lodging": 145,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 147,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MD",
       "city": "Centreville",
+      "area": "Queen Anne",
       "mie": 74,
-      "lodging": 154,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
+      "lodging": 164,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "MD",
       "city": "Centreville",
+      "area": "Queen Anne",
       "mie": 74,
-      "lodging": 121,
-      "seasonBegin": "November 1",
-      "seasonEnd": "April 30"
+      "lodging": 127,
+      "seasonBegin": "11/01",
+      "seasonEnd": "04/30"
     },
     {
       "state": "MD",
       "city": "Centreville",
+      "area": "Queen Anne",
       "mie": 74,
-      "lodging": 154,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 164,
+      "seasonBegin": "05/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MD",
       "city": "Columbia",
+      "area": "Howard",
       "mie": 86,
-      "lodging": 113,
+      "lodging": 116,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MD",
       "city": "Ocean City",
+      "area": "Worcester",
       "mie": 80,
-      "lodging": 295,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 115,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "MD",
       "city": "Ocean City",
+      "area": "Worcester",
       "mie": 80,
-      "lodging": 115,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 306,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "MD",
       "city": "Ocean City",
+      "area": "Worcester",
       "mie": 80,
       "lodging": 115,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "ME",
       "city": "Bar Harbor / Rockport",
+      "area": "Hancock / Knox",
       "mie": 92,
-      "lodging": 304,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 276,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "ME",
       "city": "Bar Harbor / Rockport",
+      "area": "Hancock / Knox",
       "mie": 92,
-      "lodging": 209,
-      "seasonBegin": "May 1",
-      "seasonEnd": "June 30"
+      "lodging": 137,
+      "seasonBegin": "11/01",
+      "seasonEnd": "04/30"
     },
     {
       "state": "ME",
       "city": "Bar Harbor / Rockport",
+      "area": "Hancock / Knox",
       "mie": 92,
-      "lodging": 128,
-      "seasonBegin": "November 1",
-      "seasonEnd": "April 30"
+      "lodging": 212,
+      "seasonBegin": "05/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "ME",
       "city": "Bar Harbor / Rockport",
+      "area": "Hancock / Knox",
       "mie": 92,
-      "lodging": 264,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 320,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "ME",
       "city": "Bar Harbor / Rockport",
+      "area": "Hancock / Knox",
       "mie": 92,
-      "lodging": 264,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 276,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "ME",
       "city": "Kennebunk / Kittery / Sanford",
+      "area": "York",
       "mie": 86,
-      "lodging": 201,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 184,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "ME",
       "city": "Kennebunk / Kittery / Sanford",
+      "area": "York",
       "mie": 86,
+      "lodging": 130,
+      "seasonBegin": "11/01",
+      "seasonEnd": "06/30"
+    },
+    {
+      "state": "ME",
+      "city": "Kennebunk / Kittery / Sanford",
+      "area": "York",
+      "mie": 86,
+      "lodging": 229,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "ME",
+      "city": "Kennebunk / Kittery / Sanford",
+      "area": "York",
+      "mie": 86,
+      "lodging": 184,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "ME",
+      "city": "Portland",
+      "area": "Cumberland / Sagadahoc",
+      "mie": 80,
+      "lodging": 216,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "ME",
+      "city": "Portland",
+      "area": "Cumberland / Sagadahoc",
+      "mie": 80,
       "lodging": 119,
-      "seasonBegin": "November 1",
-      "seasonEnd": "June 30"
-    },
-    {
-      "state": "ME",
-      "city": "Kennebunk / Kittery / Sanford",
-      "mie": 86,
-      "lodging": 153,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
-    },
-    {
-      "state": "ME",
-      "city": "Kennebunk / Kittery / Sanford",
-      "mie": 86,
-      "lodging": 153,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "seasonBegin": "11/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "ME",
       "city": "Portland",
+      "area": "Cumberland / Sagadahoc",
       "mie": 80,
-      "lodging": 211,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "ME",
-      "city": "Portland",
-      "mie": 80,
-      "lodging": 114,
-      "seasonBegin": "November 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "ME",
-      "city": "Portland",
-      "mie": 80,
-      "lodging": 199,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
-    },
-    {
-      "state": "ME",
-      "city": "Portland",
-      "mie": 80,
-      "lodging": 199,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 216,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MI",
       "city": "Ann Arbor",
+      "area": "Washtenaw",
       "mie": 80,
-      "lodging": 146,
-      "seasonBegin": "April 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "MI",
-      "city": "Ann Arbor",
-      "mie": 80,
-      "lodging": 125,
-      "seasonBegin": "October 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "MI",
-      "city": "Ann Arbor",
-      "mie": 80,
-      "lodging": 125,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 140,
+      "seasonBegin": "",
+      "seasonEnd": ""
     },
     {
       "state": "MI",
       "city": "Detroit",
+      "area": "Wayne",
       "mie": 74,
-      "lodging": 152,
+      "lodging": 160,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MI",
       "city": "Grand Rapids",
+      "area": "Kent",
       "mie": 80,
-      "lodging": 119,
+      "lodging": 120,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MI",
       "city": "Holland",
+      "area": "Ottawa",
       "mie": 74,
-      "lodging": 157,
-      "seasonBegin": "May 1",
-      "seasonEnd": "August 31"
+      "lodging": 118,
+      "seasonBegin": "10/01",
+      "seasonEnd": "04/30"
     },
     {
       "state": "MI",
       "city": "Holland",
+      "area": "Ottawa",
       "mie": 74,
-      "lodging": 116,
-      "seasonBegin": "October 1",
-      "seasonEnd": "April 30"
+      "lodging": 158,
+      "seasonBegin": "05/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "MI",
       "city": "Holland",
+      "area": "Ottawa",
       "mie": 74,
-      "lodging": 116,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 118,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MI",
       "city": "Mackinac Island",
+      "area": "Mackinac",
       "mie": 86,
-      "lodging": 195,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 142,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "MI",
       "city": "Mackinac Island",
+      "area": "Mackinac",
       "mie": 86,
-      "lodging": 120,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
+      "lodging": 122,
+      "seasonBegin": "11/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "MI",
       "city": "Mackinac Island",
+      "area": "Mackinac",
       "mie": 86,
-      "lodging": 120,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 197,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "MI",
+      "city": "Mackinac Island",
+      "area": "Mackinac",
+      "mie": 86,
+      "lodging": 142,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MI",
       "city": "Midland",
+      "area": "Midland",
       "mie": 74,
+      "lodging": 138,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "MI",
+      "city": "Muskegon",
+      "area": "Muskegon",
+      "mie": 68,
+      "lodging": 113,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "MI",
+      "city": "Muskegon",
+      "area": "Muskegon",
+      "mie": 68,
+      "lodging": 157,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "MI",
+      "city": "Muskegon",
+      "area": "Muskegon",
+      "mie": 68,
+      "lodging": 113,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "MI",
+      "city": "Petoskey",
+      "area": "Emmet",
+      "mie": 86,
+      "lodging": 179,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "MI",
+      "city": "Petoskey",
+      "area": "Emmet",
+      "mie": 86,
+      "lodging": 123,
+      "seasonBegin": "11/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "MI",
+      "city": "Petoskey",
+      "area": "Emmet",
+      "mie": 86,
+      "lodging": 230,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "MI",
+      "city": "Petoskey",
+      "area": "Emmet",
+      "mie": 86,
+      "lodging": 179,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "MI",
+      "city": "Pontiac / Auburn Hills",
+      "area": "Oakland",
+      "mie": 80,
       "lodging": 120,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MI",
-      "city": "Muskegon",
+      "city": "South Haven",
+      "area": "Van Buren",
       "mie": 68,
-      "lodging": 149,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "MI",
-      "city": "Muskegon",
-      "mie": 68,
-      "lodging": 110,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "MI",
-      "city": "Muskegon",
-      "mie": 68,
-      "lodging": 110,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "MI",
-      "city": "Petoskey",
-      "mie": 86,
-      "lodging": 220,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "MI",
-      "city": "Petoskey",
-      "mie": 86,
-      "lodging": 116,
-      "seasonBegin": "November 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "MI",
-      "city": "Petoskey",
-      "mie": 86,
-      "lodging": 171,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
-    },
-    {
-      "state": "MI",
-      "city": "Petoskey",
-      "mie": 86,
-      "lodging": 171,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "MI",
-      "city": "Pontiac / Auburn Hills",
-      "mie": 80,
-      "lodging": 116,
-      "seasonBegin": "",
-      "seasonEnd": ""
+      "lodging": 113,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "MI",
       "city": "South Haven",
+      "area": "Van Buren",
       "mie": 68,
-      "lodging": 142,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 148,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "MI",
       "city": "South Haven",
+      "area": "Van Buren",
       "mie": 68,
-      "lodging": 110,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "MI",
-      "city": "South Haven",
-      "mie": 68,
-      "lodging": 110,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 113,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MI",
       "city": "Traverse City",
+      "area": "Grand Traverse",
+      "mie": 80,
+      "lodging": 158,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "MI",
+      "city": "Traverse City",
+      "area": "Grand Traverse",
+      "mie": 80,
+      "lodging": 134,
+      "seasonBegin": "11/01",
+      "seasonEnd": "06/30"
+    },
+    {
+      "state": "MI",
+      "city": "Traverse City",
+      "area": "Grand Traverse",
       "mie": 80,
       "lodging": 235,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "MI",
       "city": "Traverse City",
+      "area": "Grand Traverse",
       "mie": 80,
-      "lodging": 134,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
-    },
-    {
-      "state": "MI",
-      "city": "Traverse City",
-      "mie": 80,
-      "lodging": 134,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 158,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MN",
       "city": "Duluth",
+      "area": "St. Louis",
       "mie": 86,
       "lodging": 220,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "MN",
       "city": "Duluth",
+      "area": "St. Louis",
       "mie": 86,
       "lodging": 159,
-      "seasonBegin": "November 1",
-      "seasonEnd": "May 31"
+      "seasonBegin": "11/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "MN",
       "city": "Duluth",
+      "area": "St. Louis",
       "mie": 86,
       "lodging": 220,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MN",
       "city": "Minneapolis / St. Paul",
+      "area": "Hennepin / Ramsey",
       "mie": 92,
-      "lodging": 148,
+      "lodging": 153,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MN",
       "city": "Rochester",
+      "area": "Olmsted",
       "mie": 80,
-      "lodging": 127,
+      "lodging": 139,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MO",
       "city": "Kansas City",
+      "area": "Jackson / Clay / Cass / Platte",
       "mie": 80,
-      "lodging": 135,
+      "lodging": 139,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MO",
       "city": "St. Louis",
+      "area": "St. Louis / St. Louis City / St. Charles",
       "mie": 86,
-      "lodging": 150,
+      "lodging": 156,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MS",
       "city": "Oxford",
+      "area": "Lafayette",
       "mie": 68,
-      "lodging": 127,
+      "lodging": 146,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MS",
       "city": "Southaven",
+      "area": "Desoto",
       "mie": 68,
-      "lodging": 126,
+      "lodging": 132,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MS",
       "city": "Starkville",
+      "area": "Oktibbeha",
       "mie": 68,
-      "lodging": 125,
+      "lodging": 133,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MT",
       "city": "Big Sky / West Yellowstone/Gardiner",
+      "area": "Gallatin/Park",
       "mie": 80,
-      "lodging": 310,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
+      "lodging": 169,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "MT",
       "city": "Big Sky / West Yellowstone/Gardiner",
+      "area": "Gallatin/Park",
       "mie": 80,
-      "lodging": 176,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 326,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MT",
       "city": "Helena",
+      "area": "Lewis and Clark",
       "mie": 74,
-      "lodging": 132,
+      "lodging": 140,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "MT",
       "city": "Kalispell/Whitefish",
+      "area": "Flathead",
       "mie": 80,
-      "lodging": 232,
-      "seasonBegin": "July 1",
-      "seasonEnd": "September 30"
+      "lodging": 126,
+      "seasonBegin": "10/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "MT",
       "city": "Kalispell/Whitefish",
+      "area": "Flathead",
       "mie": 80,
-      "lodging": 124,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
+      "lodging": 244,
+      "seasonBegin": "07/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "MT",
       "city": "Missoula",
+      "area": "Missoula",
       "mie": 74,
-      "lodging": 195,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
+      "lodging": 135,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "MT",
       "city": "Missoula",
+      "area": "Missoula",
       "mie": 74,
-      "lodging": 130,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 199,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "NC",
       "city": "Asheville",
+      "area": "Buncombe",
       "mie": 80,
-      "lodging": 120,
-      "seasonBegin": "January 1",
-      "seasonEnd": "September 30"
+      "lodging": 145,
+      "seasonBegin": "10/01",
+      "seasonEnd": "12/31"
     },
     {
       "state": "NC",
       "city": "Asheville",
+      "area": "Buncombe",
       "mie": 80,
-      "lodging": 141,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
+      "lodging": 125,
+      "seasonBegin": "01/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "NC",
       "city": "Atlantic Beach / Morehead City",
+      "area": "Carteret",
+      "mie": 74,
+      "lodging": 141,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "NC",
+      "city": "Atlantic Beach / Morehead City",
+      "area": "Carteret",
+      "mie": 74,
+      "lodging": 123,
+      "seasonBegin": "11/01",
+      "seasonEnd": "04/30"
+    },
+    {
+      "state": "NC",
+      "city": "Atlantic Beach / Morehead City",
+      "area": "Carteret",
       "mie": 74,
       "lodging": 178,
-      "seasonBegin": "May 1",
-      "seasonEnd": "August 31"
+      "seasonBegin": "05/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "NC",
       "city": "Atlantic Beach / Morehead City",
+      "area": "Carteret",
       "mie": 74,
-      "lodging": 123,
-      "seasonBegin": "October 1",
-      "seasonEnd": "April 30"
-    },
-    {
-      "state": "NC",
-      "city": "Atlantic Beach / Morehead City",
-      "mie": 74,
-      "lodging": 123,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 141,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "NC",
       "city": "Chapel Hill",
+      "area": "Orange",
       "mie": 80,
-      "lodging": 140,
+      "lodging": 153,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "NC",
       "city": "Charlotte",
-      "mie": 80,
-      "lodging": 131,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "NC",
-      "city": "Durham",
-      "mie": 74,
-      "lodging": 121,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "NC",
-      "city": "Fayetteville",
-      "mie": 68,
-      "lodging": 124,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "NC",
-      "city": "Greensboro",
-      "mie": 74,
-      "lodging": 123,
-      "seasonBegin": "March 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "NC",
-      "city": "Greensboro",
-      "mie": 74,
-      "lodging": 112,
-      "seasonBegin": "November 1",
-      "seasonEnd": "February 28"
-    },
-    {
-      "state": "NC",
-      "city": "Greensboro",
-      "mie": 74,
-      "lodging": 123,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
-    },
-    {
-      "state": "NC",
-      "city": "Kill Devil Hills",
-      "mie": 74,
-      "lodging": 190,
-      "seasonBegin": "April 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "NC",
-      "city": "Kill Devil Hills",
-      "mie": 74,
-      "lodging": 254,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "NC",
-      "city": "Kill Devil Hills",
-      "mie": 74,
-      "lodging": 133,
-      "seasonBegin": "October 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "NC",
-      "city": "Kill Devil Hills",
-      "mie": 74,
-      "lodging": 133,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "NC",
-      "city": "Raleigh",
-      "mie": 74,
-      "lodging": 131,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "NC",
-      "city": "Wilmington",
-      "mie": 74,
-      "lodging": 147,
-      "seasonBegin": "March 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "NC",
-      "city": "Wilmington",
-      "mie": 74,
-      "lodging": 110,
-      "seasonBegin": "November 1",
-      "seasonEnd": "February 28"
-    },
-    {
-      "state": "NC",
-      "city": "Wilmington",
-      "mie": 74,
-      "lodging": 147,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
-    },
-    {
-      "state": "NE",
-      "city": "Omaha",
-      "mie": 80,
-      "lodging": 122,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "NH",
-      "city": "Concord",
-      "mie": 74,
-      "lodging": 124,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "NH",
-      "city": "Conway",
-      "mie": 80,
-      "lodging": 161,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "NH",
-      "city": "Conway",
-      "mie": 80,
-      "lodging": 118,
-      "seasonBegin": "March 1",
-      "seasonEnd": "June 30"
-    },
-    {
-      "state": "NH",
-      "city": "Conway",
-      "mie": 80,
-      "lodging": 144,
-      "seasonBegin": "October 1",
-      "seasonEnd": "February 28"
-    },
-    {
-      "state": "NH",
-      "city": "Conway",
-      "mie": 80,
-      "lodging": 144,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "NH",
-      "city": "Durham",
-      "mie": 74,
-      "lodging": 152,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "NH",
-      "city": "Durham",
-      "mie": 74,
-      "lodging": 125,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
-    },
-    {
-      "state": "NH",
-      "city": "Durham",
-      "mie": 74,
-      "lodging": 125,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "NH",
-      "city": "Laconia",
-      "mie": 74,
-      "lodging": 182,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "NH",
-      "city": "Laconia",
-      "mie": 74,
-      "lodging": 140,
-      "seasonBegin": "November 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "NH",
-      "city": "Laconia",
-      "mie": 74,
-      "lodging": 182,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
-    },
-    {
-      "state": "NH",
-      "city": "Lebanon / Lincoln / West Lebanon",
-      "mie": 74,
-      "lodging": 177,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "NH",
-      "city": "Lebanon / Lincoln / West Lebanon",
-      "mie": 74,
-      "lodging": 142,
-      "seasonBegin": "November 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "NH",
-      "city": "Lebanon / Lincoln / West Lebanon",
-      "mie": 74,
-      "lodging": 177,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
-    },
-    {
-      "state": "NH",
-      "city": "Manchester",
-      "mie": 74,
-      "lodging": 130,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "NH",
-      "city": "Portsmouth",
-      "mie": 74,
-      "lodging": 192,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "NH",
-      "city": "Portsmouth",
-      "mie": 74,
-      "lodging": 129,
-      "seasonBegin": "November 1",
-      "seasonEnd": "June 30"
-    },
-    {
-      "state": "NH",
-      "city": "Portsmouth",
-      "mie": 74,
-      "lodging": 171,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
-    },
-    {
-      "state": "NH",
-      "city": "Portsmouth",
-      "mie": 74,
-      "lodging": 171,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "NJ",
-      "city": "Cherry Hill / Moorestown",
-      "mie": 80,
-      "lodging": 112,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "NJ",
-      "city": "Eatontown / Freehold",
-      "mie": 86,
-      "lodging": 146,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "NJ",
-      "city": "Edison / Piscataway",
-      "mie": 80,
-      "lodging": 122,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "NJ",
-      "city": "Flemington",
-      "mie": 80,
-      "lodging": 124,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "NJ",
-      "city": "Newark",
-      "mie": 86,
-      "lodging": 156,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "NJ",
-      "city": "Parsippany",
+      "area": "Mecklenburg",
       "mie": 80,
       "lodging": 143,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
+      "state": "NC",
+      "city": "Durham",
+      "area": "Durham",
+      "mie": 74,
+      "lodging": 124,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "NC",
+      "city": "Fayetteville",
+      "area": "Cumberland",
+      "mie": 68,
+      "lodging": 129,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "NC",
+      "city": "Greensboro",
+      "area": "Guilford",
+      "mie": 74,
+      "lodging": 130,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "NC",
+      "city": "Greensboro",
+      "area": "Guilford",
+      "mie": 74,
+      "lodging": 116,
+      "seasonBegin": "11/01",
+      "seasonEnd": "03/31"
+    },
+    {
+      "state": "NC",
+      "city": "Greensboro",
+      "area": "Guilford",
+      "mie": 74,
+      "lodging": 130,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "NC",
+      "city": "Kill Devil Hills",
+      "area": "Dare",
+      "mie": 74,
+      "lodging": 166,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "NC",
+      "city": "Kill Devil Hills",
+      "area": "Dare",
+      "mie": 74,
+      "lodging": 120,
+      "seasonBegin": "11/01",
+      "seasonEnd": "03/31"
+    },
+    {
+      "state": "NC",
+      "city": "Kill Devil Hills",
+      "area": "Dare",
+      "mie": 74,
+      "lodging": 190,
+      "seasonBegin": "04/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "NC",
+      "city": "Kill Devil Hills",
+      "area": "Dare",
+      "mie": 74,
+      "lodging": 267,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "NC",
+      "city": "Kill Devil Hills",
+      "area": "Dare",
+      "mie": 74,
+      "lodging": 166,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "NC",
+      "city": "Raleigh",
+      "area": "Wake",
+      "mie": 74,
+      "lodging": 142,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "NC",
+      "city": "Wilmington",
+      "area": "New Hanover",
+      "mie": 74,
+      "lodging": 144,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "NC",
+      "city": "Wilmington",
+      "area": "New Hanover",
+      "mie": 74,
+      "lodging": 113,
+      "seasonBegin": "11/01",
+      "seasonEnd": "02/28"
+    },
+    {
+      "state": "NC",
+      "city": "Wilmington",
+      "area": "New Hanover",
+      "mie": 74,
+      "lodging": 145,
+      "seasonBegin": "03/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "NC",
+      "city": "Wilmington",
+      "area": "New Hanover",
+      "mie": 74,
+      "lodging": 170,
+      "seasonBegin": "06/01",
+      "seasonEnd": "07/31"
+    },
+    {
+      "state": "NC",
+      "city": "Wilmington",
+      "area": "New Hanover",
+      "mie": 74,
+      "lodging": 144,
+      "seasonBegin": "08/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "NE",
+      "city": "Omaha",
+      "area": "Douglas",
+      "mie": 80,
+      "lodging": 128,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "NH",
+      "city": "Concord",
+      "area": "Merrimack",
+      "mie": 74,
+      "lodging": 127,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "NH",
+      "city": "Conway",
+      "area": "Carroll",
+      "mie": 80,
+      "lodging": 168,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "NH",
+      "city": "Conway",
+      "area": "Carroll",
+      "mie": 80,
+      "lodging": 131,
+      "seasonBegin": "11/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "NH",
+      "city": "Conway",
+      "area": "Carroll",
+      "mie": 80,
+      "lodging": 168,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "NH",
+      "city": "Durham",
+      "area": "Strafford",
+      "mie": 74,
+      "lodging": 127,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "NH",
+      "city": "Durham",
+      "area": "Strafford",
+      "mie": 74,
+      "lodging": 156,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "NH",
+      "city": "Durham",
+      "area": "Strafford",
+      "mie": 74,
+      "lodging": 127,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "NH",
+      "city": "Laconia",
+      "area": "Belknap",
+      "mie": 74,
+      "lodging": 191,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "NH",
+      "city": "Laconia",
+      "area": "Belknap",
+      "mie": 74,
+      "lodging": 145,
+      "seasonBegin": "11/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "NH",
+      "city": "Laconia",
+      "area": "Belknap",
+      "mie": 74,
+      "lodging": 191,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "NH",
+      "city": "Lebanon / Lincoln / West Lebanon",
+      "area": "Grafton",
+      "mie": 74,
+      "lodging": 186,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "NH",
+      "city": "Lebanon / Lincoln / West Lebanon",
+      "area": "Grafton",
+      "mie": 74,
+      "lodging": 150,
+      "seasonBegin": "11/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "NH",
+      "city": "Lebanon / Lincoln / West Lebanon",
+      "area": "Grafton",
+      "mie": 74,
+      "lodging": 186,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "NH",
+      "city": "Manchester",
+      "area": "Hillsborough",
+      "mie": 74,
+      "lodging": 136,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "NH",
+      "city": "Portsmouth",
+      "area": "Rockingham",
+      "mie": 74,
+      "lodging": 186,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "NH",
+      "city": "Portsmouth",
+      "area": "Rockingham",
+      "mie": 74,
+      "lodging": 129,
+      "seasonBegin": "11/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "NH",
+      "city": "Portsmouth",
+      "area": "Rockingham",
+      "mie": 74,
+      "lodging": 186,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "NJ",
+      "city": "Cherry Hill / Moorestown",
+      "area": "Camden / Burlington",
+      "mie": 80,
+      "lodging": 115,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "NJ",
+      "city": "Eatontown / Freehold",
+      "area": "Monmouth",
+      "mie": 86,
+      "lodging": 148,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "NJ",
+      "city": "Edison / Piscataway",
+      "area": "Middlesex",
+      "mie": 80,
+      "lodging": 123,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "NJ",
+      "city": "Flemington",
+      "area": "Hunterdon",
+      "mie": 80,
+      "lodging": 128,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "NJ",
+      "city": "Newark",
+      "area": "Essex / Bergen / Hudson / Passaic",
+      "mie": 86,
+      "lodging": 175,
+      "seasonBegin": "10/01",
+      "seasonEnd": "12/31"
+    },
+    {
+      "state": "NJ",
+      "city": "Newark",
+      "area": "Essex / Bergen / Hudson / Passaic",
+      "mie": 86,
+      "lodging": 164,
+      "seasonBegin": "01/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "NJ",
+      "city": "Newark",
+      "area": "Essex / Bergen / Hudson / Passaic",
+      "mie": 86,
+      "lodging": 175,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "NJ",
+      "city": "Parsippany",
+      "area": "Morris",
+      "mie": 80,
+      "lodging": 148,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
       "state": "NJ",
       "city": "Princeton / Trenton",
+      "area": "Mercer",
       "mie": 86,
-      "lodging": 138,
+      "lodging": 151,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "NJ",
       "city": "Somerset",
+      "area": "Somerset",
       "mie": 80,
-      "lodging": 138,
+      "lodging": 147,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "NJ",
       "city": "Springfield / Cranford / New Providence",
+      "area": "Union",
       "mie": 80,
-      "lodging": 139,
+      "lodging": 141,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "NJ",
       "city": "Toms River",
+      "area": "Ocean",
       "mie": 74,
-      "lodging": 213,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 169,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "NJ",
       "city": "Toms River",
+      "area": "Ocean",
       "mie": 74,
-      "lodging": 166,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
+      "lodging": 217,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "NJ",
       "city": "Toms River",
+      "area": "Ocean",
       "mie": 74,
-      "lodging": 166,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 169,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "NM",
       "city": "Albuquerque",
+      "area": "Bernalillo",
       "mie": 80,
-      "lodging": 144,
-      "seasonBegin": "",
-      "seasonEnd": ""
+      "lodging": 208,
+      "seasonBegin": "10/01",
+      "seasonEnd": "03/31"
+    },
+    {
+      "state": "NM",
+      "city": "Albuquerque",
+      "area": "Bernalillo",
+      "mie": 80,
+      "lodging": 154,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "NM",
       "city": "Carlsbad",
+      "area": "Eddy",
       "mie": 74,
-      "lodging": 155,
+      "lodging": 164,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "NM",
       "city": "Santa Fe",
+      "area": "Santa Fe",
       "mie": 80,
-      "lodging": 122,
-      "seasonBegin": "January 1",
-      "seasonEnd": "February 28"
+      "lodging": 175,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "NM",
       "city": "Santa Fe",
+      "area": "Santa Fe",
       "mie": 80,
-      "lodging": 167,
-      "seasonBegin": "March 1",
-      "seasonEnd": "September 30"
+      "lodging": 148,
+      "seasonBegin": "11/01",
+      "seasonEnd": "12/31"
     },
     {
       "state": "NM",
       "city": "Santa Fe",
+      "area": "Santa Fe",
       "mie": 80,
-      "lodging": 142,
-      "seasonBegin": "November 1",
-      "seasonEnd": "December 31"
+      "lodging": 129,
+      "seasonBegin": "01/01",
+      "seasonEnd": "02/28"
     },
     {
       "state": "NM",
       "city": "Santa Fe",
+      "area": "Santa Fe",
       "mie": 80,
-      "lodging": 167,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 175,
+      "seasonBegin": "03/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "NM",
       "city": "Taos",
+      "area": "Taos",
       "mie": 74,
       "lodging": 128,
       "seasonBegin": "",
@@ -3532,750 +4012,826 @@
     {
       "state": "NV",
       "city": "Incline Village / Reno / Sparks",
+      "area": "Washoe",
       "mie": 80,
-      "lodging": 184,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 156,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "NV",
       "city": "Incline Village / Reno / Sparks",
+      "area": "Washoe",
       "mie": 80,
-      "lodging": 138,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
+      "lodging": 183,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "NV",
       "city": "Incline Village / Reno / Sparks",
+      "area": "Washoe",
       "mie": 80,
-      "lodging": 138,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 156,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "NV",
       "city": "Las Vegas",
+      "area": "Clark",
       "mie": 86,
-      "lodging": 126,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
+      "lodging": 147,
+      "seasonBegin": "10/01",
+      "seasonEnd": "12/31"
     },
     {
       "state": "NV",
       "city": "Las Vegas",
+      "area": "Clark",
       "mie": 86,
-      "lodging": 159,
-      "seasonBegin": "January 1",
-      "seasonEnd": "March 31"
+      "lodging": 173,
+      "seasonBegin": "01/01",
+      "seasonEnd": "03/31"
     },
     {
       "state": "NV",
       "city": "Las Vegas",
+      "area": "Clark",
       "mie": 86,
-      "lodging": 126,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
+      "lodging": 120,
+      "seasonBegin": "04/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "NV",
+      "city": "Las Vegas",
+      "area": "Clark",
+      "mie": 86,
+      "lodging": 147,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "NY",
       "city": "Albany",
+      "area": "Albany",
       "mie": 86,
-      "lodging": 117,
+      "lodging": 133,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "NY",
       "city": "Binghamton",
+      "area": "Broome",
       "mie": 74,
-      "lodging": 117,
+      "lodging": 127,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "NY",
       "city": "Buffalo",
+      "area": "Erie",
       "mie": 80,
-      "lodging": 139,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "NY",
-      "city": "Buffalo",
-      "mie": 80,
-      "lodging": 126,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
-    },
-    {
-      "state": "NY",
-      "city": "Buffalo",
-      "mie": 80,
-      "lodging": 126,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 144,
+      "seasonBegin": "",
+      "seasonEnd": ""
     },
     {
       "state": "NY",
       "city": "Floral Park / Garden City / Great Neck",
+      "area": "Nassau",
       "mie": 86,
-      "lodging": 164,
+      "lodging": 172,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "NY",
       "city": "Glens Falls",
+      "area": "Warren",
       "mie": 86,
-      "lodging": 186,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 121,
+      "seasonBegin": "10/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "NY",
       "city": "Glens Falls",
+      "area": "Warren",
       "mie": 86,
-      "lodging": 117,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
+      "lodging": 195,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "NY",
       "city": "Glens Falls",
+      "area": "Warren",
       "mie": 86,
-      "lodging": 117,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 121,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "NY",
       "city": "Ithaca",
+      "area": "Tompkins",
       "mie": 80,
-      "lodging": 144,
+      "lodging": 145,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "NY",
       "city": "Kingston",
+      "area": "Ulster",
       "mie": 86,
-      "lodging": 139,
+      "lodging": 141,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "NY",
       "city": "Lake Placid",
+      "area": "Essex",
       "mie": 86,
-      "lodging": 238,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 170,
+      "seasonBegin": "10/01",
+      "seasonEnd": "02/28"
     },
     {
       "state": "NY",
       "city": "Lake Placid",
+      "area": "Essex",
       "mie": 86,
-      "lodging": 144,
-      "seasonBegin": "March 1",
-      "seasonEnd": "June 30"
+      "lodging": 145,
+      "seasonBegin": "03/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "NY",
       "city": "Lake Placid",
+      "area": "Essex",
       "mie": 86,
-      "lodging": 165,
-      "seasonBegin": "October 1",
-      "seasonEnd": "February 28"
+      "lodging": 225,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "NY",
       "city": "Lake Placid",
+      "area": "Essex",
       "mie": 86,
-      "lodging": 165,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 170,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "NY",
       "city": "New York City",
+      "area": "Bronx / Kings / New York / Queens / Richmond",
       "mie": 92,
-      "lodging": 179,
-      "seasonBegin": "January 1",
-      "seasonEnd": "February 28"
+      "lodging": 358,
+      "seasonBegin": "10/01",
+      "seasonEnd": "12/31"
     },
     {
       "state": "NY",
       "city": "New York City",
+      "area": "Bronx / Kings / New York / Queens / Richmond",
       "mie": 92,
-      "lodging": 237,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 189,
+      "seasonBegin": "01/01",
+      "seasonEnd": "02/28"
     },
     {
       "state": "NY",
       "city": "New York City",
+      "area": "Bronx / Kings / New York / Queens / Richmond",
       "mie": 92,
-      "lodging": 281,
-      "seasonBegin": "March 1",
-      "seasonEnd": "June 30"
+      "lodging": 296,
+      "seasonBegin": "03/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "NY",
       "city": "New York City",
+      "area": "Bronx / Kings / New York / Queens / Richmond",
       "mie": 92,
-      "lodging": 342,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
+      "lodging": 250,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "NY",
       "city": "New York City",
+      "area": "Bronx / Kings / New York / Queens / Richmond",
       "mie": 92,
-      "lodging": 342,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 358,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "NY",
       "city": "Niagara Falls",
+      "area": "Niagara",
       "mie": 80,
-      "lodging": 142,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 113,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "NY",
       "city": "Niagara Falls",
+      "area": "Niagara",
       "mie": 80,
-      "lodging": 110,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 148,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "NY",
       "city": "Niagara Falls",
+      "area": "Niagara",
       "mie": 80,
-      "lodging": 110,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 113,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "NY",
       "city": "Nyack / Palisades",
+      "area": "Rockland",
       "mie": 80,
-      "lodging": 129,
+      "lodging": 134,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "NY",
       "city": "Poughkeepsie",
+      "area": "Dutchess",
       "mie": 80,
-      "lodging": 115,
+      "lodging": 124,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "NY",
       "city": "Riverhead / Ronkonkoma / Melville",
+      "area": "Suffolk",
       "mie": 86,
-      "lodging": 155,
+      "lodging": 163,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "NY",
       "city": "Rochester",
-      "mie": 80,
-      "lodging": 132,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "NY",
-      "city": "Saratoga Springs / Schenectady",
-      "mie": 80,
-      "lodging": 214,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "NY",
-      "city": "Saratoga Springs / Schenectady",
-      "mie": 80,
-      "lodging": 126,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
-    },
-    {
-      "state": "NY",
-      "city": "Saratoga Springs / Schenectady",
-      "mie": 80,
-      "lodging": 126,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "NY",
-      "city": "Syracuse / Oswego",
-      "mie": 80,
-      "lodging": 122,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "NY",
-      "city": "Tarrytown / White Plains / New Rochelle",
-      "mie": 92,
-      "lodging": 161,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "NY",
-      "city": "Troy",
-      "mie": 80,
-      "lodging": 121,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "NY",
-      "city": "West Point",
-      "mie": 80,
-      "lodging": 123,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "OH",
-      "city": "Cincinnati",
-      "mie": 86,
-      "lodging": 163,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "OH",
-      "city": "Cleveland",
-      "mie": 80,
-      "lodging": 159,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "OH",
-      "city": "Columbus",
-      "mie": 80,
-      "lodging": 131,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "OH",
-      "city": "Dayton / Fairborn",
-      "mie": 74,
-      "lodging": 115,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "OH",
-      "city": "Hamilton",
-      "mie": 74,
-      "lodging": 124,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "OH",
-      "city": "Sandusky",
-      "mie": 68,
-      "lodging": 144,
-      "seasonBegin": "December 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "OH",
-      "city": "Sandusky",
-      "mie": 68,
-      "lodging": 116,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
-    },
-    {
-      "state": "OH",
-      "city": "Sandusky",
-      "mie": 68,
-      "lodging": 116,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "OK",
-      "city": "Oklahoma City",
-      "mie": 80,
-      "lodging": 116,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "OR",
-      "city": "Beaverton",
-      "mie": 80,
-      "lodging": 132,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "OR",
-      "city": "Bend",
-      "mie": 86,
-      "lodging": 192,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "OR",
-      "city": "Bend",
-      "mie": 86,
-      "lodging": 125,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "OR",
-      "city": "Bend",
-      "mie": 86,
-      "lodging": 125,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "OR",
-      "city": "Clackamas",
+      "area": "Monroe",
       "mie": 80,
       "lodging": 136,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
-      "state": "OR",
-      "city": "Eugene / Florence",
+      "state": "NY",
+      "city": "Saratoga Springs / Schenectady",
+      "area": "Saratoga / Schenectady",
       "mie": 80,
-      "lodging": 162,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
+      "lodging": 137,
+      "seasonBegin": "10/01",
+      "seasonEnd": "06/30"
     },
     {
-      "state": "OR",
-      "city": "Eugene / Florence",
+      "state": "NY",
+      "city": "Saratoga Springs / Schenectady",
+      "area": "Saratoga / Schenectady",
       "mie": 80,
-      "lodging": 192,
-      "seasonBegin": "June 1",
-      "seasonEnd": "July 31"
+      "lodging": 219,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
     },
     {
-      "state": "OR",
-      "city": "Eugene / Florence",
+      "state": "NY",
+      "city": "Saratoga Springs / Schenectady",
+      "area": "Saratoga / Schenectady",
       "mie": 80,
-      "lodging": 132,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 137,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
-      "state": "OR",
-      "city": "Lincoln City",
+      "state": "NY",
+      "city": "Syracuse / Oswego",
+      "area": "Onondaga / Oswego",
+      "mie": 80,
+      "lodging": 136,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "NY",
+      "city": "Tarrytown / White Plains / New Rochelle",
+      "area": "Westchester",
       "mie": 92,
+      "lodging": 168,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "NY",
+      "city": "Troy",
+      "area": "Rensselaer",
+      "mie": 80,
+      "lodging": 129,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "NY",
+      "city": "West Point",
+      "area": "Orange",
+      "mie": 80,
+      "lodging": 129,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "OH",
+      "city": "Cincinnati",
+      "area": "Hamilton / Clermont",
+      "mie": 86,
+      "lodging": 170,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "OH",
+      "city": "Cleveland",
+      "area": "Cuyahoga",
+      "mie": 80,
       "lodging": 167,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "OR",
-      "city": "Lincoln City",
-      "mie": 92,
-      "lodging": 120,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
-    },
-    {
-      "state": "OR",
-      "city": "Lincoln City",
-      "mie": 92,
-      "lodging": 120,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "OR",
-      "city": "Portland",
-      "mie": 86,
-      "lodging": 155,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
-      "state": "OR",
-      "city": "Seaside",
-      "mie": 86,
-      "lodging": 236,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "OR",
-      "city": "Seaside",
-      "mie": 86,
-      "lodging": 141,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
-    },
-    {
-      "state": "OR",
-      "city": "Seaside",
-      "mie": 86,
-      "lodging": 141,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "PA",
-      "city": "Allentown / Easton / Bethlehem",
-      "mie": 74,
-      "lodging": 115,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "PA",
-      "city": "Bucks",
-      "mie": 80,
-      "lodging": 119,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "PA",
-      "city": "Chester / Radnor / Essington",
-      "mie": 80,
-      "lodging": 127,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "PA",
-      "city": "Gettysburg",
-      "mie": 68,
-      "lodging": 122,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "PA",
-      "city": "Gettysburg",
-      "mie": 68,
-      "lodging": 110,
-      "seasonBegin": "November 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "PA",
-      "city": "Gettysburg",
-      "mie": 68,
-      "lodging": 122,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
-    },
-    {
-      "state": "PA",
-      "city": "Harrisburg",
-      "mie": 74,
-      "lodging": 124,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "PA",
-      "city": "Hershey",
-      "mie": 80,
-      "lodging": 196,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "PA",
-      "city": "Hershey",
-      "mie": 80,
-      "lodging": 145,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "PA",
-      "city": "Hershey",
-      "mie": 80,
-      "lodging": 145,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "PA",
-      "city": "Lancaster",
-      "mie": 74,
-      "lodging": 123,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "PA",
-      "city": "Malvern / Frazer / Berwyn",
-      "mie": 80,
-      "lodging": 118,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "PA",
-      "city": "Montgomery",
-      "mie": 80,
-      "lodging": 126,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "PA",
-      "city": "Philadelphia",
-      "mie": 92,
-      "lodging": 187,
-      "seasonBegin": "April 1",
-      "seasonEnd": "August 31"
-    },
-    {
-      "state": "PA",
-      "city": "Philadelphia",
-      "mie": 92,
-      "lodging": 156,
-      "seasonBegin": "December 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "PA",
-      "city": "Philadelphia",
-      "mie": 92,
-      "lodging": 218,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
-    },
-    {
-      "state": "PA",
-      "city": "Philadelphia",
-      "mie": 92,
-      "lodging": 218,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "PA",
-      "city": "Pittsburgh",
+      "state": "OH",
+      "city": "Columbus",
+      "area": "Franklin",
       "mie": 80,
       "lodging": 138,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
+      "state": "OH",
+      "city": "Dayton / Fairborn",
+      "area": "Greene / Montgomery",
+      "mie": 74,
+      "lodging": 120,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "OH",
+      "city": "Hamilton",
+      "area": "Butler / Warren",
+      "mie": 74,
+      "lodging": 131,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "OH",
+      "city": "Sandusky",
+      "area": "Erie",
+      "mie": 68,
+      "lodging": 120,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
+    },
+    {
+      "state": "OH",
+      "city": "Sandusky",
+      "area": "Erie",
+      "mie": 68,
+      "lodging": 127,
+      "seasonBegin": "12/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "OH",
+      "city": "Sandusky",
+      "area": "Erie",
+      "mie": 68,
+      "lodging": 174,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "OH",
+      "city": "Sandusky",
+      "area": "Erie",
+      "mie": 68,
+      "lodging": 120,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "OK",
+      "city": "Oklahoma City",
+      "area": "Oklahoma",
+      "mie": 80,
+      "lodging": 121,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "OR",
+      "city": "Beaverton",
+      "area": "Washington",
+      "mie": 80,
+      "lodging": 138,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "OR",
+      "city": "Bend",
+      "area": "Deschutes",
+      "mie": 86,
+      "lodging": 154,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "OR",
+      "city": "Bend",
+      "area": "Deschutes",
+      "mie": 86,
+      "lodging": 123,
+      "seasonBegin": "11/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "OR",
+      "city": "Bend",
+      "area": "Deschutes",
+      "mie": 86,
+      "lodging": 195,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "OR",
+      "city": "Bend",
+      "area": "Deschutes",
+      "mie": 86,
+      "lodging": 154,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "OR",
+      "city": "Clackamas",
+      "area": "Clackamas",
+      "mie": 80,
+      "lodging": 137,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "OR",
+      "city": "Eugene / Florence",
+      "area": "Lane",
+      "mie": 80,
+      "lodging": 146,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "OR",
+      "city": "Eugene / Florence",
+      "area": "Lane",
+      "mie": 80,
+      "lodging": 202,
+      "seasonBegin": "06/01",
+      "seasonEnd": "07/31"
+    },
+    {
+      "state": "OR",
+      "city": "Eugene / Florence",
+      "area": "Lane",
+      "mie": 80,
+      "lodging": 146,
+      "seasonBegin": "08/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "OR",
+      "city": "Lincoln City",
+      "area": "Lincoln",
+      "mie": 92,
+      "lodging": 127,
+      "seasonBegin": "10/01",
+      "seasonEnd": "06/30"
+    },
+    {
+      "state": "OR",
+      "city": "Lincoln City",
+      "area": "Lincoln",
+      "mie": 92,
+      "lodging": 178,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "OR",
+      "city": "Lincoln City",
+      "area": "Lincoln",
+      "mie": 92,
+      "lodging": 127,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "OR",
+      "city": "Portland",
+      "area": "Multnomah",
+      "mie": 86,
+      "lodging": 161,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "OR",
+      "city": "Seaside",
+      "area": "Clatsop",
+      "mie": 86,
+      "lodging": 145,
+      "seasonBegin": "10/01",
+      "seasonEnd": "06/30"
+    },
+    {
+      "state": "OR",
+      "city": "Seaside",
+      "area": "Clatsop",
+      "mie": 86,
+      "lodging": 237,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "OR",
+      "city": "Seaside",
+      "area": "Clatsop",
+      "mie": 86,
+      "lodging": 145,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "PA",
+      "city": "Bucks",
+      "area": "Bucks",
+      "mie": 80,
+      "lodging": 121,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "PA",
+      "city": "Chester / Radnor / Essington",
+      "area": "Delaware",
+      "mie": 80,
+      "lodging": 129,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "PA",
+      "city": "Gettysburg",
+      "area": "Adams",
+      "mie": 68,
+      "lodging": 120,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "PA",
+      "city": "Harrisburg",
+      "area": "Dauphin County excluding Hershey",
+      "mie": 74,
+      "lodging": 129,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "PA",
+      "city": "Hershey",
+      "area": "Hershey",
+      "mie": 80,
+      "lodging": 151,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "PA",
+      "city": "Hershey",
+      "area": "Hershey",
+      "mie": 80,
+      "lodging": 207,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "PA",
+      "city": "Hershey",
+      "area": "Hershey",
+      "mie": 80,
+      "lodging": 151,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "PA",
+      "city": "Lancaster",
+      "area": "Lancaster",
+      "mie": 74,
+      "lodging": 125,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "PA",
+      "city": "Malvern / Frazer / Berwyn",
+      "area": "Chester",
+      "mie": 80,
+      "lodging": 132,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "PA",
+      "city": "Montgomery",
+      "area": "Montgomery",
+      "mie": 80,
+      "lodging": 129,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "PA",
+      "city": "Philadelphia",
+      "area": "Philadelphia",
+      "mie": 92,
+      "lodging": 227,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
+    },
+    {
+      "state": "PA",
+      "city": "Philadelphia",
+      "area": "Philadelphia",
+      "mie": 92,
+      "lodging": 185,
+      "seasonBegin": "12/01",
+      "seasonEnd": "06/30"
+    },
+    {
+      "state": "PA",
+      "city": "Philadelphia",
+      "area": "Philadelphia",
+      "mie": 92,
+      "lodging": 174,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "PA",
+      "city": "Philadelphia",
+      "area": "Philadelphia",
+      "mie": 92,
+      "lodging": 227,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
+    },
+    {
+      "state": "PA",
+      "city": "Pittsburgh",
+      "area": "Allegheny",
+      "mie": 80,
+      "lodging": 144,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
       "state": "PA",
       "city": "Reading",
+      "area": "Berks",
       "mie": 74,
-      "lodging": 117,
+      "lodging": 122,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "PA",
       "city": "State College",
+      "area": "Centre",
       "mie": 74,
-      "lodging": 124,
+      "lodging": 132,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "RI",
       "city": "Jamestown / Middletown / Newport",
+      "area": "Newport",
       "mie": 80,
-      "lodging": 268,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 236,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "RI",
       "city": "Jamestown / Middletown / Newport",
+      "area": "Newport",
       "mie": 80,
-      "lodging": 141,
-      "seasonBegin": "November 1",
-      "seasonEnd": "May 31"
+      "lodging": 150,
+      "seasonBegin": "11/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "RI",
       "city": "Jamestown / Middletown / Newport",
+      "area": "Newport",
       "mie": 80,
-      "lodging": 218,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 274,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "RI",
       "city": "Jamestown / Middletown / Newport",
+      "area": "Newport",
       "mie": 80,
-      "lodging": 218,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 236,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "RI",
       "city": "Providence / Bristol",
+      "area": "Providence / Bristol",
       "mie": 80,
-      "lodging": 154,
+      "lodging": 161,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "SC",
       "city": "Charleston",
+      "area": "Charleston / Berkeley / Dorchester",
       "mie": 92,
       "lodging": 244,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "SC",
       "city": "Charleston",
-      "mie": 92,
-      "lodging": 288,
-      "seasonBegin": "March 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "SC",
-      "city": "Charleston",
+      "area": "Charleston / Berkeley / Dorchester",
       "mie": 92,
       "lodging": 218,
-      "seasonBegin": "November 1",
-      "seasonEnd": "February 28"
+      "seasonBegin": "11/01",
+      "seasonEnd": "02/28"
     },
     {
       "state": "SC",
       "city": "Charleston",
+      "area": "Charleston / Berkeley / Dorchester",
+      "mie": 92,
+      "lodging": 288,
+      "seasonBegin": "03/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "SC",
+      "city": "Charleston",
+      "area": "Charleston / Berkeley / Dorchester",
       "mie": 92,
       "lodging": 244,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "SC",
       "city": "Columbia",
+      "area": "Richland / Lexington",
       "mie": 74,
       "lodging": 115,
       "seasonBegin": "",
@@ -4284,166 +4840,178 @@
     {
       "state": "SC",
       "city": "Hilton Head",
+      "area": "Beaufort",
       "mie": 80,
-      "lodging": 215,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 171,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "SC",
       "city": "Hilton Head",
+      "area": "Beaufort",
       "mie": 80,
-      "lodging": 193,
-      "seasonBegin": "March 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "SC",
-      "city": "Hilton Head",
-      "mie": 80,
-      "lodging": 118,
-      "seasonBegin": "November 1",
-      "seasonEnd": "February 28"
-    },
-    {
-      "state": "SC",
-      "city": "Hilton Head",
-      "mie": 80,
-      "lodging": 163,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
-    },
-    {
-      "state": "SC",
-      "city": "Hilton Head",
-      "mie": 80,
-      "lodging": 163,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "SC",
-      "city": "Myrtle Beach",
-      "mie": 74,
       "lodging": 132,
-      "seasonBegin": "April 1",
-      "seasonEnd": "May 31"
+      "seasonBegin": "11/01",
+      "seasonEnd": "03/31"
+    },
+    {
+      "state": "SC",
+      "city": "Hilton Head",
+      "area": "Beaufort",
+      "mie": 80,
+      "lodging": 207,
+      "seasonBegin": "04/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "SC",
+      "city": "Hilton Head",
+      "area": "Beaufort",
+      "mie": 80,
+      "lodging": 226,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "SC",
+      "city": "Hilton Head",
+      "area": "Beaufort",
+      "mie": 80,
+      "lodging": 171,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "SC",
       "city": "Myrtle Beach",
+      "area": "Horry",
       "mie": 74,
-      "lodging": 182,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 135,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "SC",
       "city": "Myrtle Beach",
+      "area": "Horry",
       "mie": 74,
-      "lodging": 110,
-      "seasonBegin": "October 1",
-      "seasonEnd": "March 31"
+      "lodging": 113,
+      "seasonBegin": "11/01",
+      "seasonEnd": "02/28"
     },
     {
       "state": "SC",
       "city": "Myrtle Beach",
+      "area": "Horry",
       "mie": 74,
-      "lodging": 110,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 147,
+      "seasonBegin": "03/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "SC",
+      "city": "Myrtle Beach",
+      "area": "Horry",
+      "mie": 74,
+      "lodging": 202,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
+    },
+    {
+      "state": "SC",
+      "city": "Myrtle Beach",
+      "area": "Horry",
+      "mie": 74,
+      "lodging": 135,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "SD",
       "city": "Deadwood / Spearfish",
+      "area": "Lawrence",
       "mie": 80,
-      "lodging": 140,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
+      "lodging": 113,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "SD",
       "city": "Deadwood / Spearfish",
+      "area": "Lawrence",
       "mie": 80,
-      "lodging": 110,
-      "seasonBegin": "November 1",
-      "seasonEnd": "April 30"
-    },
-    {
-      "state": "SD",
-      "city": "Deadwood / Spearfish",
-      "mie": 80,
-      "lodging": 140,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 168,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "SD",
       "city": "Hot Springs",
+      "area": "Fall River / Custer",
+      "mie": 74,
+      "lodging": 113,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "SD",
+      "city": "Hot Springs",
+      "area": "Fall River / Custer",
       "mie": 74,
       "lodging": 161,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "SD",
-      "city": "Hot Springs",
-      "mie": 74,
-      "lodging": 110,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "SD",
       "city": "Rapid City",
+      "area": "Pennington",
       "mie": 74,
-      "lodging": 158,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 113,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "SD",
       "city": "Rapid City",
+      "area": "Pennington",
       "mie": 74,
-      "lodging": 110,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 173,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "SD",
       "city": "Rapid City",
+      "area": "Pennington",
       "mie": 74,
-      "lodging": 110,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 113,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "TN",
       "city": "Brentwood / Franklin",
+      "area": "Williamson",
       "mie": 86,
-      "lodging": 130,
+      "lodging": 135,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "TN",
       "city": "Chattanooga",
+      "area": "Hamilton",
       "mie": 74,
-      "lodging": 117,
+      "lodging": 120,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "TN",
       "city": "Knoxville",
-      "mie": 74,
-      "lodging": 119,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "TN",
-      "city": "Memphis",
+      "area": "Knox",
       "mie": 74,
       "lodging": 129,
       "seasonBegin": "",
@@ -4451,287 +5019,269 @@
     },
     {
       "state": "TN",
-      "city": "Nashville",
-      "mie": 86,
-      "lodging": 217,
-      "seasonBegin": "November 1",
-      "seasonEnd": "August 31"
+      "city": "Memphis",
+      "area": "Shelby",
+      "mie": 74,
+      "lodging": 135,
+      "seasonBegin": "",
+      "seasonEnd": ""
     },
     {
       "state": "TN",
       "city": "Nashville",
+      "area": "Davidson",
       "mie": 86,
-      "lodging": 248,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
-    },
-    {
-      "state": "TN",
-      "city": "Nashville",
-      "mie": 86,
-      "lodging": 248,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 230,
+      "seasonBegin": "",
+      "seasonEnd": ""
     },
     {
       "state": "TX",
       "city": "Arlington / Fort Worth / Grapevine",
+      "area": "Tarrant County / City of Grapevine",
       "mie": 80,
-      "lodging": 181,
+      "lodging": 192,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "TX",
       "city": "Austin",
+      "area": "Travis",
       "mie": 80,
-      "lodging": 173,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "TX",
-      "city": "Austin",
-      "mie": 80,
-      "lodging": 187,
-      "seasonBegin": "January 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "TX",
-      "city": "Austin",
-      "mie": 80,
-      "lodging": 173,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
+      "lodging": 184,
+      "seasonBegin": "",
+      "seasonEnd": ""
     },
     {
       "state": "TX",
       "city": "Big Spring",
+      "area": "Howard",
       "mie": 68,
-      "lodging": 114,
+      "lodging": 133,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "TX",
       "city": "Dallas",
+      "area": "Dallas",
       "mie": 80,
-      "lodging": 170,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "TX",
-      "city": "Dallas",
-      "mie": 80,
-      "lodging": 191,
-      "seasonBegin": "January 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "TX",
-      "city": "Dallas",
-      "mie": 80,
-      "lodging": 170,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
+      "lodging": 184,
+      "seasonBegin": "",
+      "seasonEnd": ""
     },
     {
       "state": "TX",
       "city": "Galveston",
+      "area": "Galveston",
       "mie": 74,
-      "lodging": 111,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
+      "lodging": 116,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "TX",
       "city": "Galveston",
+      "area": "Galveston",
       "mie": 74,
-      "lodging": 146,
-      "seasonBegin": "June 1",
-      "seasonEnd": "July 31"
+      "lodging": 154,
+      "seasonBegin": "06/01",
+      "seasonEnd": "07/31"
     },
     {
       "state": "TX",
       "city": "Galveston",
+      "area": "Galveston",
       "mie": 74,
-      "lodging": 111,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 116,
+      "seasonBegin": "08/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "TX",
       "city": "Houston",
+      "area": "Montgomery / Fort Bend / Harris",
       "mie": 80,
-      "lodging": 128,
+      "lodging": 133,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "TX",
       "city": "Midland / Odessa",
+      "area": "Midland / Andrews / Ector / Martin",
       "mie": 74,
-      "lodging": 132,
-      "seasonBegin": "February 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "TX",
-      "city": "Midland / Odessa",
-      "mie": 74,
-      "lodging": 118,
-      "seasonBegin": "November 1",
-      "seasonEnd": "January 31"
-    },
-    {
-      "state": "TX",
-      "city": "Midland / Odessa",
-      "mie": 74,
-      "lodging": 132,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 136,
+      "seasonBegin": "",
+      "seasonEnd": ""
     },
     {
       "state": "TX",
       "city": "Pecos",
+      "area": "Reeves",
       "mie": 74,
-      "lodging": 121,
+      "lodging": 125,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "TX",
       "city": "Plano",
+      "area": "Collin",
       "mie": 80,
-      "lodging": 123,
+      "lodging": 133,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "TX",
       "city": "San Antonio",
+      "area": "Bexar",
       "mie": 74,
-      "lodging": 137,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "TX",
-      "city": "San Antonio",
-      "mie": 74,
-      "lodging": 161,
-      "seasonBegin": "February 1",
-      "seasonEnd": "March 31"
-    },
-    {
-      "state": "TX",
-      "city": "San Antonio",
-      "mie": 74,
-      "lodging": 137,
-      "seasonBegin": "October 1",
-      "seasonEnd": "January 31"
+      "lodging": 149,
+      "seasonBegin": "",
+      "seasonEnd": ""
     },
     {
       "state": "TX",
       "city": "South Padre Island",
+      "area": "Cameron",
       "mie": 74,
-      "lodging": 118,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
+      "lodging": 123,
+      "seasonBegin": "10/01",
+      "seasonEnd": "02/28"
     },
     {
       "state": "TX",
       "city": "South Padre Island",
+      "area": "Cameron",
       "mie": 74,
       "lodging": 140,
-      "seasonBegin": "March 1",
-      "seasonEnd": "July 31"
+      "seasonBegin": "03/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "TX",
       "city": "South Padre Island",
+      "area": "Cameron",
       "mie": 74,
-      "lodging": 118,
-      "seasonBegin": "October 1",
-      "seasonEnd": "February 28"
+      "lodging": 160,
+      "seasonBegin": "06/01",
+      "seasonEnd": "07/31"
+    },
+    {
+      "state": "TX",
+      "city": "South Padre Island",
+      "area": "Cameron",
+      "mie": 74,
+      "lodging": 123,
+      "seasonBegin": "08/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "UT",
       "city": "Moab",
+      "area": "Grand",
       "mie": 86,
-      "lodging": 166,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 223,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "UT",
       "city": "Moab",
+      "area": "Grand",
+      "mie": 86,
+      "lodging": 113,
+      "seasonBegin": "11/01",
+      "seasonEnd": "02/28"
+    },
+    {
+      "state": "UT",
+      "city": "Moab",
+      "area": "Grand",
       "mie": 86,
       "lodging": 212,
-      "seasonBegin": "March 1",
-      "seasonEnd": "June 30"
+      "seasonBegin": "03/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "UT",
       "city": "Moab",
+      "area": "Grand",
       "mie": 86,
-      "lodging": 110,
-      "seasonBegin": "November 1",
-      "seasonEnd": "February 28"
+      "lodging": 165,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "UT",
       "city": "Moab",
+      "area": "Grand",
       "mie": 86,
-      "lodging": 221,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
-    },
-    {
-      "state": "UT",
-      "city": "Moab",
-      "mie": 86,
-      "lodging": 221,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 223,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "UT",
       "city": "Park City",
+      "area": "Summit",
       "mie": 92,
-      "lodging": 221,
-      "seasonBegin": "April 1",
-      "seasonEnd": "September 30"
+      "lodging": 227,
+      "seasonBegin": "10/01",
+      "seasonEnd": "11/30"
     },
     {
       "state": "UT",
       "city": "Park City",
+      "area": "Summit",
       "mie": 92,
-      "lodging": 483,
-      "seasonBegin": "December 1",
-      "seasonEnd": "March 31"
+      "lodging": 499,
+      "seasonBegin": "12/01",
+      "seasonEnd": "03/31"
     },
     {
       "state": "UT",
       "city": "Park City",
+      "area": "Summit",
       "mie": 92,
-      "lodging": 221,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
+      "lodging": 227,
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "UT",
       "city": "Provo",
+      "area": "Utah",
       "mie": 74,
-      "lodging": 117,
+      "lodging": 130,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "UT",
       "city": "Salt Lake City",
+      "area": "Salt Lake / Tooele",
+      "mie": 80,
+      "lodging": 152,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "VA",
+      "city": "Blacksburg",
+      "area": "Montgomery",
+      "mie": 68,
+      "lodging": 126,
+      "seasonBegin": "",
+      "seasonEnd": ""
+    },
+    {
+      "state": "VA",
+      "city": "Charlottesville",
+      "area": "City of Charlottesville / Albemarle",
       "mie": 80,
       "lodging": 142,
       "seasonBegin": "",
@@ -4739,383 +5289,395 @@
     },
     {
       "state": "VA",
-      "city": "Blacksburg",
-      "mie": 68,
-      "lodging": 122,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "VA",
-      "city": "Charlottesville",
-      "mie": 80,
-      "lodging": 136,
-      "seasonBegin": "",
-      "seasonEnd": ""
-    },
-    {
-      "state": "VA",
       "city": "Loudoun",
+      "area": "Loudoun",
       "mie": 80,
-      "lodging": 115,
+      "lodging": 121,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "VA",
       "city": "Lynchburg",
+      "area": "Campbell / Lynchburg City",
       "mie": 68,
-      "lodging": 115,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "VA",
-      "city": "Lynchburg",
-      "mie": 68,
-      "lodging": 110,
-      "seasonBegin": "June 1",
-      "seasonEnd": "July 31"
-    },
-    {
-      "state": "VA",
-      "city": "Lynchburg",
-      "mie": 68,
-      "lodging": 115,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 124,
+      "seasonBegin": "",
+      "seasonEnd": ""
     },
     {
       "state": "VA",
       "city": "Richmond",
+      "area": "City of Richmond",
       "mie": 80,
-      "lodging": 157,
+      "lodging": 161,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "VA",
       "city": "Roanoke",
+      "area": "City limits of Roanoke",
       "mie": 74,
-      "lodging": 119,
+      "lodging": 125,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "VA",
       "city": "Virginia Beach",
+      "area": "City of Virginia Beach",
       "mie": 74,
-      "lodging": 210,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 129,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "VA",
       "city": "Virginia Beach",
+      "area": "City of Virginia Beach",
       "mie": 74,
-      "lodging": 124,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 212,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "VA",
       "city": "Virginia Beach",
+      "area": "City of Virginia Beach",
       "mie": 74,
-      "lodging": 124,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 129,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "VA",
       "city": "Wallops Island",
+      "area": "Accomack",
       "mie": 68,
-      "lodging": 248,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 132,
+      "seasonBegin": "10/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "VA",
       "city": "Wallops Island",
+      "area": "Accomack",
       "mie": 68,
-      "lodging": 131,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
+      "lodging": 262,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "VA",
       "city": "Wallops Island",
+      "area": "Accomack",
       "mie": 68,
-      "lodging": 131,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 132,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "VA",
       "city": "Williamsburg / York",
+      "area": "James City / York Counties / City of Williamsburg",
       "mie": 80,
-      "lodging": 134,
-      "seasonBegin": "April 1",
-      "seasonEnd": "August 31"
+      "lodging": 113,
+      "seasonBegin": "10/01",
+      "seasonEnd": "02/28"
     },
     {
       "state": "VA",
       "city": "Williamsburg / York",
+      "area": "James City / York Counties / City of Williamsburg",
       "mie": 80,
-      "lodging": 110,
-      "seasonBegin": "January 1",
-      "seasonEnd": "March 31"
+      "lodging": 135,
+      "seasonBegin": "03/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "VA",
       "city": "Williamsburg / York",
+      "area": "James City / York Counties / City of Williamsburg",
       "mie": 80,
-      "lodging": 115,
-      "seasonBegin": "October 1",
-      "seasonEnd": "December 31"
-    },
-    {
-      "state": "VA",
-      "city": "Williamsburg / York",
-      "mie": 80,
-      "lodging": 115,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 113,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "VT",
       "city": "Burlington",
+      "area": "Chittenden",
+      "mie": 86,
+      "lodging": 214,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "VT",
+      "city": "Burlington",
+      "area": "Chittenden",
+      "mie": 86,
+      "lodging": 131,
+      "seasonBegin": "11/01",
+      "seasonEnd": "04/30"
+    },
+    {
+      "state": "VT",
+      "city": "Burlington",
+      "area": "Chittenden",
       "mie": 86,
       "lodging": 202,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
+      "seasonBegin": "05/01",
+      "seasonEnd": "07/31"
     },
     {
       "state": "VT",
       "city": "Burlington",
+      "area": "Chittenden",
       "mie": 86,
-      "lodging": 128,
-      "seasonBegin": "November 1",
-      "seasonEnd": "April 30"
-    },
-    {
-      "state": "VT",
-      "city": "Burlington",
-      "mie": 86,
-      "lodging": 202,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 214,
+      "seasonBegin": "08/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "VT",
       "city": "Manchester",
+      "area": "Bennington",
       "mie": 86,
-      "lodging": 220,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
+      "lodging": 223,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "VT",
       "city": "Manchester",
+      "area": "Bennington",
       "mie": 86,
-      "lodging": 168,
-      "seasonBegin": "November 1",
-      "seasonEnd": "July 31"
+      "lodging": 171,
+      "seasonBegin": "11/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "VT",
       "city": "Manchester",
+      "area": "Bennington",
       "mie": 86,
-      "lodging": 220,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 223,
+      "seasonBegin": "07/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "VT",
       "city": "Montpelier",
+      "area": "Washington",
       "mie": 74,
       "lodging": 227,
-      "seasonBegin": "August 1",
-      "seasonEnd": "September 30"
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "VT",
       "city": "Montpelier",
+      "area": "Washington",
       "mie": 74,
       "lodging": 167,
-      "seasonBegin": "November 1",
-      "seasonEnd": "July 31"
+      "seasonBegin": "11/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "VT",
       "city": "Montpelier",
+      "area": "Washington",
+      "mie": 74,
+      "lodging": 209,
+      "seasonBegin": "06/01",
+      "seasonEnd": "07/31"
+    },
+    {
+      "state": "VT",
+      "city": "Montpelier",
+      "area": "Washington",
       "mie": 74,
       "lodging": 227,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "seasonBegin": "08/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "VT",
       "city": "Stowe",
+      "area": "Lamoille",
       "mie": 86,
-      "lodging": 185,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
-    },
-    {
-      "state": "VT",
-      "city": "Stowe",
-      "mie": 86,
-      "lodging": 148,
-      "seasonBegin": "March 1",
-      "seasonEnd": "May 31"
-    },
-    {
-      "state": "VT",
-      "city": "Stowe",
-      "mie": 86,
-      "lodging": 185,
-      "seasonBegin": "October 1",
-      "seasonEnd": "February 28"
+      "lodging": 184,
+      "seasonBegin": "",
+      "seasonEnd": ""
     },
     {
       "state": "VT",
       "city": "White River Junction",
+      "area": "Windsor",
       "mie": 86,
-      "lodging": 144,
-      "seasonBegin": "",
-      "seasonEnd": ""
+      "lodging": 172,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
+    },
+    {
+      "state": "VT",
+      "city": "White River Junction",
+      "area": "Windsor",
+      "mie": 86,
+      "lodging": 134,
+      "seasonBegin": "11/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "VT",
+      "city": "White River Junction",
+      "area": "Windsor",
+      "mie": 86,
+      "lodging": 172,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "WA",
       "city": "Everett / Lynnwood",
+      "area": "Snohomish",
       "mie": 86,
-      "lodging": 140,
-      "seasonBegin": "June 1",
-      "seasonEnd": "August 31"
+      "lodging": 120,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "WA",
       "city": "Everett / Lynnwood",
+      "area": "Snohomish",
       "mie": 86,
-      "lodging": 113,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 147,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "WA",
       "city": "Everett / Lynnwood",
+      "area": "Snohomish",
       "mie": 86,
-      "lodging": 113,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 120,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "WA",
       "city": "Ocean Shores",
+      "area": "Grays Harbor",
       "mie": 86,
-      "lodging": 132,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 136,
+      "seasonBegin": "10/01",
+      "seasonEnd": "06/30"
     },
     {
       "state": "WA",
       "city": "Ocean Shores",
+      "area": "Grays Harbor",
       "mie": 86,
-      "lodging": 110,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
+      "lodging": 155,
+      "seasonBegin": "07/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "WA",
       "city": "Ocean Shores",
+      "area": "Grays Harbor",
       "mie": 86,
-      "lodging": 110,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 136,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "WA",
       "city": "Olympia / Tumwater",
+      "area": "Thurston",
       "mie": 80,
-      "lodging": 151,
-      "seasonBegin": "December 1",
-      "seasonEnd": "June 30"
+      "lodging": 149,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "WA",
       "city": "Olympia / Tumwater",
+      "area": "Thurston",
       "mie": 80,
-      "lodging": 175,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 176,
+      "seasonBegin": "06/01",
+      "seasonEnd": "08/31"
     },
     {
       "state": "WA",
       "city": "Olympia / Tumwater",
+      "area": "Thurston",
       "mie": 80,
-      "lodging": 128,
-      "seasonBegin": "October 1",
-      "seasonEnd": "November 30"
-    },
-    {
-      "state": "WA",
-      "city": "Olympia / Tumwater",
-      "mie": 80,
-      "lodging": 128,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 149,
+      "seasonBegin": "09/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "WA",
       "city": "Port Angeles / Port Townsend",
+      "area": "Clallam / Jefferson",
       "mie": 92,
-      "lodging": 235,
-      "seasonBegin": "July 1",
-      "seasonEnd": "August 31"
+      "lodging": 131,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "WA",
       "city": "Port Angeles / Port Townsend",
+      "area": "Clallam / Jefferson",
       "mie": 92,
-      "lodging": 137,
-      "seasonBegin": "October 1",
-      "seasonEnd": "June 30"
-    },
-    {
-      "state": "WA",
-      "city": "Port Angeles / Port Townsend",
-      "mie": 92,
-      "lodging": 137,
-      "seasonBegin": "September 1",
-      "seasonEnd": "September 30"
+      "lodging": 252,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "WA",
       "city": "Richland / Pasco",
+      "area": "Benton / Franklin",
       "mie": 86,
-      "lodging": 130,
+      "lodging": 136,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "WA",
       "city": "Seattle",
+      "area": "King",
       "mie": 92,
-      "lodging": 248,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
+      "lodging": 255,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "WA",
       "city": "Seattle",
+      "area": "King",
       "mie": 92,
       "lodging": 188,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "seasonBegin": "11/01",
+      "seasonEnd": "05/31"
+    },
+    {
+      "state": "WA",
+      "city": "Seattle",
+      "area": "King",
+      "mie": 92,
+      "lodging": 255,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "WA",
       "city": "Spokane",
+      "area": "Spokane",
       "mie": 86,
       "lodging": 126,
       "seasonBegin": "",
@@ -5124,122 +5686,137 @@
     {
       "state": "WA",
       "city": "Tacoma",
+      "area": "Pierce",
       "mie": 86,
-      "lodging": 136,
+      "lodging": 143,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "WA",
       "city": "Vancouver",
+      "area": "Clark / Cowlitz / Skamania",
       "mie": 86,
-      "lodging": 155,
+      "lodging": 161,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "WI",
       "city": "Madison",
+      "area": "Dane",
       "mie": 80,
       "lodging": 138,
-      "seasonBegin": "May 1",
-      "seasonEnd": "September 30"
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "WI",
       "city": "Madison",
+      "area": "Dane",
       "mie": 80,
-      "lodging": 110,
-      "seasonBegin": "November 1",
-      "seasonEnd": "April 30"
+      "lodging": 113,
+      "seasonBegin": "11/01",
+      "seasonEnd": "03/31"
     },
     {
       "state": "WI",
       "city": "Madison",
+      "area": "Dane",
       "mie": 80,
       "lodging": 138,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "seasonBegin": "04/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "WI",
       "city": "Milwaukee",
+      "area": "Milwaukee",
       "mie": 80,
-      "lodging": 140,
+      "lodging": 144,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "WI",
       "city": "Sturgeon Bay",
+      "area": "Door",
       "mie": 80,
-      "lodging": 133,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
+      "lodging": 139,
+      "seasonBegin": "10/01",
+      "seasonEnd": "10/31"
     },
     {
       "state": "WI",
       "city": "Sturgeon Bay",
+      "area": "Door",
       "mie": 80,
-      "lodging": 110,
-      "seasonBegin": "November 1",
-      "seasonEnd": "May 31"
+      "lodging": 113,
+      "seasonBegin": "11/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "WI",
       "city": "Sturgeon Bay",
+      "area": "Door",
       "mie": 80,
-      "lodging": 133,
-      "seasonBegin": "October 1",
-      "seasonEnd": "October 31"
+      "lodging": 139,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "WV",
       "city": "Charles Town",
+      "area": "Jefferson",
       "mie": 68,
-      "lodging": 122,
+      "lodging": 128,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "WV",
       "city": "Charleston",
+      "area": "Kanawha",
       "mie": 68,
-      "lodging": 115,
+      "lodging": 117,
       "seasonBegin": "",
       "seasonEnd": ""
     },
     {
       "state": "WY",
       "city": "Cody",
+      "area": "Park",
       "mie": 74,
-      "lodging": 190,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
+      "lodging": 128,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "WY",
       "city": "Cody",
+      "area": "Park",
       "mie": 74,
-      "lodging": 127,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 213,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     },
     {
       "state": "WY",
       "city": "Jackson / Pinedale",
+      "area": "Teton / Sublette",
       "mie": 92,
-      "lodging": 420,
-      "seasonBegin": "June 1",
-      "seasonEnd": "September 30"
+      "lodging": 215,
+      "seasonBegin": "10/01",
+      "seasonEnd": "05/31"
     },
     {
       "state": "WY",
       "city": "Jackson / Pinedale",
+      "area": "Teton / Sublette",
       "mie": 92,
-      "lodging": 212,
-      "seasonBegin": "October 1",
-      "seasonEnd": "May 31"
+      "lodging": 441,
+      "seasonBegin": "06/01",
+      "seasonEnd": "09/30"
     }
   ]
 }
